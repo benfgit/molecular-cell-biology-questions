@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Lipids and membranes: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>3. Lipids and membranes</h1>
+<p>27 questions in 9 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+</main>
+<script>
+const LECTURE = [
+{ topic: "What lipids are and what they do", slides: "123–125",
+  learn: `<p><strong>Lipids</strong> are a mixed group of molecules. They do not share one structure. They share a property: they do <strong>not dissolve in water</strong> (hydrophobic), but they dissolve in fat and organic solvents.</p>
+<p>Examples: fatty acids, fats, phospholipids, sphingolipids, steroids and the vitamins A, D, E and K.</p>
+<p>Lipids have many jobs:</p>
+<ul><li>storing energy</li><li>building membranes</li><li>carrying signals</li><li>anchoring proteins in membranes</li><li>helping enzymes (cofactors)</li><li>keeping the body warm and cushioning organs</li></ul>
+<p>They do not store genetic information. That is the job of DNA.</p>`,
+  questions: [
+    { q: "Which property do lipids have in common?",
+      options: ["*They do not dissolve well in water", "They all contain sugar", "They all contain phosphate", "They are all made of amino acids", "They all have a ring structure"],
+      why: "Lipids are defined by this property, not by one shared structure." },
+    { q: "Which of these are functions of lipids?",
+      options: ["*Storing energy", "*Building membranes", "*Carrying signals", "*Keeping the body warm", "Storing genetic information"],
+      why: "Genetic information is stored in DNA, which is a nucleic acid." }
+  ] },
+{ topic: "Fatty acids", slides: "126–129",
+  learn: `<p>A fatty acid has two parts:</p>
+<ul><li>a polar <strong>head</strong>, the carboxyl group, which is hydrophilic</li><li>a long nonpolar <strong>tail</strong> of carbon and hydrogen, which is hydrophobic</li></ul>
+<div class="scroll"><table><tr><th>Type</th><th>C=C double bonds</th><th>Shape of the tail</th></tr><tr><td>Saturated</td><td>None</td><td>Straight, packs tightly</td></tr><tr><td>Unsaturated (<em>cis</em>)</td><td>One or more</td><td>Has a bend, packs loosely</td></tr></table></div>
+<p>Fatty acids with several double bonds are called <strong>polyunsaturated</strong>.</p>
+<p>The last carbon of the tail is called the <strong>ω (omega) carbon</strong>. In an ω-3 fatty acid, the first double bond is at the third carbon from this end.</p>
+<p>Humans cannot make double bonds close to the ω end. We must therefore get <strong>ω-3 and ω-6 fatty acids</strong> from food. They are called <strong>essential</strong>. Examples: linoleic acid (ω-6) and linolenic acid (ω-3).</p>`,
+  questions: [
+    { q: "What does an unsaturated fatty acid have that a saturated one does not?",
+      options: ["*At least one C=C double bond", "A carboxyl group", "A hydrocarbon tail", "A phosphate group", "A sugar"],
+      why: "Both types have a carboxyl group and a hydrocarbon tail. Neither has a phosphate or a sugar." },
+    { q: "Which statements about the structure of a fatty acid are correct?",
+      options: ["*The head is a carboxyl group", "*The tail is hydrophobic", "The head is hydrophobic", "The tail is made of amino acids", "The tail is positively charged"],
+      why: "The head is polar and hydrophilic. The tail consists of nonpolar C–H bonds." },
+    { q: "Why are ω-3 and ω-6 fatty acids called essential?",
+      options: ["*Humans must get them from food", "Humans can make them from glucose", "They are the only fatty acids with energy", "They are found only in the brain", "They contain no double bonds"],
+      why: "Humans lack the enzymes to place double bonds near the ω end." },
+    { q: "Which form of a fatty acid tail has a bend?",
+      options: ["*Unsaturated with a <em>cis</em> double bond", "Saturated", "Any tail with an even number of carbons", "Any tail longer than 10 carbons", "None, all tails are straight"],
+      why: "The <em>cis</em> double bond fixes a bend, so these tails cannot pack tightly." }
+  ] },
+{ topic: "Fat as an energy store", slides: "130–134",
+  learn: `<p><strong>Fat = triacylglycerol.</strong> It consists of one <strong>glycerol</strong> and three <strong>fatty acids</strong>. They are joined by <strong>ester bonds</strong>. Each bond forms by condensation, so water is released.</p>
+<p>Fat is the main lipid for storing energy. It stores much more energy per gram than sugar does.</p>
+<p>When the body needs energy:</p>
+<ol><li><strong>Lipolysis</strong> splits fat into glycerol and fatty acids. This uses water.</li><li><strong>β-oxidation</strong> breaks the fatty acids down to acetyl-CoA in the mitochondria.</li><li>Acetyl-CoA enters the <strong>citric acid cycle</strong>. Together with the respiratory chain, this provides the energy for ATP.</li></ol>
+<p>Glucose also ends up as acetyl-CoA, but by another way: <strong>glycolysis</strong> turns it into pyruvate first.</p>`,
+  questions: [
+    { q: "What is a triacylglycerol made of?",
+      options: ["*One glycerol and three fatty acids", "Three glycerols and one fatty acid", "One glycerol, two fatty acids and a phosphate", "Three sugars and one fatty acid", "Three amino acids and one glycerol"],
+      why: "\"Tri\" stands for the three fatty acids. With two fatty acids and a phosphate, it would be a phospholipid." },
+    { q: "Which bond joins fatty acids to glycerol in fat?",
+      options: ["*Ester bond", "Peptide bond", "Glycosidic bond", "Hydrogen bond", "Disulfide bond"],
+      why: "An acid (the fatty acid) and an alcohol (glycerol) form an ester." },
+    { q: "Which statements about using fat for energy are correct?",
+      options: ["*Lipolysis splits fat into glycerol and fatty acids", "*β-oxidation turns fatty acids into acetyl-CoA", "*Fat stores more energy per gram than sugar", "Glycolysis breaks down fatty acids", "β-oxidation builds new fat"],
+      why: "Glycolysis breaks down glucose. β-oxidation breaks fatty acids down." }
+  ] },
+{ topic: "Phospholipids", slides: "135–140",
+  learn: `<p><strong>Phospholipids</strong> are the main lipids of membranes. The common type has:</p>
+<ul><li>a <strong>glycerol</strong> backbone</li><li><strong>two fatty acid tails</strong> (hydrophobic)</li><li>a <strong>phosphate</strong> with a head group (hydrophilic)</li></ul>
+<p>A molecule with both a hydrophilic and a hydrophobic part is called <strong>amphipathic</strong>.</p>
+<p>The head groups differ:</p>
+<div class="scroll"><table><tr><th>Phospholipid</th><th>Remember</th></tr><tr><td>Phosphatidylcholine</td><td>A main component of membranes in animals and plants</td></tr><tr><td>Phosphatidylethanolamine</td><td>Common in nervous tissue</td></tr><tr><td>Phosphatidylserine</td><td>Normally on the <strong>inner</strong> side. On the outer side it is a sign of <strong>cell death</strong></td></tr><tr><td>Phosphatidylinositol</td><td>Important for signals inside the cell</td></tr></table></div>`,
+  questions: [
+    { q: "Which parts belong to a typical phospholipid?",
+      options: ["*A glycerol backbone", "*Two fatty acid tails", "*A phosphate group", "Three fatty acid tails", "A peptide bond"],
+      why: "Three fatty acid tails are found in fat (triacylglycerol)." },
+    { q: "What does amphipathic mean?",
+      options: ["*Having a hydrophilic and a hydrophobic part", "Having two hydrophobic heads", "Being able to act as an acid and a base", "Being completely insoluble in fat", "Having two identical ends"],
+      why: "In phospholipids, the head is hydrophilic and the tails are hydrophobic." },
+    { q: "Phosphatidylserine appears on the outer side of the cell membrane. What does this indicate?",
+      options: ["*Cell death", "Cell division", "Cell growth", "Energy storage", "Protein synthesis"],
+      why: "In healthy cells, phosphatidylserine is mainly on the inner side." }
+  ] },
+{ topic: "Sphingolipids and glycolipids", slides: "141, 151",
+  learn: `<p><strong>Sphingolipids</strong> are membrane lipids built on <strong>sphingosine</strong> in place of glycerol. They are common in the nervous system.</p>
+<div class="scroll"><table><tr><th>Lipid</th><th>Head</th><th>Found in</th></tr><tr><td>Sphingomyelin</td><td>Phosphate + choline</td><td>Myelin sheath</td></tr><tr><td>Cerebroside</td><td>One sugar</td><td>Nerve and muscle cell membranes</td></tr><tr><td>Ganglioside</td><td>Several sugars</td><td>Nerve cell membranes</td></tr></table></div>
+<p>Lipids with sugars are called <strong>glycolipids</strong>. They are found mainly on the <strong>outer side</strong> of the cell membrane, where the sugars point out of the cell. The sugars on glycosphingolipids determine our <strong>blood groups</strong> (A, B, AB, 0).</p>`,
+  questions: [
+    { q: "Which molecule replaces glycerol in sphingolipids?",
+      options: ["*Sphingosine", "Cholesterol", "Glucose", "Serine", "Phosphate"],
+      why: "This molecule gives sphingolipids their name." },
+    { q: "Which lipid is typical of the myelin sheath?",
+      options: ["*Sphingomyelin", "Triacylglycerol", "Vitamin K", "Glycogen", "Linoleic acid"],
+      why: "The name helps: sphingo<strong>myelin</strong>. Myelin insulates axons." },
+    { q: "Which statements about glycolipids are correct?",
+      options: ["*They contain sugars", "*They are mainly on the outer side of the cell membrane", "*They determine blood groups", "They are found only inside the nucleus", "They are the main energy store of the body"],
+      why: "Their sugars point out of the cell. The main energy store is fat." }
+  ] },
+{ topic: "Cholesterol", slides: "142, 155–156",
+  learn: `<p><strong>Cholesterol</strong> is a membrane lipid with a rigid ring structure. A small –OH group is its only hydrophilic part.</p>
+<p>It has two main roles:</p>
+<ul><li><strong>In membranes:</strong> it sits between the other lipids and makes the membrane <strong>stiffer</strong>, so fluidity goes down.</li><li><strong>As a starting material:</strong> the body makes <strong>steroid hormones, bile acids and vitamin D</strong> from it.</li></ul>
+<p><strong>Lipid rafts</strong> are small, tightly packed areas of the membrane that are rich in cholesterol. They bring proteins together, for example for signalling.</p>
+<p class="muted">Careful: another lecture in this course says that cholesterol increases fluidity. Both can be true. It makes membranes stiffer at body temperature and keeps them from becoming solid in the cold.</p>`,
+  questions: [
+    { q: "What does the body make from cholesterol?",
+      options: ["*Steroid hormones", "*Bile acids", "*Vitamin D", "Glucose", "DNA"],
+      why: "Cholesterol is the starting material for all three. It is not used to make sugars or nucleic acids." },
+    { q: "According to this lecture, how does cholesterol affect the cell membrane?",
+      options: ["*It makes the membrane stiffer", "It dissolves the membrane", "It opens pores for ions", "It gives the membrane a positive charge", "It has no effect"],
+      why: "Its rigid rings sit between the other lipids and limit their movement." },
+    { q: "What are lipid rafts?",
+      options: ["*Tightly packed membrane areas rich in cholesterol", "Fat droplets in the blood", "Holes in the membrane", "Membranes without any proteins", "Layers of sugar around a cell"],
+      why: "They gather certain proteins in one place, for example for signalling." }
+  ] },
+{ topic: "The lipid bilayer", slides: "135, 143–148",
+  learn: `<p>In water, amphipathic lipids arrange themselves <strong>spontaneously</strong>. The hydrophobic tails hide from the water and the hydrophilic heads face it. The shape depends on the number of tails:</p>
+<ul><li><strong>One tail</strong> (fatty acids): a <strong>micelle</strong>, a small ball with the tails inside.</li><li><strong>Two tails</strong> (membrane lipids): a <strong>bilayer</strong>, a double layer with the tails in the middle.</li></ul>
+<p>Bilayers close into a bubble, because open edges would expose the tails to water. This also helps membranes to repair themselves.</p>
+<p>The three main classes of membrane lipids are <strong>phospholipids, glycolipids and cholesterol</strong>.</p>
+<p>Membranes separate the cell from its surroundings and also surround organelles. They keep the right conditions inside, but still let information, nutrients and waste pass in a controlled way.</p>`,
+  questions: [
+    { q: "How are phospholipids arranged in a bilayer?",
+      options: ["*Heads face the water, tails face each other", "Tails face the water, heads face each other", "Heads and tails are mixed at random", "All heads point to the inside of the cell", "All tails point to the outside of the cell"],
+      why: "The hydrophobic tails are hidden in the middle, away from the water." },
+    { q: "What do fatty acids with a single tail typically form in water?",
+      options: ["*Micelles", "Bilayers", "Double helices", "Polysaccharides", "Ribosomes"],
+      why: "Lipids with two tails form bilayers." },
+    { q: "What are the main classes of membrane lipids?",
+      options: ["*Phospholipids", "*Glycolipids", "*Cholesterol", "Triacylglycerols", "Nucleotides"],
+      why: "Triacylglycerols store energy and have no hydrophilic head. Nucleotides are not lipids." }
+  ] },
+{ topic: "Fluid mosaic model", slides: "149–155",
+  learn: `<p>The <strong>fluid mosaic model</strong> describes the cell membrane as a two-dimensional liquid:</p>
+<ul><li><strong>Fluid:</strong> lipids and many proteins move sideways within their layer.</li><li><strong>Mosaic:</strong> many different proteins sit between the lipids.</li></ul>
+<p><strong>Movement:</strong> lipids move sideways easily (<strong>lateral diffusion</strong>). They rarely change from one layer to the other (<strong>flip-flop</strong>), because the polar head would have to cross the hydrophobic middle. Enzymes called <strong>flippases</strong> make this possible.</p>
+<p><strong>Fluidity</strong> depends on the lipids. Unsaturated tails make the membrane more fluid. Saturated tails and cholesterol make it stiffer.</p>
+<p><strong>Asymmetry:</strong> the two layers contain different lipids. For example, glycolipids are on the outer side and phosphatidylserine is on the inner side. Lipid composition also differs between organs and organelles.</p>`,
+  questions: [
+    { q: "Which statements about the fluid mosaic model are correct?",
+      options: ["*The membrane behaves like a two-dimensional liquid", "*Proteins are part of the membrane", "*Lipids can move sideways", "All lipids are fixed in one place", "Membranes contain only lipids"],
+      why: "Lipids and many proteins can move within the membrane." },
+    { q: "Which enzymes help lipids to change from one layer of the membrane to the other?",
+      options: ["*Flippases", "Kinases", "Phosphatases", "Desaturases", "Polymerases"],
+      why: "This change is called flip-flop. It rarely happens without an enzyme." },
+    { q: "Which change makes a membrane more fluid?",
+      options: ["*More unsaturated fatty acid tails", "More saturated fatty acid tails", "More cholesterol at body temperature", "Tighter packing of the tails", "A lower temperature"],
+      why: "The bends in unsaturated tails keep the lipids from packing tightly." },
+    { q: "What does it mean that cell membranes are asymmetric?",
+      options: ["*The two layers contain different lipids", "Only one layer contains lipids", "The membrane is open on one side", "The cell has no fixed shape", "Lipids move in only one direction"],
+      why: "Glycolipids, for example, are found mainly in the outer layer." }
+  ] },
+{ topic: "Vitamins and signals", slides: "157–164",
+  learn: `<p>The <strong>fat-soluble vitamins</strong> are A, D, E and K:</p>
+<div class="scroll"><table><tr><th>Vitamin</th><th>Job</th></tr><tr><td>A</td><td>Part of the visual pigment (seeing)</td></tr><tr><td>D</td><td>Calcium metabolism and bone growth</td></tr><tr><td>E</td><td>Antioxidant</td></tr><tr><td>K</td><td>Blood clotting</td></tr></table></div>
+<p>Some lipids carry signals between cells:</p>
+<ul><li><strong>Steroid hormones</strong> are made from cholesterol. Examples: glucocorticoids (stress, carbohydrate metabolism), mineralocorticoids (salt balance) and sex hormones. They are hydrophobic, so they can cross the membrane and bind receptors <strong>inside</strong> the cell.</li><li><strong>Eicosanoids</strong> have 20 carbons. Prostaglandins, for example, cause fever, inflammation and pain. Drugs such as ibuprofen (<strong>NSAIDs</strong>) block cyclooxygenase, the enzyme that starts their production.</li></ul>`,
+  questions: [
+    { q: "Which vitamins are fat-soluble?",
+      options: ["*Vitamin A", "*Vitamin D", "*Vitamin E", "*Vitamin K", "Vitamin C"],
+      why: "Memory aid: A, D, E, K. Vitamin C is water-soluble." },
+    { q: "Why can steroid hormones cross the cell membrane?",
+      options: ["*They are hydrophobic", "They are proteins", "They are strongly charged", "They are made of sugars", "They destroy the membrane"],
+      why: "They pass through the hydrophobic middle of the bilayer and bind receptors inside the cell." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

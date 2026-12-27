@@ -28,9 +28,9 @@ const LECTURE = [
     { q: "Fluorine has the atomic number 9 and the atomic weight 19. How many neutrons does it have?",
       options: ["*10", "9", "19", "28", "8"],
       why: "Neutrons = atomic weight − protons = 19 − 9 = 10." },
-    { q: "How do the isotopes <sup>12</sup>C and <sup>14</sup>C differ?",
-      options: ["*In the number of neutrons", "In the number of protons", "In the number of electrons", "In the number of electron shells", "In their atomic number"],
-      why: "Both have 6 protons. <sup>12</sup>C has 6 neutrons and <sup>14</sup>C has 8." }
+    { q: "Which statements about the isotopes <sup>12</sup>C and <sup>14</sup>C are correct?",
+      options: ["*They have the same number of protons", "*They have different numbers of neutrons", "They have different atomic numbers", "They are different elements", "They have the same atomic weight"],
+      why: "Both have 6 protons, so both are carbon. <sup>12</sup>C has 6 neutrons and <sup>14</sup>C has 8." }
   ] },
 { topic: "Electron shells and the elements of life", slides: "13, 28–36",
   learn: `<p>Electrons sit in shells around the nucleus. The inner shells fill first. The first shell holds 2 electrons and the second holds 8.</p>
@@ -39,9 +39,9 @@ const LECTURE = [
 <div class="scroll"><table><tr><th>Element</th><th>Outer electrons</th><th>Usual bonds</th></tr><tr><td>Hydrogen (H)</td><td>1 of 2</td><td>1</td></tr><tr><td>Oxygen (O)</td><td>6 of 8</td><td>2</td></tr><tr><td>Nitrogen (N)</td><td>5 of 8</td><td>3</td></tr><tr><td>Carbon (C)</td><td>4 of 8</td><td>4</td></tr></table></div>
 <p>With 4 bonds, carbon can build chains, branches and rings. This is why life is based on it.</p>`,
   questions: [
-    { q: "Which four elements make up about 99% of the atoms in an organism?",
-      options: ["*C, H, N and O", "C, H, O and P", "C, N, Na and K", "H, O, Ca and Fe", "C, H, S and P"],
-      why: "Carbon, hydrogen, nitrogen and oxygen. All other elements together make up only about 1%." },
+    { q: "Which of these belong to the four most common elements in an organism?",
+      options: ["*Carbon", "*Hydrogen", "*Nitrogen", "*Oxygen", "Sodium"],
+      why: "C, H, N and O make up about 99% of the atoms. Sodium is essential but much rarer." },
     { q: "Why do noble gases hardly react with other atoms?",
       options: ["*Their outer electron shell is full", "They have no electrons", "They have no neutrons", "Their nucleus has no charge", "They have only one electron in the outer shell"],
       why: "A full outer shell is stable, so the atom has no need to share, take or give electrons." },
@@ -99,9 +99,9 @@ const LECTURE = [
     { q: "What happens to the ionic and hydrogen bonds between two molecules when they are placed in water?",
       options: ["*They get weaker because water interacts with the same groups", "They get stronger because water pushes the molecules together", "They become covalent bonds", "They become van der Waals attractions", "Nothing, because water is nonpolar"],
       why: "Water forms its own hydrogen bonds with the molecules and surrounds charged groups, so it competes." },
-    { q: "Which of these is hydrophobic?",
-      options: ["*A long hydrocarbon chain (C–H bonds only)", "A sodium ion", "A chloride ion", "Glucose with its –OH groups", "A carboxylate group (–COO<sup>−</sup>)"],
-      why: "C–H bonds are nonpolar, so the chain cannot form good contacts with water." }
+    { q: "Which of these are hydrophilic?",
+      options: ["*A sodium ion", "*Glucose with its –OH groups", "*A carboxylate group (–COO<sup>−</sup>)", "A long hydrocarbon chain", "Methane (CH<sub>4</sub>)"],
+      why: "Charged and polar substances interact with water. Hydrocarbon chains and methane have only nonpolar bonds, so they are hydrophobic." }
   ] },
 { topic: "Isomers", slides: "37, 52",
   learn: `<p><strong>Isomers</strong> have the same atoms but are different molecules. (Isotopes are something else: atoms with different numbers of neutrons.)</p>
@@ -122,18 +122,18 @@ const LECTURE = [
 { topic: "Chemical groups", slides: "54–56",
   learn: `<p><strong>Chemical groups</strong> decide how a molecule behaves:</p>
 <div class="scroll"><table><tr><th>Group</th><th>Name</th><th>In water</th></tr><tr><td>–OH</td><td>Hydroxyl (alcohols)</td><td>Polar</td></tr><tr><td>C=O</td><td>Carbonyl (aldehydes, ketones)</td><td>Polar</td></tr><tr><td>–COOH</td><td>Carboxyl (carboxylic acids)</td><td>Gives away H<sup>+</sup>, becomes –COO<sup>−</sup></td></tr><tr><td>–NH<sub>2</sub></td><td>Amino (amines)</td><td>Takes up H<sup>+</sup>, becomes –NH<sub>3</sub><sup>+</sup></td></tr></table></div>
-<p>In a <strong>condensation reaction</strong>, two molecules join and water is released:</p>
+<p>In a <strong>condensation reaction</strong>, two molecules join and water is released. The reverse, splitting a molecule with water, is called <strong>hydrolysis</strong>.</p>
 <ul><li>Acid + alcohol → <strong>ester</strong> + water (found in fats)</li><li>Acid + amine → <strong>amide</strong> + water (found in proteins)</li></ul>`,
   questions: [
-    { q: "What is the –COOH group called?",
-      options: ["*Carboxyl group", "Hydroxyl group", "Amino group", "Methyl group", "Phosphate group"],
-      why: "–COOH is the group of carboxylic acids. In water it loses H<sup>+</sup> and becomes –COO<sup>−</sup>." },
+    { q: "Which statements about the –COOH group are correct?",
+      options: ["*It is called a carboxyl group", "*It can give away H<sup>+</sup> in water", "It is called a hydroxyl group", "It becomes positively charged in water", "It is the typical group of amines"],
+      why: "The carboxyl group acts as an acid. It loses H<sup>+</sup> and becomes –COO<sup>−</sup>, which is negative." },
     { q: "Which group takes up H<sup>+</sup> in water and becomes positively charged?",
       options: ["*Amine", "Carboxylic acid", "Methyl group", "Ester", "Ketone"],
       why: "–NH<sub>2</sub> + H<sup>+</sup> becomes –NH<sub>3</sub><sup>+</sup>. A carboxylic acid does the opposite and becomes negative." },
-    { q: "What forms when a carboxylic acid reacts with an alcohol?",
-      options: ["*An ester and water", "An amide and water", "A ketone and oxygen", "An aldehyde and hydrogen", "An amine and water"],
-      why: "This is a condensation reaction: two molecules join and water is released." }
+    { q: "Which statements about condensation reactions are correct?",
+      options: ["*Two molecules join and water is released", "*An acid and an alcohol form an ester", "*An acid and an amine form an amide", "Water is used to split a molecule", "Two alcohols form an amide"],
+      why: "Condensation joins molecules and releases water. Splitting a molecule with water is the reverse reaction, called hydrolysis." }
   ] },
 { topic: "Oxidation and reduction", slides: "57–60",
   learn: `<p>Memory aid: <strong>OIL RIG</strong>. Oxidation Is Loss, Reduction Is Gain (of electrons). Both always happen together, because the electrons one molecule loses are taken by another.</p>
@@ -154,15 +154,15 @@ const LECTURE = [
 <p><strong>Ka = [H<sup>+</sup>] × [A<sup>−</sup>] ÷ [AH]</strong></p>
 <ul><li>Strong acid: high Ka, <strong>low pKa</strong></li><li>Weak acid: low Ka, <strong>high pKa</strong></li></ul>`,
   questions: [
-    { q: "What is an acid?",
-      options: ["*A molecule that gives away H<sup>+</sup>", "A molecule that takes up H<sup>+</sup>", "A molecule that gives away neutrons", "Any molecule that dissolves in water", "Any molecule with a carbon chain"],
-      why: "An acid is an H<sup>+</sup> donor. A base is an H<sup>+</sup> acceptor." },
+    { q: "Which statements about acids and bases are correct?",
+      options: ["*An acid gives away H<sup>+</sup>", "*A base takes up H<sup>+</sup>", "*H<sup>+</sup> joins water and forms hydronium (H<sub>3</sub>O<sup>+</sup>)", "A base gives away H<sup>+</sup>", "Adding an acid to water raises the pH"],
+      why: "Acids donate H<sup>+</sup> and bases accept it. Adding an acid gives more H<sup>+</sup>, so the pH falls." },
     { q: "The pH of a solution falls from 7 to 5. What happens to the H<sup>+</sup> concentration?",
       options: ["*It becomes 100 times higher", "It becomes 2 times higher", "It becomes 20 times higher", "It becomes 100 times lower", "It becomes 2 times lower"],
       why: "Each pH step is a factor of 10. Two steps give 10 × 10 = 100. A lower pH means more H<sup>+</sup>." },
-    { q: "Which of these is the strongest acid?",
-      options: ["*Hydrochloric acid, pKa −3", "Acetic acid, pKa 4.8", "Carbonic acid, pKa 6.5", "Ammonium, pKa 9.3", "Water, pKa 15.7"],
-      why: "The lower the pKa, the stronger the acid." }
+    { q: "Which statements about pKa are correct?",
+      options: ["*A low pKa means a strong acid", "*pKa does not depend on the concentration of the acid", "A high pKa means a strong acid", "pKa is another name for pH", "All acids have the same pKa"],
+      why: "pKa is a fixed property of each acid: the lower, the stronger. pH describes the solution." }
   ] }
 ];
 </script>

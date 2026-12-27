@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Biochemistry of cells: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>2. Biochemistry of cells</h1>
+<p>27 questions in 9 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+</main>
+<script>
+const LECTURE = [
+{ topic: "The building blocks of cells", slides: "68–71, 114, 119",
+  learn: `<p>Cells build large molecules from four kinds of small building blocks:</p>
+<div class="scroll"><table><tr><th>Building block</th><th>Larger unit</th></tr><tr><td>Sugars</td><td>Polysaccharides</td></tr><tr><td>Fatty acids</td><td>Fats, lipids, membranes</td></tr><tr><td>Amino acids</td><td>Proteins</td></tr><tr><td>Nucleotides</td><td>Nucleic acids (DNA, RNA)</td></tr></table></div>
+<p>A small set of building blocks can be combined in many ways. This is how cells get thousands of different large molecules.</p>
+<p>Polysaccharides, proteins and nucleic acids are <strong>polymers</strong>: long chains of similar units. The units are joined by <strong>condensation reactions</strong>, which release water and <strong>need energy</strong>. The reverse, <strong>hydrolysis</strong>, uses water to split the chain.</p>
+<p>About 70% of a cell's weight is water. Large molecules make up about 24%.</p>`,
+  questions: [
+    { q: "Which pairs of building block and larger unit are correct?",
+      options: ["*Amino acids – proteins", "*Nucleotides – nucleic acids", "*Sugars – polysaccharides", "Fatty acids – proteins", "Amino acids – DNA"],
+      why: "Fatty acids are building blocks of fats and membrane lipids. DNA is made of nucleotides." },
+    { q: "Which substance makes up most of the weight of a cell?",
+      options: ["*Water", "Proteins", "DNA", "Lipids", "Sugars"],
+      why: "Water makes up about 70% of the weight." },
+    { q: "Which statements about building polymers in cells are correct?",
+      options: ["*The units are joined by condensation reactions", "*It needs energy", "*Water is released", "Water is used to join the units", "The units are held together only by hydrogen bonds"],
+      why: "Condensation releases water and costs energy. The units are joined by covalent bonds." }
+  ] },
+{ topic: "Simple sugars", slides: "72–80",
+  learn: `<p>Sugars are also called <strong>saccharides</strong> or carbohydrates. Simple sugars (<strong>monosaccharides</strong>) follow the formula <strong>(CH<sub>2</sub>O)<sub>n</sub></strong>. They differ in three ways:</p>
+<ul><li><strong>Number of carbons:</strong> triose (3), pentose (5), hexose (6).</li><li><strong>Position of the C=O group:</strong> an <strong>aldose</strong> has an aldehyde (glucose), a <strong>ketose</strong> has a ketone (fructose).</li><li><strong>Direction of the –OH groups:</strong> this gives different isomers.</li></ul>
+<p>Glucose and fructose have the same formula, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, but a different structure. They are isomers.</p>
+<p>In water, these sugars usually form <strong>rings</strong>. This creates a new –OH position on C1 of glucose: below the ring is <strong>α</strong>, above the ring is <strong>β</strong>.</p>
+<p>Two sugars are joined by a <strong>glycosidic bond</strong>. "α-1,4" means that C1 (in the α position) is bound to C4 of the next sugar.</p>
+<div class="scroll"><table><tr><th>Disaccharide</th><th>Made of</th></tr><tr><td>Maltose</td><td>Glucose + glucose</td></tr><tr><td>Lactose (milk sugar)</td><td>Galactose + glucose</td></tr><tr><td>Sucrose (table sugar)</td><td>Glucose + fructose</td></tr></table></div>`,
+  questions: [
+    { q: "Which statements about glucose and fructose are correct?",
+      options: ["*Both have the formula C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>", "*Glucose is an aldose and fructose is a ketose", "*Both are monosaccharides", "Both are pentoses", "Fructose is made of two glucose units"],
+      why: "They have the same atoms but a different structure. Both have 6 carbons, so they are hexoses." },
+    { q: "What is the bond between two sugars called?",
+      options: ["*Glycosidic bond", "Peptide bond", "Phosphodiester bond", "Ester bond", "Disulfide bond"],
+      why: "Peptide bonds join amino acids, and phosphodiester bonds join nucleotides." },
+    { q: "What is lactose made of?",
+      options: ["*Galactose and glucose", "Glucose and glucose", "Glucose and fructose", "Galactose and fructose", "Fructose and fructose"],
+      why: "Two glucose units give maltose. Glucose and fructose give sucrose." },
+    { q: "What is the difference between α-glucose and β-glucose?",
+      options: ["*The position of the –OH group on C1 of the ring", "The number of carbon atoms", "The number of –OH groups", "Only one of them can form a ring", "Only one of them is a sugar"],
+      why: "In the usual ring drawing, α is below the ring and β is above it." }
+  ] },
+{ topic: "Polysaccharides", slides: "73, 81–84",
+  learn: `<p>All four polysaccharides below are long chains of sugars. The bond type decides the job: <strong>α</strong> bonds are typical for energy <strong>storage</strong>, <strong>β</strong> bonds for <strong>structure</strong>.</p>
+<div class="scroll"><table><tr><th>Molecule</th><th>Found in</th><th>Job</th><th>Bonds</th></tr><tr><td>Starch</td><td>Plants</td><td>Energy storage</td><td>α-1,4 and α-1,6</td></tr><tr><td>Glycogen</td><td>Animals</td><td>Energy storage</td><td>α-1,4 and α-1,6</td></tr><tr><td>Cellulose</td><td>Plant cell walls</td><td>Structure</td><td>β-1,4</td></tr><tr><td>Peptidoglycan (murein)</td><td>Bacterial cell walls</td><td>Structure</td><td>β-1,4</td></tr></table></div>
+<ul><li>α-1,4 bonds make the chain. <strong>α-1,6 bonds make the branches.</strong></li><li>Starch is a mix of <strong>amylose</strong> (linear) and <strong>amylopectin</strong> (branched). Glycogen is built like amylopectin.</li><li>Cellulose is a linear chain and the most common biopolymer.</li></ul>
+<p>Similar names, different processes:</p>
+<ul><li><strong>Glycogenesis:</strong> glucose → glycogen</li><li><strong>Glycogenolysis:</strong> glycogen → glucose</li><li><strong>Glycolysis:</strong> glucose → pyruvate</li><li><strong>Gluconeogenesis:</strong> new glucose from non-carbohydrates, such as some amino acids</li></ul>`,
+  questions: [
+    { q: "Which polysaccharides store energy?",
+      options: ["*Starch", "*Glycogen", "Cellulose", "Peptidoglycan", "DNA"],
+      why: "Starch stores glucose in plants and glycogen stores it in animals. Cellulose and peptidoglycan give structure to cell walls." },
+    { q: "Which statements about cellulose are correct?",
+      options: ["*It consists of glucose units", "*It has β-1,4 bonds", "*It gives structure to plant cell walls", "It is highly branched", "It is the main energy store of animals"],
+      why: "Cellulose is a linear chain. The energy store of animals is glycogen." },
+    { q: "Which bond creates the branches in glycogen?",
+      options: ["*α-1,6", "α-1,4", "β-1,4", "α-1,β-2", "Peptide bond"],
+      why: "α-1,4 bonds make the chain and α-1,6 bonds make the branches." },
+    { q: "What is the breakdown of glycogen to glucose called?",
+      options: ["*Glycogenolysis", "Glycogenesis", "Glycolysis", "Gluconeogenesis", "Transcription"],
+      why: "The ending -lysis means splitting. Glycolysis splits glucose, not glycogen." }
+  ] },
+{ topic: "Amino acids and the peptide bond", slides: "85–90",
+  learn: `<p>All 20 standard amino acids share the same plan. A central carbon carries:</p>
+<ul><li>a hydrogen (–H)</li><li>an <strong>amino group</strong></li><li>a <strong>carboxyl group</strong></li><li>a <strong>side chain</strong>, which is different in each amino acid</li></ul>
+<p>The side chains can be charged, polar or nonpolar. They decide how a protein folds, what it does and how it is regulated.</p>
+<p>The <strong>peptide bond</strong> joins the carboxyl group of one amino acid to the amino group of the next. It forms by condensation, so water is released. The bond is flat (<strong>planar</strong>) and does not rotate freely.</p>
+<p>Proteins do many jobs: enzymes, structure (keratin, actin), transport (hemoglobin), movement (myosin), storage (casein), signalling (hormones) and receptors (rhodopsin).</p>`,
+  questions: [
+    { q: "Which part differs between the 20 amino acids?",
+      options: ["*The side chain", "The amino group", "The carboxyl group", "The hydrogen on the central carbon", "The peptide bond"],
+      why: "The other parts belong to the common plan. The peptide bond only forms when amino acids are joined." },
+    { q: "Which statements about the peptide bond are correct?",
+      options: ["*It joins a carboxyl group and an amino group", "*It is a covalent bond", "*It is planar", "It forms between two side chains", "It rotates freely"],
+      why: "Peptide bonds form the backbone of the protein. They are flat and rigid." },
+    { q: "Which pairs of protein and function are correct?",
+      options: ["*Hemoglobin – transport", "*Myosin – movement", "*Keratin – structure", "Actin – storage of genetic information", "Rhodopsin – digestion of starch"],
+      why: "Actin is a structural protein and rhodopsin is a receptor. DNA stores the genetic information." }
+  ] },
+{ topic: "Protein structure", slides: "91–96, 99–100",
+  learn: `<div class="scroll"><table><tr><th>Level</th><th>What it describes</th></tr><tr><td>Primary</td><td>The order of the amino acids</td></tr><tr><td>Secondary</td><td>Local patterns: α-helix and β-sheet</td></tr><tr><td>Tertiary</td><td>The 3D shape of one whole chain</td></tr><tr><td>Quaternary</td><td>Several chains (subunits) together</td></tr></table></div>
+<p><strong>Secondary structure</strong> is held by <strong>hydrogen bonds between the N–H and C=O groups of the backbone</strong>, not by the side chains.</p>
+<ul><li>The <strong>α-helix</strong> is right-handed.</li><li>In <strong>β-sheets</strong>, the strands lie side by side, parallel or antiparallel.</li></ul>
+<p><strong>Tertiary structure</strong> depends mostly on the side chains. In water, nonpolar side chains tend to be inside the protein and polar ones outside.</p>
+<p><strong>Quaternary structure</strong> exists only in proteins with more than one chain, such as antibodies. Many proteins do not have it.</p>`,
+  questions: [
+    { q: "What is the primary structure of a protein?",
+      options: ["*The order of its amino acids", "Its α-helices and β-sheets", "The 3D shape of the whole chain", "The arrangement of several subunits", "Its position in the cell"],
+      why: "The other levels of structure build on this order." },
+    { q: "Which statements about secondary structure are correct?",
+      options: ["*α-helices and β-sheets belong to it", "*It is held by hydrogen bonds of the backbone", "It is held mainly by bonds between side chains", "It describes several protein chains together", "It is the order of the amino acids"],
+      why: "The hydrogen bonds form between N–H and C=O groups of the backbone." },
+    { q: "Which proteins have a quaternary structure?",
+      options: ["*Only proteins with more than one chain", "All proteins", "Only proteins with an α-helix", "Only proteins without side chains", "Only proteins that are not folded"],
+      why: "Quaternary structure describes how several chains fit together. Antibodies are an example." }
+  ] },
+{ topic: "Changing proteins after they are made", slides: "97–100",
+  learn: `<p>After translation, cells can attach small groups to a protein or change its side chains. This is called <strong>posttranslational modification (PTM)</strong>. PTMs are <strong>covalent</strong> changes of side chains. They can change the function of a protein or mark it for breakdown.</p>
+<p>Examples: phosphorylation, acetylation, methylation, glycosylation (sugar), lipidation (lipid), ubiquitination and disulfide bonds.</p>
+<p><strong>Phosphorylation</strong> is the most important example:</p>
+<ul><li>A <strong>kinase</strong> adds a phosphate group from ATP.</li><li>A <strong>phosphatase</strong> removes it.</li><li>It happens on <strong>serine, threonine and tyrosine</strong>, because they have an –OH group.</li></ul>`,
+  questions: [
+    { q: "Which statements about posttranslational modifications are correct?",
+      options: ["*They can change the function of a protein", "*They can mark a protein for breakdown", "*They are covalent changes", "They change the order of the bases in DNA", "They happen before translation"],
+      why: "\"Post\" means after: the protein has already been made. The DNA stays the same." },
+    { q: "What does a protein kinase do?",
+      options: ["*It adds a phosphate group to a protein", "It removes a phosphate group from a protein", "It adds a sugar to a protein", "It joins amino acids", "It copies DNA"],
+      why: "The phosphate comes from ATP. A phosphatase removes it again." }
+  ] },
+{ topic: "Nucleotides and DNA", slides: "101–106",
+  learn: `<p>A <strong>nucleotide</strong> has three parts:</p>
+<ul><li>a <strong>base</strong> that contains nitrogen</li><li>a <strong>sugar</strong> with 5 carbons</li><li>one or more <strong>phosphates</strong></li></ul>
+<p>Base + sugar without phosphate is called a <strong>nucleoside</strong>.</p>
+<p>Nucleotides do more than store information. They carry energy (ATP, GTP), help enzymes (NADPH) and form part of the ribosome (RNA).</p>
+<p><strong>Phosphodiester bonds</strong> join nucleotides. They give the chain a direction, from 5' to 3'.</p>
+<p><strong>DNA</strong> is a right-handed double helix:</p>
+<ul><li>The two strands run in opposite directions (<strong>antiparallel</strong>).</li><li>The bases pair by hydrogen bonds: <strong>A with T</strong> and <strong>G with C</strong>.</li><li>The strands are <strong>complementary</strong>, so one strand tells you the other.</li><li>The helix has a major and a minor groove.</li></ul>`,
+  questions: [
+    { q: "Which parts make up a nucleotide?",
+      options: ["*A base", "*A sugar with 5 carbons", "*One or more phosphates", "An amino acid", "A fatty acid"],
+      why: "Without the phosphate, it is called a nucleoside." },
+    { q: "Which bond joins the nucleotides within one DNA strand?",
+      options: ["*Phosphodiester bond", "Hydrogen bond", "Peptide bond", "Glycosidic bond", "Disulfide bond"],
+      why: "Hydrogen bonds hold the two strands together, not the nucleotides within one strand." },
+    { q: "Which statements about the DNA double helix are correct?",
+      options: ["*The two strands are antiparallel", "*A pairs with T, and G pairs with C", "*Hydrogen bonds connect the base pairs", "*It is right-handed", "Both strands have the same base sequence"],
+      why: "The strands are complementary, not identical." }
+  ] },
+{ topic: "From DNA to RNA to protein", slides: "107–111",
+  learn: `<p>Genetic information flows in two steps:</p>
+<ul><li><strong>Transcription:</strong> DNA → RNA. The RNA is complementary to one DNA strand.</li><li><strong>Translation:</strong> RNA → protein.</li></ul>
+<div class="scroll"><table><tr><th></th><th>DNA</th><th>RNA</th></tr><tr><td>Sugar</td><td>Deoxyribose</td><td>Ribose</td></tr><tr><td>Bases</td><td>A, G, C, <strong>T</strong></td><td>A, G, C, <strong>U</strong></td></tr><tr><td>Form</td><td>Long, double-stranded</td><td>Shorter, often single-stranded</td></tr></table></div>
+<p>In RNA, U (uracil) takes the place of T and pairs with A.</p>
+<p>Main types of RNA:</p>
+<ul><li><strong>mRNA</strong> (messenger) codes for proteins.</li><li><strong>rRNA</strong> (ribosomal) forms the core of the ribosome and catalyzes protein synthesis.</li><li><strong>tRNA</strong> (transfer) brings the matching amino acid to the mRNA.</li><li><strong>miRNA</strong> (micro) regulates gene expression.</li></ul>
+<p>The <strong>RNA world</strong> idea says that early life used RNA for two jobs, because RNA can store information and also catalyze reactions.</p>`,
+  questions: [
+    { q: "What is transcription?",
+      options: ["*Making RNA from DNA", "Making protein from RNA", "Making DNA from protein", "Copying DNA into DNA", "Breaking down RNA"],
+      why: "Making protein from RNA is translation. Copying DNA is replication." },
+    { q: "How does RNA differ from DNA?",
+      options: ["*It contains ribose", "*It contains U in place of T", "*It is often single-stranded", "It contains no phosphate", "It contains no bases"],
+      why: "Both consist of nucleotides, so both have bases, sugars and phosphates." },
+    { q: "Which RNA carries the code for a protein?",
+      options: ["*mRNA", "tRNA", "rRNA", "miRNA", "siRNA"],
+      why: "The m stands for messenger. tRNA brings the amino acids and rRNA is part of the ribosome." }
+  ] },
+{ topic: "Energy carriers", slides: "112–118",
+  learn: `<p>Breaking down food releases energy (<strong>catabolism</strong>). Building new molecules needs energy (<strong>anabolism</strong>). <strong>Activated carriers</strong> connect the two, like trucks that load energy in one place and deliver it in another.</p>
+<div class="scroll"><table><tr><th>Carrier</th><th>What it delivers</th></tr><tr><td>ATP</td><td>Phosphate and energy</td></tr><tr><td>NADH, NADPH</td><td>Electrons and hydrogen</td></tr><tr><td>Acetyl-CoA</td><td>An acetyl group (2 carbons)</td></tr></table></div>
+<ul><li><strong>ATP:</strong> the energy is released when a phosphate is split off: ATP + H<sub>2</sub>O → ADP + phosphate.</li><li><strong>NADPH</strong> is the loaded form and <strong>NADP<sup>+</sup></strong> the empty form. NADPH gives electrons to another molecule. That molecule is reduced, and NADPH is oxidized.</li><li><strong>Acetyl-CoA</strong> is used, for example, to build fatty acids.</li></ul>`,
+  questions: [
+    { q: "How does ATP usually provide energy?",
+      options: ["*A phosphate is split off", "The base is split off", "The sugar is oxidized", "It takes up another phosphate", "It is built into a protein"],
+      why: "ATP becomes ADP and phosphate, and this releases energy." },
+    { q: "Which statements about NADPH are correct?",
+      options: ["*It carries electrons", "*It becomes NADP<sup>+</sup> when it gives them away", "It carries an acetyl group", "It is a polysaccharide", "It is the empty form of the carrier"],
+      why: "NADPH is the loaded form. The acetyl group is carried by acetyl-CoA." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20. Translation and protein sorting: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>20. Translation and protein sorting</h1>
+<p>28 questions in 8 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "The genetic code", slides: "5–8, 22",
+  learn: `<p>The <strong>central dogma</strong> describes the flow of information: <strong>DNA → RNA → protein</strong>. It cannot flow back from protein to DNA or RNA.</p>
+<p>Three bases form a <strong>codon</strong>, which stands for one amino acid. With 4 bases there are 4 × 4 × 4 = <strong>64 codons</strong>.</p>
+<ul><li><strong>Start: AUG</strong>. It stands for <strong>methionine</strong>.</li><li><strong>Stop: UAA, UAG, UGA</strong></li></ul>
+<p>Properties of the code:</p>
+<div class="scroll"><table><tr><th>Property</th><th>Meaning</th></tr><tr><td><strong>Universal</strong></td><td>Almost the same in all living things</td></tr><tr><td><strong>Redundant</strong></td><td>Most amino acids have more than one codon</td></tr><tr><td><strong>Unambiguous</strong></td><td>Each codon stands for only one amino acid or stop</td></tr><tr><td><strong>Non-overlapping</strong></td><td>Codons are read one after the other, without gaps</td></tr></table></div>`,
+  questions: [
+    { q: "What does it mean that the genetic code is redundant?",
+      options: ["*Most amino acids have more than one codon", "One codon stands for several amino acids", "The code differs in every person", "The codons overlap", "Half of the codons have no meaning"],
+      why: "There are 64 codons but only 20 standard amino acids. Each codon still has only one meaning." },
+    { q: "Which statements about the genetic code are correct?",
+      options: ["*Three bases form one codon", "*There are 64 codons", "*It is almost the same in all living things", "One codon can stand for several amino acids", "Neighbouring codons overlap"],
+      why: "Each codon has only one meaning, and codons are read one after the other." },
+    { q: "Which of these are stop codons?",
+      options: ["*UAA", "*UAG", "*UGA", "AUG", "GGG"],
+      why: "AUG is the start codon and stands for methionine. GGG stands for glycine." },
+    { q: "Which way can genetic information not flow, according to the central dogma?",
+      options: ["*From protein to RNA", "From DNA to DNA", "From DNA to RNA", "From RNA to protein", "From RNA to DNA"],
+      why: "RNA to DNA is possible with reverse transcriptase, but information never comes back from a protein." }
+  ] },
+{ topic: "tRNA, the adapter", slides: "11–16",
+  learn: `<p><strong>tRNA</strong> connects the language of nucleotides with the language of proteins. It has about 80 nucleotides and two important places:</p>
+<ul><li>The <strong>anticodon</strong> pairs with the codon of the mRNA.</li><li>The <strong>3' end</strong> carries the amino acid.</li></ul>
+<p>The enzyme <strong>aminoacyl-tRNA synthetase</strong> loads the right amino acid onto its tRNA. This costs <strong>ATP</strong>. Usually there is one enzyme for each amino acid. The bond stores energy, which is used later to form the peptide bond.</p>
+<p><strong>Wobble:</strong> only the first two bases of a codon have to pair exactly. The <strong>third base</strong> can wobble. So one tRNA can read more than one codon, and the cell needs fewer tRNAs.</p>`,
+  questions: [
+    { q: "Which part of the tRNA pairs with the mRNA?",
+      options: ["*The anticodon", "The 3' end", "The 5' cap", "The poly(A) tail", "The amino acid"],
+      why: "The 3' end carries the amino acid. Cap and poly(A) tail belong to the mRNA." },
+    { q: "What does an aminoacyl-tRNA synthetase do?",
+      options: ["*It loads an amino acid onto its tRNA", "It joins two amino acids", "It copies tRNA into DNA", "It removes introns", "It releases the finished protein"],
+      why: "This step uses ATP. Peptide bonds are formed by the ribosome." },
+    { q: "Which statements about tRNA are correct?",
+      options: ["*It carries an amino acid at its 3' end", "*One tRNA can read more than one codon", "It carries the code for a whole protein", "It is translated into protein", "It forms the core of the ribosome"],
+      why: "mRNA carries the code for a protein, and rRNA forms the core of the ribosome." },
+    { q: "At which position of the codon is wobble possible?",
+      options: ["*Third", "First", "Second", "First and second", "All three"],
+      why: "The first two bases have to pair exactly." }
+  ] },
+{ topic: "The ribosome", slides: "19, 26, 32",
+  learn: `<p>The ribosome consists of <strong>rRNA</strong> and proteins. The rRNA makes up about two thirds and <strong>forms the peptide bonds</strong>. So the ribosome is a <strong>ribozyme</strong>.</p>
+<div class="scroll"><table><tr><th>Subunit (eukaryotes)</th><th>Job</th></tr><tr><td>Small (<strong>40S</strong>)</td><td>Binds the mRNA</td></tr><tr><td>Large (<strong>60S</strong>)</td><td>Forms the peptide bonds</td></tr></table></div>
+<p>There are three places for tRNA:</p>
+<ul><li><strong>A</strong> (aminoacyl): the new tRNA arrives</li><li><strong>P</strong> (peptidyl): holds the growing chain</li><li><strong>E</strong> (exit): the empty tRNA leaves</li></ul>
+<p>Some ribosomes are free in the cytosol. Others are bound to the <strong>rough ER</strong>. Many ribosomes can read one mRNA at the same time. This is a <strong>polyribosome</strong>.</p>`,
+  questions: [
+    { q: "Why is the ribosome called a ribozyme?",
+      options: ["*Its RNA forms the peptide bonds", "It consists only of protein", "It breaks down RNA", "It contains DNA", "It makes ribose"],
+      why: "A ribozyme is an RNA that works as an enzyme." },
+    { q: "In which order does a tRNA pass through the ribosome?",
+      options: ["*A → P → E", "E → P → A", "P → A → E", "A → E → P", "P → E → A"],
+      why: "It arrives at A, holds the chain at P and leaves at E." },
+    { q: "Which statements about ribosomes are correct?",
+      options: ["*They consist of rRNA and proteins", "*They have a small and a large subunit", "*Some are bound to the ER", "Only one ribosome can read an mRNA at a time", "They work inside lysosomes"],
+      why: "Several ribosomes on one mRNA form a polyribosome. This makes protein production faster." }
+  ] },
+{ topic: "Three stages of translation", slides: "20–33",
+  learn: `<ol><li><strong>Initiation:</strong> the small subunit with the first tRNA (methionine) binds near the <strong>5' cap</strong>. It moves along the mRNA until it finds the start codon <strong>AUG</strong>. In eukaryotes, AUG lies in the <strong>Kozak sequence</strong>. Then the large subunit joins.</li>
+<li><strong>Elongation:</strong> a new tRNA arrives, a <strong>peptide bond</strong> is formed, and the ribosome moves on by one codon.</li>
+<li><strong>Termination:</strong> at a stop codon, a <strong>release factor</strong> binds in place of a tRNA. The finished chain is released.</li></ol>
+<p>Cap and poly(A) tail are connected by proteins, so the mRNA forms a <strong>closed loop</strong>. This shows that the mRNA is complete.</p>
+<p>The mRNA is read from <strong>5' to 3'</strong>. Translation is mostly controlled at <strong>initiation</strong>.</p>`,
+  questions: [
+    { q: "What happens during elongation?",
+      options: ["*A new tRNA arrives", "*A peptide bond is formed", "*The ribosome moves on by one codon", "The small subunit searches for AUG", "The finished chain is released"],
+      why: "The search for AUG belongs to initiation, and the release of the chain to termination." },
+    { q: "What happens at a stop codon?",
+      options: ["*A release factor binds", "A tRNA with methionine binds", "The mRNA is copied", "The ribosome goes back to the start", "The large subunit joins"],
+      why: "There is normally no tRNA for a stop codon. The release factor makes the ribosome release the chain." },
+    { q: "Which statements about initiation in eukaryotes are correct?",
+      options: ["*The small subunit binds near the 5' cap", "*It searches for the start codon", "*The first amino acid is methionine", "It starts at the poly(A) tail and moves to the cap", "It takes place in the nucleolus"],
+      why: "The mRNA is read from 5' to 3', and translation takes place in the cytosol." },
+    { q: "At which stage is translation mostly controlled?",
+      options: ["*Initiation", "Elongation", "Termination", "Release of the chain", "Splicing"],
+      why: "It saves the most energy to decide before the protein is made. Splicing is not part of translation." }
+  ] },
+{ topic: "Folding with chaperones", slides: "35–41",
+  learn: `<p>A new protein has to fold correctly. <strong>Chaperones</strong> help. They cover hydrophobic parts, so that proteins do not stick together. Many are called <strong>heat-shock proteins (Hsp)</strong>, because the cell makes more of them when it is hot.</p>
+<div class="scroll"><table><tr><th>Helper</th><th>What it does</th></tr><tr><td><strong>Hsp70</strong></td><td>Binds to short hydrophobic parts of the new chain. Uses ATP</td></tr><tr><td><strong>Hsp60</strong> (chaperonin)</td><td>Forms a chamber in which the protein can fold in peace. Uses ATP</td></tr><tr><td><strong>PDI</strong> (protein disulfide isomerase)</td><td>Forms and corrects <strong>disulfide bonds</strong> in the ER</td></tr></table></div>
+<p>If proteins fold wrongly, their hydrophobic parts are exposed and they <strong>clump together</strong> (aggregate). This is typical of many brain diseases, for example the amyloid in <strong>Alzheimer's disease</strong>.</p>`,
+  questions: [
+    { q: "What do chaperones do?",
+      options: ["*They help proteins to fold", "They break down mRNA", "They copy DNA", "They carry amino acids to the ribosome", "They cut proteins into pieces"],
+      why: "They cover hydrophobic parts, so that new proteins do not clump together." },
+    { q: "Why do wrongly folded proteins clump together?",
+      options: ["*Their hydrophobic parts are exposed", "They have lost their peptide bonds", "They contain too much RNA", "They are too small", "They are all negatively charged"],
+      why: "Hydrophobic parts normally lie inside. If they are exposed, they stick to each other." },
+    { q: "Which statements about heat-shock proteins are correct?",
+      options: ["*Many of them are chaperones", "*The cell makes more of them when it is hot", "*Hsp70 uses ATP", "They unfold all proteins of the cell", "They are found only in the blood"],
+      why: "Heat makes proteins unfold, so the cell needs more help with folding." }
+  ] },
+{ topic: "Changes after translation", slides: "42–47",
+  learn: `<p>Many proteins are changed covalently after translation:</p>
+<div class="scroll"><table><tr><th>Change</th><th>What to know</th></tr>
+<tr><td><strong>Cutting</strong></td><td><strong>Insulin</strong> is made as a longer precursor. Pieces are cut off in the ER and in the vesicles</td></tr>
+<tr><td><strong>Phosphorylation</strong></td><td>A reversible switch on serine, threonine or tyrosine</td></tr>
+<tr><td><strong>Ubiquitination</strong></td><td>The small protein ubiquitin is attached to <strong>lysine</strong> by the enzymes <strong>E1, E2 and E3</strong>. A chain linked through <strong>Lys48</strong> sends the protein to the <strong>proteasome</strong>, where it is broken down</td></tr>
+<tr><td><strong>N-linked sugars</strong></td><td>Start in the <strong>ER</strong>. A whole branched chain is added</td></tr>
+<tr><td><strong>O-linked sugars</strong></td><td>Added in the <strong>Golgi complex</strong>, one sugar at a time</td></tr>
+<tr><td><strong>Lipids</strong></td><td>Anchor proteins in membranes</td></tr></table></div>`,
+  questions: [
+    { q: "What happens to a protein with a ubiquitin chain linked through Lys48?",
+      options: ["*It is broken down in the proteasome", "It is released from the cell", "It moves into the nucleus", "It is copied", "It becomes a membrane channel"],
+      why: "Other types of ubiquitin chains have other meanings, for example in signalling." },
+    { q: "Where do N-linked and O-linked glycosylation start?",
+      options: ["*N-linked in the ER, O-linked in the Golgi complex", "N-linked in the Golgi complex, O-linked in the ER", "Both in the nucleus", "Both in the mitochondria", "Both in the lysosomes"],
+      why: "N-linked chains are added as a whole block, O-linked sugars one by one." },
+    { q: "Which steps belong to the maturation of insulin?",
+      options: ["*The signal sequence is cut off", "*Disulfide bonds are formed", "*A piece of proinsulin is cut out", "It is attached to DNA", "It is translated a second time"],
+      why: "The mature insulin is stored in vesicles until it is released." },
+    { q: "Which enzymes attach ubiquitin to a protein?",
+      options: ["*E1", "*E2", "*E3", "RNA polymerase II", "Dicer"],
+      why: "They work one after the other: E1 activates ubiquitin, and E3 helps to choose the target." }
+  ] },
+{ topic: "Sorting proteins", slides: "49–53",
+  learn: `<p>A protein finds its place with a <strong>sorting signal</strong>. This is often a short stretch of amino acids, the <strong>signal sequence</strong>. Proteins without a signal stay in the cytosol. There are three ways:</p>
+<div class="scroll"><table><tr><th>Way</th><th>Where to</th><th>What is needed</th></tr>
+<tr><td><strong>Gated transport</strong></td><td>Nucleus, through the nuclear pores</td><td>A nuclear localization signal, <strong>importins</strong> and GTP. Small proteins (below 60 kDa) can diffuse</td></tr>
+<tr><td><strong>Transmembrane transport</strong></td><td>ER, mitochondria</td><td>A channel. The protein is usually <strong>unfolded</strong>. For the ER, the particle SRP finds the signal sequence</td></tr>
+<tr><td><strong>Vesicular transport</strong></td><td>From the ER to the Golgi complex and further</td><td>Vesicles</td></tr></table></div>
+<p>After arrival in the ER, the signal sequence is often cut off by the enzyme <strong>signal peptidase</strong>.</p>`,
+  questions: [
+    { q: "Where does a protein without any sorting signal stay?",
+      options: ["*In the cytosol", "In the nucleus", "In the ER", "In the lysosome", "In the cell membrane"],
+      why: "The cytosol is the default place, because translation starts there." },
+    { q: "Which molecules bring a large protein into the nucleus?",
+      options: ["*Importins", "Kinesins", "Clathrin", "SNAREs", "Release factors"],
+      why: "Importins bind to the nuclear localization signal and pass through the nuclear pore. This needs GTP." },
+    { q: "Which pairs of transport way and destination are correct?",
+      options: ["*Gated transport – nucleus", "*Transmembrane transport – ER", "*Vesicular transport – Golgi complex", "Gated transport – lysosome", "Vesicular transport – nucleus"],
+      why: "The nucleus is entered through pores, not with vesicles." }
+  ] },
+{ topic: "Transport with vesicles", slides: "54–55",
+  learn: `<p>How a vesicle travels:</p>
+<ol><li>A <strong>coat</strong> of proteins forms and bends the membrane.</li><li>The vesicle <strong>buds</strong> and is cut off.</li><li>It loses its coat.</li><li>Active <strong>Rab proteins</strong> (with GTP) help it to find the right target membrane and hold it there.</li><li><strong>SNARE proteins</strong> pull the membranes together and they <strong>fuse</strong>.</li></ol>
+<div class="scroll"><table><tr><th>Coat</th><th>Route</th></tr><tr><td><strong>COPII</strong></td><td>From the ER <strong>towards the Golgi complex</strong></td></tr><tr><td><strong>COPI</strong></td><td><strong>Back to the ER</strong></td></tr><tr><td><strong>Clathrin</strong></td><td>From the <em>trans</em>-Golgi to other compartments, and endocytosis at the cell membrane</td></tr></table></div>
+<p>Without a special signal, secretory proteins go from the Golgi complex to the cell membrane.</p>`,
+  questions: [
+    { q: "Which coat is used for vesicles from the ER towards the Golgi complex?",
+      options: ["*COPII", "COPI", "Clathrin", "Actin", "Lamin"],
+      why: "COPI vesicles bring ER proteins back. Clathrin is used at the <em>trans</em>-Golgi and the cell membrane." },
+    { q: "In which order does vesicle transport take place?",
+      options: ["*Coat forms → budding → coat is lost → fusion", "Fusion → budding → coat forms → coat is lost", "Budding → fusion → coat forms → coat is lost", "Coat is lost → coat forms → fusion → budding", "Coat forms → fusion → budding → coat is lost"],
+      why: "The coat has to come off before the vesicle can fuse with its target." },
+    { q: "What is the job of Rab proteins?",
+      options: ["*They help the vesicle to find the right membrane", "They form the coat", "They cut the vesicle off", "They break down the cargo", "They translate the mRNA"],
+      why: "They are active when GTP is bound. The SNAREs then carry out the fusion." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

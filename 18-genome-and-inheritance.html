@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18. Genome and inheritance: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>18. Genome and inheritance</h1>
+<p>25 questions in 8 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="19-transcription.html">Next: 19. Transcription and RNA processing</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Mendel's laws", slides: "7–14",
+  learn: `<p>We have two copies of most genes, one from each parent. Different versions of a gene are called <strong>alleles</strong>.</p>
+<ul><li><strong>Homozygous:</strong> two equal alleles. <strong>Heterozygous:</strong> two different alleles.</li><li><strong>Genotype:</strong> the alleles. <strong>Phenotype:</strong> the visible trait.</li><li>A <strong>dominant</strong> allele shows even if there is only one copy. A <strong>recessive</strong> one needs two copies.</li></ul>
+<ol><li><strong>Uniformity:</strong> if you cross two different purebred parents, all children (F1) look the same.</li>
+<li><strong>Segregation:</strong> if you cross two F1 plants, the traits split again. Phenotype <strong>3 : 1</strong>, genotype <strong>1 : 2 : 1</strong>.</li>
+<li><strong>Independence:</strong> two traits are inherited independently. This gives <strong>9 : 3 : 3 : 1</strong>, but only if the genes lie on different chromosomes or far apart.</li></ol>`,
+  questions: [
+    { q: "Two heterozygous plants (Yg) are crossed. Yellow is dominant over green. Which colours do you expect?",
+      options: ["*Yellow and green, 3 : 1", "Yellow and green, 1 : 1", "Yellow and green, 1 : 3", "Only yellow", "Only green"],
+      why: "The genotypes are YY : Yg : gg = 1 : 2 : 1. Only gg is green." },
+    { q: "What does Mendel's law of uniformity say?",
+      options: ["*All F1 children of purebred parents look the same", "All F2 children look the same", "All traits are inherited together", "All parents have the same alleles", "All genes lie on one chromosome"],
+      why: "All F1 plants get one allele from each parent, so all have the same genotype." },
+    { q: "Which statements about a recessive allele are correct?",
+      options: ["*It shows when both copies are recessive", "*It can be hidden in a heterozygous person", "*It can still be passed on to children", "It always shows with a single copy", "It is always harmful"],
+      why: "A healthy carrier has one recessive allele and can pass it on. Recessive does not mean harmful." }
+  ] },
+{ topic: "How our genomes differ", slides: "16–21, 43",
+  learn: `<p>A variant that is found in <strong>more than 1%</strong> of a population is called a <strong>polymorphism</strong>. Types:</p>
+<div class="scroll"><table><tr><th>Type</th><th>What differs</th></tr>
+<tr><td><strong>SNP</strong></td><td>A single base. About one every 500 to 1000 bases</td></tr>
+<tr><td><strong>Microsatellite</strong></td><td>The number of short repeats, for example CACACA</td></tr>
+<tr><td><strong>CNV</strong> (copy number variation)</td><td>The number of copies of a large piece</td></tr>
+<tr><td><strong>RFLP</strong></td><td>A cutting site of a restriction enzyme, so the pieces have different lengths</td></tr></table></div>
+<p>A <strong>haplotype</strong> is a combination of several SNPs that lie close together and are inherited as one block.</p>
+<p>Most differences between people lie in <strong>introns and other noncoding regions</strong>.</p>`,
+  questions: [
+    { q: "What is a single nucleotide polymorphism (SNP)?",
+      options: ["*A difference in one base", "A missing chromosome", "An additional chromosome", "A long repeated sequence", "A gene from a virus"],
+      why: "SNPs are the most frequent type of difference between people." },
+    { q: "Which of these are types of polymorphisms?",
+      options: ["*SNP", "*Copy number variation", "*Microsatellite", "Okazaki fragment", "Nucleosome"],
+      why: "Okazaki fragments are formed when DNA is copied. Nucleosomes pack the DNA." },
+    { q: "How frequent must a variant be to be called a polymorphism?",
+      options: ["*More than 1% of the population", "More than 10% of the population", "More than 25% of the population", "More than 50% of the population", "Found in everybody"],
+      why: "Rarer variants are usually called mutations." },
+    { q: "What differs between people at a microsatellite?",
+      options: ["*The number of short repeats", "The number of chromosomes", "The genetic code", "The sugar in the DNA", "The type of histone"],
+      why: "The number can be measured with PCR and a gel. This is also used for genetic tests." }
+  ] },
+{ topic: "Mixing genes, and the frequency of alleles", slides: "22–24",
+  learn: `<p>Every egg and every sperm is different. There are two reasons in <strong>meiosis</strong>:</p>
+<ul><li><strong>Random distribution:</strong> each cell gets one chromosome of each of the 23 pairs. This gives 2<sup>23</sup>, about <strong>8.4 million</strong> combinations.</li><li><strong>Crossing over:</strong> matching chromosomes exchange pieces.</li></ul>
+<p>The <strong>Hardy-Weinberg equilibrium</strong> connects alleles and genotypes in a population. p and q are the frequencies of the two alleles:</p>
+<p><strong>p + q = 1</strong> and <strong>p² + 2pq + q² = 1</strong></p>
+<p>Example: a recessive disease affects 1 in 10,000 people.</p>
+<ol><li>q² = 0.0001, so q = 0.01</li><li>p = 0.99</li><li>Carriers: 2pq = 2 × 0.99 × 0.01 ≈ 0.02, which is <strong>1 in 50</strong></li></ol>
+<p>So carriers are much more frequent than patients.</p>`,
+  questions: [
+    { q: "What creates genetic variety in eggs and sperm?",
+      options: ["*Random distribution of the chromosomes", "*Crossing over", "Translation", "Splicing", "Mitosis"],
+      why: "Both happen in meiosis. Mitosis produces identical cells." },
+    { q: "A recessive disease affects 1 in 10,000 people. How many people are carriers?",
+      options: ["*About 1 in 50", "About 1 in 100", "About 1 in 1,000", "About 1 in 5,000", "About 1 in 10,000"],
+      why: "q = 0.01 and p = 0.99, so 2pq ≈ 0.02 = 1 in 50." },
+    { q: "What does 2pq stand for in the Hardy-Weinberg equation?",
+      options: ["*The frequency of heterozygous people", "The frequency of the recessive allele", "The frequency of sick people", "The number of chromosomes", "The number of mutations"],
+      why: "p² and q² are the frequencies of the two homozygous genotypes." }
+  ] },
+{ topic: "When Mendel's rules do not fit", slides: "25–28",
+  learn: `<div class="scroll"><table><tr><th>Type</th><th>What happens</th><th>Example</th></tr>
+<tr><td><strong>Intermediate</strong></td><td>The children look like a mixture</td><td>Red × white flower = pink</td></tr>
+<tr><td><strong>Codominant</strong></td><td>Both alleles show</td><td>Blood group AB</td></tr>
+<tr><td><strong>Multiple alleles</strong></td><td>More than two alleles in the population</td><td>HLA system</td></tr>
+<tr><td><strong>Linkage</strong></td><td>Genes close together are inherited together</td><td>1 centimorgan (cM) = 1% recombination</td></tr>
+<tr><td><strong>X-linked</strong></td><td>Mostly males are affected, because they have only one X</td><td>Colour blindness, Duchenne muscular dystrophy</td></tr>
+<tr><td><strong>Mitochondrial</strong></td><td>Inherited only from the <strong>mother</strong></td><td>Leber's hereditary optic neuropathy</td></tr></table></div>`,
+  questions: [
+    { q: "A person has blood group AB. Which type of inheritance is this?",
+      options: ["*Codominant", "Intermediate", "Recessive", "X-linked", "Mitochondrial"],
+      why: "Both alleles, A and B, show fully. In intermediate inheritance you would see a mixture." },
+    { q: "From whom do we inherit our mitochondrial DNA?",
+      options: ["*Only from the mother", "Only from the father", "Half from each parent", "From the grandfather", "It is made new in each person"],
+      why: "The egg provides the mitochondria of the embryo." },
+    { q: "Why does colour blindness affect mostly men?",
+      options: ["*The gene lies on the X chromosome", "*Men have only one X chromosome", "The gene lies on the Y chromosome", "Men have more mitochondria", "Women do not have this gene"],
+      why: "Women have a second X chromosome, and its healthy copy is usually enough." },
+    { q: "Two genes lie very close together on the same chromosome. What follows?",
+      options: ["*They are usually inherited together", "They are always inherited independently", "They become one gene", "They cannot mutate", "Both are always recessive"],
+      why: "This is called linkage. Crossing over between them is rare." }
+  ] },
+{ topic: "Imprinting", slides: "29–30",
+  learn: `<p>For most genes it does not matter which parent they come from. For <strong>imprinted</strong> genes it does. Only the copy from the mother <strong>or</strong> only the copy from the father is active. The other one is silenced by <strong>DNA methylation</strong>.</p>
+<p>The marks are set when eggs and sperm are made. They are kept in later cell divisions.</p>
+<p>Example: a piece of <strong>chromosome 15</strong> is missing. The disease depends on the parent:</p>
+<ul><li>missing on the chromosome from the <strong>m</strong>other: <strong>Angelman syndrome</strong></li><li>missing on the chromosome from the <strong>f</strong>ather: <strong>Prader-Willi syndrome</strong></li></ul>
+<p>Memory aid: <strong>P</strong>rader-Willi = <strong>p</strong>aternal, Angel<strong>m</strong>an = <strong>m</strong>aternal.</p>`,
+  questions: [
+    { q: "What is genetic imprinting?",
+      options: ["*A gene is active only from one parent", "A gene is copied many times", "A gene moves to another chromosome", "A gene is lost in all cells", "A gene is changed by a virus"],
+      why: "The copy from the other parent is silenced by DNA methylation." },
+    { q: "Which pairs of syndrome and origin of the deletion on chromosome 15 are correct?",
+      options: ["*Angelman – from the mother", "*Prader-Willi – from the father", "Angelman – from the father", "Prader-Willi – from the mother", "Both – always from both parents"],
+      why: "The same piece is missing, but the effect depends on the parent." }
+  ] },
+{ topic: "Chromosomes and jumping genes", slides: "31–36",
+  learn: `<p><strong>Down syndrome</strong> is a <strong>trisomy 21</strong>: there are three copies of chromosome 21. In about 95% of cases, the cause is <strong>non-disjunction</strong>. This means that the chromosomes do not separate correctly in meiosis.</p>
+<p><strong>Transposons</strong> are pieces of DNA that can move within the genome:</p>
+<div class="scroll"><table><tr><th>Type</th><th>How it moves</th></tr><tr><td><strong>DNA transposon</strong></td><td><strong>Cut and paste</strong>, with the enzyme transposase</td></tr><tr><td><strong>Retrotransposon</strong></td><td><strong>Copy and paste</strong>. It is copied into RNA and then back into DNA with <strong>reverse transcriptase</strong></td></tr></table></div>
+<p>Retrotransposons are the most frequent mobile elements in mammals. Examples: <strong>LINEs and SINEs</strong>. If a transposon jumps into a gene, it can cause a mutation.</p>`,
+  questions: [
+    { q: "What causes most cases of Down syndrome?",
+      options: ["*Chromosomes do not separate correctly in meiosis", "A single wrong base in one gene", "A missing X chromosome", "A virus infection", "A defect in the mitochondria"],
+      why: "This is called non-disjunction. The child then has three copies of chromosome 21." },
+    { q: "Which statements about retrotransposons are correct?",
+      options: ["*They move by copy and paste", "*They use RNA as a step in between", "*LINEs belong to them", "They leave their old place empty", "They consist of protein"],
+      why: "DNA transposons are cut out of their old place. Retrotransposons stay there and a copy is added." }
+  ] },
+{ topic: "Mutations and repair", slides: "39–43",
+  learn: `<p>Mutations come from copying errors, radiation or chemicals. If one base is replaced in a gene:</p>
+<div class="scroll"><table><tr><th>Type</th><th>Effect on the protein</th></tr><tr><td><strong>Silent</strong></td><td>Same amino acid</td></tr><tr><td><strong>Missense</strong></td><td>Another amino acid</td></tr><tr><td><strong>Nonsense</strong></td><td>A stop codon: the protein is too short</td></tr></table></div>
+<p>If one or two bases are added or lost, the whole reading frame moves: <strong>frameshift</strong>.</p>
+<ul><li><strong>Transition:</strong> purine ↔ purine (A ↔ G) or pyrimidine ↔ pyrimidine (C ↔ T). More frequent.</li><li><strong>Transversion:</strong> purine ↔ pyrimidine</li></ul>
+<p><strong>Repair systems:</strong></p>
+<ul><li>Base excision repair: single damaged bases</li><li>Mismatch repair: copying errors</li><li>Nucleotide excision repair: larger damage</li><li>Homology-directed repair and end joining: breaks of both strands</li></ul>`,
+  questions: [
+    { q: "A mutation turns a codon into a stop codon. What is it called?",
+      options: ["*Nonsense mutation", "Missense mutation", "Silent mutation", "Transition", "Frameshift mutation"],
+      why: "The protein ends too early. In a missense mutation, only one amino acid changes." },
+    { q: "Which changes cause a frameshift?",
+      options: ["*Loss of one base", "*Insertion of two bases", "Loss of three bases", "Replacement of one base", "Insertion of three bases"],
+      why: "Codons have three bases. The reading frame moves if the number is not a multiple of three." },
+    { q: "Which of these are transitions?",
+      options: ["*A to G", "*C to T", "A to C", "G to T", "A to T"],
+      why: "In a transition, a purine replaces a purine or a pyrimidine replaces a pyrimidine." },
+    { q: "Which system repairs errors made during DNA copying?",
+      options: ["*Mismatch repair", "Nucleotide excision repair", "End joining", "Glycolysis", "Splicing"],
+      why: "It finds base pairs that do not match. End joining repairs breaks of both strands." }
+  ] },
+{ topic: "Fragile X syndrome and complex traits", slides: "4–6, 38, 44–46",
+  learn: `<p><strong>Fragile X syndrome</strong> (Martin-Bell syndrome) is the most frequent inherited form of intellectual disability. In the gene <strong>FMR1</strong> on the X chromosome, the triplet <strong>CGG</strong> is repeated too often:</p>
+<div class="scroll"><table><tr><th>Number of CGG repeats</th><th>Meaning</th></tr><tr><td>Below 50</td><td>Normal</td></tr><tr><td>50 to 200</td><td><strong>Premutation</strong>: risk of a tremor/ataxia disease later in life. The number can grow in the next generation</td></tr><tr><td>Above 200</td><td><strong>Fragile X syndrome</strong>: the gene is methylated and silenced</td></tr></table></div>
+<p>Males are affected more often than females.</p>
+<p>Most traits, for example body size or schizophrenia, depend on <strong>many genes and the environment</strong>. They are called <strong>multifactorial</strong>. <strong>Incomplete penetrance</strong> means that not everybody with the allele shows the trait.</p>`,
+  questions: [
+    { q: "Which change causes fragile X syndrome?",
+      options: ["*More than 200 CGG repeats in FMR1", "A third copy of chromosome 21", "A missing Y chromosome", "A deletion on chromosome 15", "A mutation in mitochondrial DNA"],
+      why: "The long repeat leads to methylation, and the gene is silenced." },
+    { q: "Which statements about fragile X syndrome are correct?",
+      options: ["*The gene is silenced", "*Males are affected more often", "*It can cause intellectual disability", "It is caused by too much of the FMR1 protein", "It is inherited only from the father"],
+      why: "Males have only one X chromosome. The FMR1 protein is missing." },
+    { q: "What does incomplete penetrance mean?",
+      options: ["*Not everybody with the allele shows the trait", "The allele is found in everybody", "The allele cannot be inherited", "The gene is only half as long", "The trait shows only in plants"],
+      why: "Other genes or the environment also play a role." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

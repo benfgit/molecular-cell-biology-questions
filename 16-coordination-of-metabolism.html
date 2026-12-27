@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16. Coordination of metabolism: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>16. Coordination of metabolism</h1>
+<p>20 questions in 7 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="17-nucleic-acids.html">Next: 17. Nucleotides and nucleic acids</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Organs work together", slides: "7–9",
+  learn: `<p>The organs exchange fuel through the <strong>blood</strong>:</p>
+<div class="scroll"><table><tr><th>Organ</th><th>Gives to the blood</th><th>Takes from the blood</th></tr>
+<tr><td>Liver</td><td>Glucose, ketone bodies</td><td>Lactate, glycerol, fatty acids</td></tr>
+<tr><td>Fat tissue</td><td>Fatty acids, glycerol</td><td>Glucose, fats</td></tr>
+<tr><td>Muscle</td><td>Lactate</td><td>Glucose, fatty acids, ketone bodies</td></tr>
+<tr><td>Brain</td><td></td><td>Glucose, ketone bodies</td></tr></table></div>
+<p>Fats, carbohydrates and proteins are broken down in the same order:</p>
+<ol><li>into their building blocks: fatty acids and glycerol, sugars, amino acids</li><li>into <strong>acetyl-CoA</strong></li><li>in the <strong>citric acid cycle</strong> and the respiratory chain, which make ATP</li></ol>
+<p><strong>Catabolism</strong> means breaking down, <strong>anabolism</strong> means building up.</p>`,
+  questions: [
+    { q: "Into which common molecule are fats, sugars and many amino acids broken down?",
+      options: ["*Acetyl-CoA", "Glycogen", "Urea", "Lactate", "Cholesterol"],
+      why: "Acetyl-CoA enters the citric acid cycle. All breakdown pathways meet here." },
+    { q: "Which fuels does the liver give to other organs?",
+      options: ["*Glucose", "*Ketone bodies", "Glycogen", "Oxygen", "Urea"],
+      why: "Glycogen stays inside the cell. Urea is waste, not fuel." },
+    { q: "What does the word catabolism mean?",
+      options: ["*Breaking down molecules", "Building up molecules", "Transporting molecules", "Copying DNA", "Storing fat"],
+      why: "Catabolism usually releases energy. Anabolism builds up molecules and needs energy." }
+  ] },
+{ topic: "Three junctions of metabolism", slides: "16–19",
+  learn: `<p>At three molecules, several pathways meet. The cell decides there which way to go:</p>
+<div class="scroll"><table><tr><th>Junction</th><th>Possible ways</th></tr>
+<tr><td><strong>Glucose-6-phosphate</strong></td><td>Glycolysis, glycogen synthesis, pentose phosphate pathway, or back to glucose</td></tr>
+<tr><td><strong>Pyruvate</strong></td><td>Lactate, alanine, oxaloacetate (for gluconeogenesis) or acetyl-CoA</td></tr>
+<tr><td><strong>Acetyl-CoA</strong></td><td>Citric acid cycle, fatty acids, cholesterol or ketone bodies</td></tr></table></div>
+<p>One step is a one-way street: <strong>pyruvate → acetyl-CoA</strong>. Because of this, humans <strong>cannot make glucose from fatty acids</strong>.</p>`,
+  questions: [
+    { q: "Which three molecules are the main junctions of metabolism?",
+      options: ["*Glucose-6-phosphate", "*Pyruvate", "*Acetyl-CoA", "Urea", "Uric acid"],
+      why: "Urea and uric acid are end products. They are not used any further." },
+    { q: "Which ways can glucose-6-phosphate take?",
+      options: ["*Glycolysis", "*Glycogen synthesis", "*Pentose phosphate pathway", "Urea cycle", "β-oxidation"],
+      why: "The urea cycle uses ammonia, and β-oxidation uses fatty acids." },
+    { q: "What can the cell make directly from pyruvate?",
+      options: ["*Lactate", "*Alanine", "*Acetyl-CoA", "Cholesterol", "Glycogen"],
+      why: "Cholesterol is made from acetyl-CoA. Glycogen is made from glucose units." }
+  ] },
+{ topic: "Pacemaker enzymes and ways of control", slides: "20–21",
+  learn: `<p>In each pathway, one step sets the speed. The enzyme of this step is called the <strong>pacemaker enzyme</strong>. The cell controls it in three ways:</p>
+<div class="scroll"><table><tr><th>Way</th><th>What happens</th><th>Speed</th></tr>
+<tr><td><strong>Transcription control</strong></td><td>The cell makes more or less enzyme</td><td>Slow (hours)</td></tr>
+<tr><td><strong>Control by metabolites</strong></td><td>Small molecules bind to the enzyme and change its activity</td><td>Very fast</td></tr>
+<tr><td><strong>Interconversion</strong></td><td>The enzyme is switched on or off, mostly by adding or removing phosphate</td><td>Fast (minutes)</td></tr></table></div>
+<p><strong>Negative feedback:</strong> the end product slows down the pacemaker enzyme. So the cell does not waste material.</p>`,
+  questions: [
+    { q: "What is a pacemaker enzyme?",
+      options: ["*An enzyme that sets the speed of a pathway", "The fastest enzyme of a pathway", "An enzyme that makes the heart beat", "The last enzyme of every pathway", "An enzyme that cannot be controlled"],
+      why: "It works at a slow, irreversible step. This makes it a good place for control." },
+    { q: "How can the cell control pacemaker enzymes?",
+      options: ["*Through transcription", "*Through metabolites that bind to the enzyme", "*By adding or removing phosphate", "By changing the genetic code", "By changing the equilibrium of the reaction"],
+      why: "Transcription control is slow, the other two are fast. Enzymes never change the equilibrium." },
+    { q: "Which way of control is the slowest?",
+      options: ["*Transcription control", "Binding of ATP to the enzyme", "Binding of citrate to the enzyme", "Phosphorylation", "Dephosphorylation"],
+      why: "The cell first has to make mRNA and then new protein. This takes hours." }
+  ] },
+{ topic: "Controlling glucose use", slides: "15, 22",
+  learn: `<p><strong>Phosphofructokinase</strong> is the most important pacemaker of <strong>glycolysis</strong>. It measures the energy of the cell:</p>
+<ul><li><strong>Slowed down by</strong> ATP, citrate and low pH: there is enough energy</li><li><strong>Speeded up by</strong> AMP, ADP and fructose-2,6-bisphosphate: energy is needed</li></ul>
+<p>Glycolysis and gluconeogenesis are controlled in <strong>opposite ways</strong>, so they do not run at full speed at the same time.</p>
+<p>The <strong>first step</strong> of glucose use adds a phosphate. There are two enzymes for it:</p>
+<div class="scroll"><table><tr><th>Enzyme</th><th>Where</th><th>K<sub>m</sub></th></tr><tr><td>Hexokinase</td><td>Most cells</td><td>0.1 mM (high affinity)</td></tr><tr><td>Glucokinase</td><td>Liver</td><td>5 mM (low affinity)</td></tr></table></div>
+<p>So the liver takes up and stores a lot of glucose <strong>only when there is plenty</strong>, for example after a meal. Brain and muscle can still use glucose when there is little.</p>`,
+  questions: [
+    { q: "Which enzyme is the most important pacemaker of glycolysis?",
+      options: ["*Phosphofructokinase", "Glycogen synthase", "Acetyl-CoA carboxylase", "Lactate dehydrogenase", "Glutamate dehydrogenase"],
+      why: "Glycogen synthase builds glycogen, and acetyl-CoA carboxylase starts the synthesis of fatty acids." },
+    { q: "Which signals speed up phosphofructokinase?",
+      options: ["*AMP", "*ADP", "*Fructose-2,6-bisphosphate", "ATP", "Citrate"],
+      why: "Much AMP and ADP means that energy is short. ATP and citrate show that there is enough energy." },
+    { q: "Glucokinase in the liver has a K<sub>m</sub> of 5 mM. What is the advantage?",
+      options: ["*The liver stores glucose only when there is plenty", "The liver takes glucose away from the brain", "The liver works without glucose", "Glucokinase is always at its maximum speed", "Glucose cannot enter the liver"],
+      why: "Its affinity is low, so it works well only at high blood sugar, for example after a meal." }
+  ] },
+{ topic: "Controlling glycogen", slides: "24–25",
+  learn: `<p>Glycogen is built and broken down by two different enzymes:</p>
+<ul><li><strong>Glycogen synthase</strong> builds glycogen</li><li><strong>Glycogen phosphorylase</strong> breaks it down</li></ul>
+<p><strong>When the body needs glucose:</strong></p>
+<ol><li><strong>Adrenaline</strong> (muscle) or <strong>glucagon</strong> (liver) binds to its receptor.</li><li>Adenylate cyclase makes <strong>cAMP</strong>.</li><li>cAMP switches on <strong>protein kinase A</strong>.</li><li>Phosphate is added to both enzymes. Phosphorylase is switched <strong>on</strong>, synthase is switched <strong>off</strong>.</li></ol>
+<p>One signal therefore starts the breakdown and stops the synthesis. <strong>Insulin</strong> does the opposite: glycogen is built.</p>`,
+  questions: [
+    { q: "Which hormones start the breakdown of glycogen?",
+      options: ["*Adrenaline", "*Glucagon", "Insulin", "Vitamin D", "Estrogen"],
+      why: "Insulin does the opposite. It supports the building of glycogen after a meal." },
+    { q: "Which molecule carries the adrenaline signal inside the cell to protein kinase A?",
+      options: ["*cAMP", "ATP", "NADH", "Glucose", "Citrate"],
+      why: "Adenylate cyclase makes cAMP from ATP. It is a second messenger." },
+    { q: "Protein kinase A leads to phosphorylation of the glycogen enzymes. What happens?",
+      options: ["*Phosphorylase is switched on", "*Glycogen synthase is switched off", "Both enzymes are switched on", "Both enzymes are switched off", "More glycogen is built"],
+      why: "The same signal has opposite effects on the two enzymes. So breakdown and synthesis do not run at the same time." }
+  ] },
+{ topic: "Controlling fatty acids", slides: "10–12, 31",
+  learn: `<p>The pacemaker of fatty acid <strong>synthesis</strong> is <strong>acetyl-CoA carboxylase</strong>. It makes malonyl-CoA from acetyl-CoA.</p>
+<div class="scroll"><table><tr><th>Switched on by</th><th>Switched off by</th></tr>
+<tr><td><strong>Insulin</strong> (after a meal)</td><td><strong>Glucagon, adrenaline</strong> (fasting, stress)</td></tr>
+<tr><td><strong>Citrate</strong> (a lot of energy and acetyl-CoA)</td><td><strong>Palmitoyl-CoA</strong> (enough fatty acids)</td></tr>
+<tr><td></td><td><strong>AMP</strong> (little energy)</td></tr></table></div>
+<p>The energy sensor is <strong>AMPK</strong> (AMP-activated protein kinase). When energy is low, there is a lot of AMP. AMPK then <strong>phosphorylates</strong> acetyl-CoA carboxylase and switches it <strong>off</strong>. The cell stops building fat and burns it.</p>`,
+  questions: [
+    { q: "Which signals switch on the synthesis of fatty acids?",
+      options: ["*Insulin", "*Citrate", "Glucagon", "AMP", "Palmitoyl-CoA"],
+      why: "Insulin and citrate show that there is plenty of food and energy." },
+    { q: "What does AMPK react to?",
+      options: ["*Low energy in the cell", "High blood sugar", "Too much oxygen", "Damaged DNA", "A high amount of ATP"],
+      why: "When ATP is used up, AMP rises and activates AMPK." },
+    { q: "AMPK adds a phosphate to acetyl-CoA carboxylase. What follows?",
+      options: ["*The synthesis of fatty acids stops", "The synthesis of fatty acids speeds up", "Glycogen is built", "The enzyme makes more malonyl-CoA", "The cell stores more fat"],
+      why: "The enzyme is switched off by the phosphate. The cell burns fatty acids to get energy." }
+  ] },
+{ topic: "Controlling the citric acid cycle", slides: "23, 26",
+  learn: `<p>The speed of the citric acid cycle depends mainly on the ratio of <strong>NADH to NAD<sup>+</sup></strong>:</p>
+<ul><li><strong>Much NADH</strong>: the cell has enough energy. The cycle <strong>slows down</strong>.</li><li><strong>Much NAD<sup>+</sup></strong>: energy is needed. The cycle <strong>speeds up</strong>.</li></ul>
+<p>The entry to the cycle is also controlled. <strong>Pyruvate dehydrogenase</strong> turns pyruvate into acetyl-CoA. It is switched <strong>off by a kinase</strong> (adds phosphate) and <strong>on by a phosphatase</strong> (removes phosphate). Insulin switches it on.</p>`,
+  questions: [
+    { q: "What does a lot of NADH do to the citric acid cycle?",
+      options: ["*It slows the cycle down", "It speeds the cycle up", "It has no effect", "It turns the cycle into glycolysis", "It moves the cycle to the cytosol"],
+      why: "A lot of NADH means that there are enough electrons for making ATP." },
+    { q: "Which statements about pyruvate dehydrogenase are correct?",
+      options: ["*It makes acetyl-CoA from pyruvate", "*It is switched off by phosphorylation", "*Insulin switches it on", "It makes glucose from acetyl-CoA", "It works in the cell nucleus"],
+      why: "It connects glycolysis with the citric acid cycle and works in the mitochondria." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

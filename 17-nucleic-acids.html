@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17. Nucleotides and nucleic acids: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>17. Nucleotides and nucleic acids</h1>
+<p>25 questions in 7 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="18-genome-and-inheritance.html">Next: 18. Genome and inheritance</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Bases, nucleosides and nucleotides", slides: "2–8",
+  learn: `<p>There are two groups of bases:</p>
+<div class="scroll"><table><tr><th>Group</th><th>Bases</th><th>Structure</th></tr><tr><td><strong>Purines</strong></td><td>Adenine (A), guanine (G)</td><td>Two rings</td></tr><tr><td><strong>Pyrimidines</strong></td><td>Cytosine (C), thymine (T), uracil (U)</td><td>One ring</td></tr></table></div>
+<ul><li><strong>Nucleoside</strong> = base + sugar</li><li><strong>Nucleotide</strong> = base + sugar + phosphate</li></ul>
+<p>The sugar is deoxyribose in DNA and ribose in RNA. Ribose has one more –OH group, at carbon 2'.</p>
+<p><strong>Chargaff's rule:</strong> in double-stranded DNA there is as much A as T, and as much G as C. Example: 30% A means 30% T, so 20% G and 20% C.</p>
+<p>In 1953, <strong>Watson and Crick</strong> described the double helix. X-ray images by <strong>Rosalind Franklin</strong> and Maurice Wilkins were essential for this.</p>`,
+  questions: [
+    { q: "Which bases are purines?",
+      options: ["*Adenine", "*Guanine", "Cytosine", "Thymine", "Uracil"],
+      why: "Purines have two rings. Cytosine, thymine and uracil are pyrimidines with one ring." },
+    { q: "What does a nucleoside consist of?",
+      options: ["*Base and sugar", "Base, sugar and phosphate", "Base and phosphate", "Sugar and phosphate", "Two bases"],
+      why: "With a phosphate it is called a nucleotide." },
+    { q: "A double-stranded DNA contains 30% adenine. How much guanine does it contain?",
+      options: ["*20%", "30%", "40%", "60%", "70%"],
+      why: "A = T, so together they make up 60%. The other 40% are shared equally by G and C." }
+  ] },
+{ topic: "DNA strands and the double helix", slides: "9–14",
+  learn: `<p>Phosphodiester bonds join the nucleotides of a strand. Each strand has two different ends:</p>
+<ul><li><strong>5' end:</strong> a phosphate group</li><li><strong>3' end:</strong> an –OH group</li></ul>
+<p>Sequences are always read from <strong>5' to 3'</strong>. The two strands run in <strong>opposite</strong> directions.</p>
+<div class="scroll"><table><tr><th>Form</th><th>Turns</th><th>When</th></tr><tr><td><strong>B-DNA</strong></td><td>Right</td><td>The most common form in cells</td></tr><tr><td><strong>A-DNA</strong></td><td>Right</td><td>With little water, and in DNA–RNA hybrids</td></tr><tr><td><strong>Z-DNA</strong></td><td><strong>Left</strong></td><td>In sequences with many G and C</td></tr></table></div>
+<p>The helix has a wide <strong>major groove</strong> and a narrow <strong>minor groove</strong>. Proteins such as transcription factors can read the sequence there <strong>without opening</strong> the helix.</p>`,
+  questions: [
+    { q: "What is found at the 3' end of a DNA strand?",
+      options: ["*An –OH group", "A phosphate group", "An amino group", "A carboxyl group", "A methyl cap"],
+      why: "The phosphate group is at the 5' end." },
+    { q: "Which statements about B-DNA are correct?",
+      options: ["*It is the most common form in cells", "*It is right-handed", "*It has a major and a minor groove", "Its two strands run in the same direction", "It has only one strand"],
+      why: "The two strands run in opposite directions." },
+    { q: "Which form of DNA is left-handed?",
+      options: ["*Z-DNA", "A-DNA", "B-DNA", "All forms", "None of them"],
+      why: "A-DNA and B-DNA are right-handed. B-DNA is the most common form." },
+    { q: "A DNA strand has the sequence 5'-ATGC-3'. What is the matching strand?",
+      options: ["*5'-GCAT-3'", "5'-TACG-3'", "5'-ATGC-3'", "5'-CGTA-3'", "5'-AUGC-3'"],
+      why: "The strands run in opposite directions. Pairing gives 3'-TACG-5', which is read as 5'-GCAT-3'." },
+    { q: "How can a transcription factor recognize its DNA sequence?",
+      options: ["*It reads the edges of the bases in the grooves", "It has to cut the DNA first", "It has to separate the strands completely", "It reads the sugars in the backbone", "It turns the DNA into protein"],
+      why: "The base pairs look different from the outside, above all in the major groove." }
+  ] },
+{ topic: "Copying DNA: replication", slides: "15, 17",
+  learn: `<p>Before a cell divides, it copies its DNA:</p>
+<ol><li><strong>Helicase</strong> separates the two strands.</li><li><strong>DNA polymerase</strong> builds a new strand on each old strand. It works only in the direction <strong>5' → 3'</strong>.</li></ol>
+<p>Because the strands run in opposite directions, they are copied differently:</p>
+<ul><li><strong>Leading strand:</strong> copied in one piece</li><li><strong>Lagging strand:</strong> copied in short pieces, the <strong>Okazaki fragments</strong>. They are joined later</li></ul>
+<div class="scroll"><table><tr><th></th><th>Mitosis</th><th>Meiosis</th></tr><tr><td>For</td><td>Growth and repair</td><td>Eggs and sperm</td></tr><tr><td>Result</td><td>2 identical cells</td><td>4 different cells</td></tr><tr><td>Chromosomes</td><td>Full set (46)</td><td>Half set (23)</td></tr></table></div>`,
+  questions: [
+    { q: "Which statements about DNA replication are correct?",
+      options: ["*DNA polymerase works from 5' to 3'", "*Each old strand is used as a template", "*One strand is copied in short pieces", "Both strands are copied in one piece", "Ribosomes build the new strands"],
+      why: "Only the leading strand is copied in one piece. Ribosomes make proteins." },
+    { q: "Which enzyme separates the two DNA strands during replication?",
+      options: ["*Helicase", "DNA polymerase", "Ligase", "Reverse transcriptase", "Kinase"],
+      why: "DNA polymerase then builds the new strands." },
+    { q: "Why are there Okazaki fragments?",
+      options: ["*DNA polymerase works only from 5' to 3'", "DNA polymerase works only from 3' to 5'", "The DNA is damaged during copying", "Helicase cuts the DNA", "RNA is copied into protein"],
+      why: "The lagging strand points the wrong way, so it has to be copied in short pieces." },
+    { q: "Which statements about meiosis are correct?",
+      options: ["*It produces eggs and sperm", "*The cells have half the number of chromosomes", "It produces two identical cells", "It is used to repair the skin", "It takes place in neurons"],
+      why: "Mitosis produces two identical cells and is used for growth and repair." }
+  ] },
+{ topic: "How DNA is packed: chromatin", slides: "16, 18–22",
+  learn: `<p>DNA and its proteins together are called <strong>chromatin</strong>. The DNA is wound around proteins called <strong>histones</strong>:</p>
+<ul><li>Eight histones, two each of <strong>H2A, H2B, H3 and H4</strong>, form the core. DNA and core together are a <strong>nucleosome</strong>.</li><li><strong>H1</strong> helps to pack the nucleosomes more tightly.</li></ul>
+<div class="scroll"><table><tr><th></th><th>Euchromatin</th><th>Heterochromatin</th></tr><tr><td>Packing</td><td>Loose</td><td>Tight</td></tr><tr><td>Genes</td><td>Can be active</td><td>Mostly silent</td></tr></table></div>
+<p>Chemical marks control the packing without changing the sequence. This is <strong>epigenetics</strong>:</p>
+<ul><li><strong>Histones</strong> can be acetylated, methylated, phosphorylated or ubiquitinated. Acetylation usually opens the chromatin.</li><li><strong>DNA</strong> can be methylated at cytosine, mostly in the sequence <strong>CG</strong>. This usually silences a gene.</li></ul>`,
+  questions: [
+    { q: "Which histones form the core of a nucleosome?",
+      options: ["*H2A", "*H2B", "*H3", "*H4", "H1"],
+      why: "H1 lies outside the core and helps to pack the nucleosomes." },
+    { q: "Which statements about euchromatin are correct?",
+      options: ["*It is loosely packed", "*Its genes can be active", "It is more tightly packed than heterochromatin", "It contains no histones", "It is found outside the nucleus"],
+      why: "Tight packing is typical of heterochromatin. Its genes are mostly silent." },
+    { q: "What does DNA methylation usually do to a gene?",
+      options: ["*It silences the gene", "It changes the base sequence", "It copies the gene", "It cuts the gene out", "It turns the gene into RNA"],
+      why: "Methylated DNA attracts proteins that make the chromatin more compact." }
+  ] },
+{ topic: "Methods 1: gels, melting and PCR", slides: "23–25",
+  learn: `<ul><li><strong>Gel electrophoresis:</strong> DNA is negatively charged and moves to the plus pole. <strong>Short pieces move faster</strong>, so DNA is separated by size.</li>
+<li><strong>Melting:</strong> heat separates the two strands. DNA with <strong>more GC</strong> needs a higher temperature, because a GC pair has 3 hydrogen bonds and an AT pair only 2.</li></ul>
+<p><strong>PCR</strong> (polymerase chain reaction) copies a piece of DNA many times. Each cycle has three steps:</p>
+<div class="scroll"><table><tr><th>Step</th><th>Temperature</th><th>What happens</th></tr><tr><td>1. Denaturation</td><td>94 °C</td><td>The strands separate</td></tr><tr><td>2. Annealing</td><td>About 50–68 °C</td><td>The <strong>primers</strong> bind</td></tr><tr><td>3. Elongation</td><td>72 °C</td><td>The polymerase builds new strands</td></tr></table></div>
+<p>20 to 35 cycles are usual. The amount of DNA <strong>doubles in each cycle</strong>. You need template DNA, primers, nucleotides (dNTPs) and a polymerase that survives the heat.</p>`,
+  questions: [
+    { q: "In which order do the steps of a PCR cycle run?",
+      options: ["*Denaturation → annealing → elongation", "Annealing → denaturation → elongation", "Elongation → annealing → denaturation", "Denaturation → elongation → annealing", "Annealing → elongation → denaturation"],
+      why: "First the strands separate, then the primers bind, then the new strands are built." },
+    { q: "What do you need for a PCR?",
+      options: ["*Primers", "*Nucleotides (dNTPs)", "*A polymerase that survives heat", "*Template DNA", "Ribosomes"],
+      why: "Ribosomes make proteins and are not needed." },
+    { q: "Which DNA needs the highest temperature to separate its strands?",
+      options: ["*DNA with 70% GC", "DNA with 60% GC", "DNA with 50% GC", "DNA with 40% GC", "DNA with 30% GC"],
+      why: "GC pairs have three hydrogen bonds, AT pairs only two." },
+    { q: "You start with one double-stranded DNA. How many do you have after 5 PCR cycles?",
+      options: ["*32", "5", "10", "16", "64"],
+      why: "The amount doubles in each cycle: 2 × 2 × 2 × 2 × 2 = 32." }
+  ] },
+{ topic: "Methods 2: sequencing and detection", slides: "26–32",
+  learn: `<p><strong>Sanger sequencing</strong> reads the order of the bases. A few <strong>ddNTPs</strong> are mixed with the normal nucleotides. They have no 3'-OH group, so the chain <strong>stops</strong> when one is built in. This gives pieces of every length, which are then sorted by size.</p>
+<p>To find a certain sequence, you use a <strong>probe</strong>. This is a labelled piece of nucleic acid that pairs with the target:</p>
+<div class="scroll"><table><tr><th>Method</th><th>Detects</th></tr><tr><td><strong>Southern blot</strong></td><td>DNA</td></tr><tr><td><strong>Northern blot</strong></td><td>RNA</td></tr><tr><td><strong>In situ hybridization</strong></td><td>RNA or DNA directly in tissue or on chromosomes. It shows <strong>where</strong> it is</td></tr></table></div>
+<p>(A Western blot detects proteins.)</p>`,
+  questions: [
+    { q: "What does a ddNTP do in Sanger sequencing?",
+      options: ["*It stops the growing chain", "It starts the growing chain", "It separates the strands", "It cuts the primer", "It joins two fragments"],
+      why: "Without the 3'-OH group, no further nucleotide can be added." },
+    { q: "Which pairs of method and molecule are correct?",
+      options: ["*Southern blot – DNA", "*Northern blot – RNA", "Southern blot – protein", "Northern blot – protein", "Western blot – DNA"],
+      why: "Proteins are detected with a Western blot." },
+    { q: "You want to see which cells in a brain slice contain a certain mRNA. Which method do you use?",
+      options: ["*In situ hybridization", "Northern blot", "Southern blot", "SDS-PAGE", "Sanger sequencing"],
+      why: "A Northern blot also detects RNA, but the tissue is destroyed first, so you do not see the place." }
+  ] },
+{ topic: "Other jobs of nucleotides", slides: "33–44",
+  learn: `<p>Nucleotides do much more than build DNA and RNA:</p>
+<div class="scroll"><table><tr><th>Molecule</th><th>Job</th></tr>
+<tr><td><strong>ATP</strong></td><td>Carries energy</td></tr>
+<tr><td><strong>NAD<sup>+</sup>, NADP<sup>+</sup>, FAD</strong></td><td>Carry electrons</td></tr>
+<tr><td><strong>Coenzyme A</strong></td><td>Carries acetyl groups</td></tr>
+<tr><td><strong>cAMP</strong></td><td>Second messenger: passes signals on inside the cell</td></tr>
+<tr><td><strong>GTP</strong></td><td>Switches proteins on</td></tr></table></div>
+<ul><li><strong>cAMP</strong> is made from ATP by <strong>adenylyl cyclase</strong>. Receptors with a <strong>G<sub>s</sub></strong> protein <strong>stimulate</strong> this enzyme. Receptors with <strong>G<sub>i</sub></strong> <strong>inhibit</strong> it.</li>
+<li><strong>GTP-binding proteins</strong> work like switches. With GTP they are usually <strong>on</strong>. When they split GTP to GDP, they are <strong>off</strong>.</li></ul>`,
+  questions: [
+    { q: "Which enzyme makes cAMP?",
+      options: ["*Adenylyl cyclase", "Protein kinase A", "DNA polymerase", "Phosphofructokinase", "Lactate dehydrogenase"],
+      why: "It makes cAMP from ATP. cAMP then activates protein kinase A." },
+    { q: "When is a GTP-binding protein usually switched on?",
+      options: ["*When GTP is bound", "When GDP is bound", "When AMP is bound", "When nothing is bound", "When it is broken down"],
+      why: "When GTP is split to GDP, the protein changes its shape and is switched off." },
+    { q: "Which pairs of molecule and job are correct?",
+      options: ["*ATP – carries energy", "*FAD – carries electrons", "*Coenzyme A – carries acetyl groups", "*cAMP – passes on signals", "NAD<sup>+</sup> – carries amino acids to the ribosome"],
+      why: "NAD<sup>+</sup> carries electrons. Amino acids are carried by tRNA." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

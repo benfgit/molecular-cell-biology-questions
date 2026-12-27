@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15. Amino acid and nucleotide metabolism: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>15. Amino acid and nucleotide metabolism</h1>
+<p>23 questions in 8 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="16-coordination-of-metabolism.html">Next: 16. Coordination of metabolism</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "What amino acids are for", slides: "7–13",
+  learn: `<p>Amino acids have three jobs:</p>
+<ul><li>building blocks of <strong>proteins</strong></li><li><strong>energy</strong> (about 10% of our energy)</li><li>starting material for other <strong>molecules with nitrogen</strong>: nucleotides, heme, glutathione and neurotransmitters such as dopamine, serotonin and GABA</li></ul>
+<p>The air consists of 78% nitrogen gas (N<sub>2</sub>), but <strong>animals cannot use N<sub>2</sub></strong>. Some microorganisms can turn it into ammonia (<strong>nitrogen fixation</strong>). Plants take up nitrogen from the soil and make amino acids. We get our nitrogen by <strong>eating proteins</strong>.</p>`,
+  questions: [
+    { q: "Which of these are made from amino acids?",
+      options: ["*Proteins", "*Dopamine", "*Heme", "*Nucleotides", "Glycogen"],
+      why: "Glycogen is made only of glucose. It contains no nitrogen." },
+    { q: "How do humans get the nitrogen for their amino acids?",
+      options: ["*By eating proteins", "By breathing in N<sub>2</sub>", "By drinking water", "From sugar", "From sunlight"],
+      why: "Only some microorganisms can turn N<sub>2</sub> from the air into ammonia." }
+  ] },
+{ topic: "Digesting proteins", slides: "14–19",
+  learn: `<ol><li><strong>Stomach:</strong> hydrochloric acid (HCl) unfolds the proteins. It also turns the inactive <strong>pepsinogen</strong> into active <strong>pepsin</strong>. Pepsin cuts the proteins into large pieces.</li>
+<li><strong>Small intestine:</strong> enzymes from the <strong>pancreas</strong> cut them further: <strong>trypsin, chymotrypsin, elastase</strong> and carboxypeptidases.</li>
+<li><strong>Surface of the gut:</strong> aminopeptidases finish the job. Amino acids and very short peptides are taken up.</li></ol>
+<p>The enzymes are released as <strong>inactive precursors</strong>. Otherwise they would digest the organ that makes them. In the gut, the enzyme <strong>enteropeptidase</strong> turns trypsinogen into trypsin. Trypsin then activates the others.</p>`,
+  questions: [
+    { q: "What does the acid in the stomach do during protein digestion?",
+      options: ["*It unfolds the proteins", "*It helps to activate pepsinogen", "It activates trypsin", "It turns amino acids into fat", "It takes up amino acids into the blood"],
+      why: "Trypsin works later, in the small intestine." },
+    { q: "Which digestive enzymes come from the pancreas?",
+      options: ["*Trypsin", "*Chymotrypsin", "*Elastase", "Pepsin", "Lactate dehydrogenase"],
+      why: "Pepsin works in the stomach. Lactate dehydrogenase works inside cells." },
+    { q: "Why are digestive enzymes released in an inactive form?",
+      options: ["*So that they do not digest the organ that makes them", "Because they have to be copied first", "Because they work only in the blood", "So that they can be stored as fat", "Because they have no active site"],
+      why: "They are activated only where they are needed, for example trypsinogen in the small intestine." }
+  ] },
+{ topic: "Removing the amino group", slides: "20–25",
+  learn: `<p>Before the carbon part of an amino acid can be used, the amino group must be removed. This happens in two steps:</p>
+<ol><li><strong>Transamination:</strong> the amino group is moved to <strong>α-ketoglutarate</strong>. This gives <strong>glutamate</strong>. The enzymes are called <strong>aminotransferases</strong>. They need pyridoxal phosphate, which is made from <strong>vitamin B6</strong>.</li>
+<li><strong>Oxidative deamination:</strong> glutamate releases the amino group as free <strong>ammonia</strong> and becomes α-ketoglutarate again. The enzyme is <strong>glutamate dehydrogenase</strong>.</li></ol>
+<p>The second reaction can run in both directions. The ammonia goes into the urea cycle.</p>`,
+  questions: [
+    { q: "What happens in a transamination?",
+      options: ["*An amino group is moved to another molecule", "Free ammonia is released", "Two amino acids are joined", "Urea is made", "The carbon chain is burned to CO<sub>2</sub>"],
+      why: "The amino group usually goes to α-ketoglutarate, which becomes glutamate." },
+    { q: "Which amino acid is formed when α-ketoglutarate takes up an amino group?",
+      options: ["*Glutamate", "Aspartate", "Alanine", "Glycine", "Tyrosine"],
+      why: "Glutamate collects the amino groups of many amino acids." },
+    { q: "Which vitamin do aminotransferases need?",
+      options: ["*Vitamin B6", "Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"],
+      why: "Their coenzyme pyridoxal phosphate is made from vitamin B6." },
+    { q: "Which statements about glutamate dehydrogenase are correct?",
+      options: ["*It releases ammonia from glutamate", "*It forms α-ketoglutarate", "*Its reaction can run in both directions", "It works with all 20 amino acids", "It joins amino acids to proteins"],
+      why: "It is specific for glutamate. This is why the amino groups are first collected on glutamate." }
+  ] },
+{ topic: "Ammonia, urea and the brain", slides: "26–30",
+  learn: `<p>Free <strong>ammonia is toxic</strong>, above all for the brain. The <strong>liver</strong> turns it into <strong>urea</strong> in the <strong>urea cycle</strong>. Urea is not toxic. It is soluble in water and leaves the body through the <strong>kidneys</strong>.</p>
+<p>If the liver is damaged, ammonia in the blood rises (<strong>hyperammonemia</strong>). In the brain:</p>
+<ul><li><strong>Astrocytes</strong> take up ammonia and turn it into <strong>glutamine</strong>. This uses a lot of ATP.</li><li>Astrocytes swell. This leads to <strong>brain edema</strong>.</li><li>Astrocytes take up less glutamate, so signalling is disturbed.</li><li>The mitochondria are damaged and energy is missing.</li></ul>`,
+  questions: [
+    { q: "In which organ does the urea cycle mainly take place?",
+      options: ["*Liver", "Brain", "Heart", "Skeletal muscle", "Stomach"],
+      why: "The urea then travels in the blood to the kidneys and leaves the body with the urine." },
+    { q: "Into which molecule do astrocytes turn ammonia?",
+      options: ["*Glutamine", "Urea", "Glucose", "Dopamine", "Uric acid"],
+      why: "They join ammonia to glutamate. The enzyme is glutamine synthetase." },
+    { q: "What can too much ammonia do to the brain?",
+      options: ["*It makes astrocytes swell", "*It causes a lack of energy", "*It disturbs glutamate signalling", "It makes neurons store more glycogen", "It improves learning"],
+      why: "In severe cases, brain edema leads to coma and death." }
+  ] },
+{ topic: "What happens to the carbon part", slides: "32–34",
+  learn: `<p>After the amino group has been removed, the carbon skeleton is broken down. There are two groups:</p>
+<ul><li><strong>Glucogenic</strong> amino acids give <strong>pyruvate</strong> or a molecule of the citric acid cycle. The body can make <strong>glucose</strong> from them.</li>
+<li><strong>Ketogenic</strong> amino acids give <strong>acetyl-CoA</strong> or acetoacetate. The body can make <strong>ketone bodies or fatty acids</strong> from them, but no glucose.</li></ul>
+<p>Only <strong>leucine and lysine</strong> are purely ketogenic. Some amino acids are both, for example phenylalanine and tyrosine. Most are glucogenic.</p>`,
+  questions: [
+    { q: "Which amino acids are purely ketogenic?",
+      options: ["*Leucine", "*Lysine", "Alanine", "Glutamate", "Aspartate"],
+      why: "Both start with L. The other three are glucogenic." },
+    { q: "What can the body make from glucogenic amino acids?",
+      options: ["*Glucose", "Cellulose", "Vitamin C", "Oxygen", "Essential fatty acids"],
+      why: "They are broken down to pyruvate or molecules of the citric acid cycle, which can be used for gluconeogenesis." }
+  ] },
+{ topic: "Phenylketonuria (PKU)", slides: "35–37",
+  learn: `<p>In <strong>phenylketonuria (PKU)</strong>, the enzyme <strong>phenylalanine hydroxylase</strong> does not work. Normally it turns <strong>phenylalanine into tyrosine</strong>.</p>
+<ul><li>Inheritance: <strong>autosomal recessive</strong></li><li>Phenylalanine piles up. Some of it becomes toxic phenylketones.</li><li>High phenylalanine blocks the transport of other large amino acids into the brain, for example of tryptophan. So the brain makes fewer neurotransmitters.</li><li>Without treatment, brain development is disturbed. This causes <strong>intellectual disability</strong>.</li></ul>
+<p><strong>Treatment:</strong> a diet with <strong>little phenylalanine</strong> for the whole life.</p>
+<p>The enzyme also needs the helper <strong>tetrahydrobiopterin</strong>. If this is missing, the disease looks similar.</p>`,
+  questions: [
+    { q: "Which enzyme does not work in phenylketonuria?",
+      options: ["*Phenylalanine hydroxylase", "Tyrosine hydroxylase", "Glutamate dehydrogenase", "DOPA decarboxylase", "Pepsin"],
+      why: "It normally turns phenylalanine into tyrosine." },
+    { q: "Which statements about phenylketonuria are correct?",
+      options: ["*It is inherited in an autosomal recessive way", "*Phenylalanine piles up", "*Without treatment, it harms the brain", "It is an infection", "It is treated with extra phenylalanine"],
+      why: "Patients need a diet with little phenylalanine for their whole life." }
+  ] },
+{ topic: "Neurotransmitters from amino acids", slides: "38–43",
+  learn: `<p><strong>Biogenic amines</strong> are made from amino acids. The carboxyl group is removed (<strong>decarboxylation</strong>):</p>
+<div class="scroll"><table><tr><th>Neurotransmitter</th><th>Made from</th><th>Some functions</th></tr>
+<tr><td><strong>Serotonin</strong></td><td>Tryptophan</td><td>Mood, sleep, appetite</td></tr>
+<tr><td><strong>Dopamine</strong></td><td>Tyrosine (via DOPA)</td><td>Movement, motivation, reward</td></tr>
+<tr><td><strong>Noradrenaline, adrenaline</strong></td><td>Dopamine</td><td>Stress, faster heartbeat</td></tr>
+<tr><td><strong>GABA</strong></td><td>Glutamate</td><td>Inhibition</td></tr>
+<tr><td><strong>Histamine</strong></td><td>Histidine</td><td>Being awake, allergy, stomach acid</td></tr></table></div>
+<p>In <strong>Parkinson's disease</strong>, the dopamine neurons of the <strong>substantia nigra</strong> die. This causes problems with movement.</p>`,
+  questions: [
+    { q: "From which amino acid is serotonin made?",
+      options: ["*Tryptophan", "Tyrosine", "Histidine", "Glutamate", "Lysine"],
+      why: "Tyrosine gives dopamine, histidine gives histamine, and glutamate gives GABA." },
+    { q: "Which of these are made from tyrosine?",
+      options: ["*Dopamine", "*Noradrenaline", "*Adrenaline", "Histamine", "GABA"],
+      why: "The path is tyrosine → DOPA → dopamine → noradrenaline → adrenaline." },
+    { q: "Which neurotransmitter is missing in Parkinson's disease?",
+      options: ["*Dopamine", "Histamine", "GABA", "Acetylcholine", "Glutamate"],
+      why: "The dopamine neurons of the substantia nigra die." },
+    { q: "Which pairs of amino acid and product are correct?",
+      options: ["*Glutamate – GABA", "*Histidine – histamine", "Tryptophan – dopamine", "Lysine – serotonin", "Glycine – adrenaline"],
+      why: "Tryptophan gives serotonin. Dopamine and adrenaline come from tyrosine." }
+  ] },
+{ topic: "Nucleotides, gout and Lesch-Nyhan", slides: "44–52",
+  learn: `<p>Cells get nucleotides in two ways:</p>
+<ul><li><strong>De novo synthesis:</strong> made new from small molecules, for example amino acids</li><li><strong>Salvage pathway:</strong> old bases are recycled. This saves energy</li></ul>
+<p><strong>Purines</strong> (adenine, guanine) are broken down to <strong>uric acid</strong>. If there is too much, crystals form in the joints and kidneys. This is <strong>gout</strong>.</p>
+<p><strong>Lesch-Nyhan syndrome:</strong></p>
+<ul><li>The salvage enzyme <strong>HGPRT</strong> is missing.</li><li>Inheritance: X-linked recessive, so mostly boys are affected.</li><li>Purines are not recycled. More are made new and more uric acid is formed.</li><li>Symptoms: gout at a young age, intellectual disability, <strong>self-injury</strong>.</li></ul>`,
+  questions: [
+    { q: "What is the end product of purine breakdown in humans?",
+      options: ["*Uric acid", "Urea", "Lactate", "Ketone bodies", "Glucose"],
+      why: "Urea is made from the amino groups of amino acids." },
+    { q: "What causes the pain in gout?",
+      options: ["*Crystals of uric acid in the joints", "Too much ammonia in the liver", "A lack of dopamine", "Too little phenylalanine", "Glycogen in the kidneys"],
+      why: "The crystals form when the blood contains too much uric acid." },
+    { q: "Which statements about Lesch-Nyhan syndrome are correct?",
+      options: ["*The enzyme HGPRT is missing", "*Purines cannot be recycled well", "*There is too much uric acid", "It is caused by a lack of vitamin B6", "It affects only the liver"],
+      why: "HGPRT belongs to the salvage pathway. The brain is affected too, for example with self-injury." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

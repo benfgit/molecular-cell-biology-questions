@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19. Transcription and RNA processing: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>19. Transcription and RNA processing</h1>
+<p>23 questions in 9 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="20-translation-and-protein-sorting.html">Next: 20. Translation and protein sorting</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "The many jobs of RNA", slides: "3–6",
+  learn: `<p>RNA can store information like DNA, and it can also speed up reactions like an enzyme (<strong>ribozyme</strong>). The <strong>RNA world</strong> hypothesis says that early life was based on RNA, before DNA and proteins.</p>
+<p>In eukaryotes, three RNA polymerases make different kinds of RNA:</p>
+<div class="scroll"><table><tr><th>Enzyme</th><th>Makes mainly</th></tr><tr><td>RNA polymerase <strong>I</strong></td><td><strong>rRNA</strong> (part of the ribosome)</td></tr><tr><td>RNA polymerase <strong>II</strong></td><td><strong>mRNA</strong> (carries the code for proteins)</td></tr><tr><td>RNA polymerase <strong>III</strong></td><td><strong>tRNA</strong> and the small 5S rRNA</td></tr></table></div>
+<p>To start, a polymerase needs a <strong>promoter</strong>. Many promoters contain a <strong>TATA box</strong>. The <strong>TATA-binding protein (TBP)</strong> binds there and helps to bring the polymerase to the right place.</p>`,
+  questions: [
+    { q: "Which enzyme makes mRNA in eukaryotes?",
+      options: ["*RNA polymerase II", "RNA polymerase I", "RNA polymerase III", "DNA polymerase", "Reverse transcriptase"],
+      why: "RNA polymerase I makes rRNA, and RNA polymerase III makes tRNA." },
+    { q: "Why could early life have been based on RNA?",
+      options: ["*RNA can store information", "*RNA can speed up reactions", "RNA is more stable than DNA", "RNA consists of amino acids", "RNA contains more energy than fat"],
+      why: "RNA can do the jobs of both DNA and enzymes. DNA is more stable, so it is the better long-term store." },
+    { q: "What binds to the TATA box?",
+      options: ["*TATA-binding protein (TBP)", "The ribosome", "The spliceosome", "Dicer", "A release factor"],
+      why: "TBP helps to bring the RNA polymerase to the start of the gene." }
+  ] },
+{ topic: "Genes and access to DNA", slides: "7–10",
+  learn: `<p>A eukaryotic gene has several parts:</p>
+<ul><li><strong>Promoter:</strong> the starting place for the polymerase</li><li><strong>Exons:</strong> parts that stay in the finished mRNA</li><li><strong>Introns:</strong> parts that are cut out</li><li><strong>Untranslated regions (UTRs):</strong> at both ends of the mRNA, not turned into protein</li><li><strong>Enhancers:</strong> places that increase transcription. They can be far away</li></ul>
+<p>A gene can be read only if its promoter is <strong>accessible</strong>. This depends on the chromatin:</p>
+<ul><li><strong>Histone acetylation</strong> opens the chromatin. The gene can be active.</li><li><strong>DNA methylation</strong> of the promoter closes it. The gene is silent. This happens, for example, to FMR1 in fragile X syndrome.</li></ul>`,
+  questions: [
+    { q: "Which parts of a gene are found in the finished mRNA?",
+      options: ["*Exons", "*Untranslated regions (UTRs)", "Introns", "Promoter", "Enhancer"],
+      why: "Introns are cut out. Promoters and enhancers control transcription but are not part of the mRNA." },
+    { q: "Which changes usually silence a gene?",
+      options: ["*Methylation of its promoter", "*Tightly packed chromatin", "Acetylation of its histones", "Binding of an activator", "Loosely packed chromatin"],
+      why: "Acetylation opens the chromatin, so the polymerase can reach the gene." }
+  ] },
+{ topic: "Transcription factors", slides: "11–13",
+  learn: `<p><strong>Transcription factors</strong> are proteins that bind to certain DNA sequences. They work as</p>
+<ul><li><strong>activators:</strong> help the RNA polymerase to start</li><li><strong>repressors:</strong> block the start</li></ul>
+<p>They have typical structures for binding DNA, for example <strong>zinc finger</strong>, <strong>leucine zipper</strong>, <strong>helix-loop-helix</strong> and <strong>homeodomain</strong>.</p>
+<p><strong>Nuclear receptors</strong> are a special group. They are receptor and transcription factor <strong>in one</strong>. Example cortisol:</p>
+<ol><li>The hormone crosses the cell membrane.</li><li>It binds to its receptor in the cytosol.</li><li>Both move into the nucleus.</li><li>They bind to DNA and change the activity of genes.</li></ol>`,
+  questions: [
+    { q: "What do transcription factors bind to?",
+      options: ["*Certain DNA sequences", "The poly(A) tail", "The cell membrane", "The large ribosomal subunit", "Glucose"],
+      why: "They then help or block the RNA polymerase." },
+    { q: "Which structures are typical DNA-binding parts of transcription factors?",
+      options: ["*Zinc finger", "*Leucine zipper", "*Helix-loop-helix", "Lipid raft", "Coated vesicle"],
+      why: "Lipid rafts and coated vesicles have to do with membranes." },
+    { q: "What is special about the receptor for cortisol?",
+      options: ["*It works as a transcription factor itself", "It is an ion channel", "It is found only outside the cell", "It splits ATP", "It is made of RNA"],
+      why: "Cortisol can cross the cell membrane, so its receptor lies inside the cell." }
+  ] },
+{ topic: "From signals to genes", slides: "14–18",
+  learn: `<p>Signals from outside can switch on genes. This is important for <strong>memory</strong>. The best-known pathway:</p>
+<ol><li>A receptor is activated and the cell makes <strong>cAMP</strong>.</li><li>cAMP activates <strong>protein kinase A (PKA)</strong>.</li><li>PKA moves into the nucleus and phosphorylates the transcription factor <strong>CREB</strong>.</li><li>CREB binds to DNA at a site called <strong>CRE</strong> and recruits <strong>CBP</strong>.</li><li>CBP <strong>acetylates histones</strong>. The chromatin opens and genes are read.</li></ol>
+<p>Ca<sup>2+</sup> signals can also activate CREB. A second pathway uses <strong>MAP kinase</strong> and the transcription factor <strong>SRF</strong>.</p>
+<p><strong>Immediate early genes</strong>, for example <strong>c-fos</strong>, are switched on within minutes. No new protein is needed for this. Some of them code for transcription factors, which then switch on other genes.</p>`,
+  questions: [
+    { q: "How does protein kinase A activate CREB?",
+      options: ["*By phosphorylation", "By cutting it", "By methylation", "By adding sugar", "By unfolding it"],
+      why: "Kinases add phosphate groups. The phosphorylated CREB can then recruit CBP." },
+    { q: "What does CBP do?",
+      options: ["*It acetylates histones", "It makes cAMP", "It breaks down mRNA", "It copies DNA", "It adds the 5' cap"],
+      why: "This opens the chromatin, so genes can be read more easily." },
+    { q: "Which statements about immediate early genes are correct?",
+      options: ["*They are switched on within minutes", "*c-fos is one of them", "*Some of them code for transcription factors", "They need new proteins before they can start", "They are active only during cell death"],
+      why: "The transcription factors they need are already present in the cell." }
+  ] },
+{ topic: "The two ends of an mRNA", slides: "19–23, 35–36",
+  learn: `<p>The first RNA copy of a gene (pre-mRNA) has to be processed in the nucleus. Both ends are changed:</p>
+<div class="scroll"><table><tr><th></th><th>5' cap</th><th>Poly(A) tail</th></tr><tr><td>What</td><td>A modified guanine</td><td>Many adenines</td></tr><tr><td>Where</td><td>5' end (start)</td><td>3' end</td></tr><tr><td>When</td><td>Very early, during transcription</td><td>At the end. The signal <strong>AAUAAA</strong> shows where to cut</td></tr></table></div>
+<p>Both have similar jobs:</p>
+<ul><li>They <strong>protect</strong> the mRNA from being broken down.</li><li>They make <strong>translation</strong> more efficient.</li></ul>
+<p>The cap is also needed for the <strong>export</strong> from the nucleus.</p>`,
+  questions: [
+    { q: "What does the 5' cap do for an mRNA?",
+      options: ["*It protects it from breakdown", "*It helps with the export from the nucleus", "*It improves translation", "It cuts out the introns", "It codes for the first amino acid"],
+      why: "Introns are removed by the spliceosome. The code starts at the start codon, not at the cap." },
+    { q: "What is added to the 3' end of most mRNAs?",
+      options: ["*Many adenines", "A modified guanine", "Many uracils", "A sugar chain", "An amino acid"],
+      why: "This is the poly(A) tail. The modified guanine is the cap at the 5' end." }
+  ] },
+{ topic: "Splicing", slides: "24–31",
+  learn: `<p><strong>Splicing</strong> removes the <strong>introns</strong> and joins the <strong>exons</strong>. It is done by the <strong>spliceosome</strong>. This large machine consists of proteins and small RNAs (snRNAs). Together, they form particles called <strong>snRNPs</strong>.</p>
+<ul><li>Most introns start with <strong>GU</strong> and end with <strong>AG</strong>.</li><li>The intron is cut out as a loop called a <strong>lariat</strong>. It is formed at the <strong>branch point</strong>, which is an adenine.</li><li>A few introns can cut themselves out. They are <strong>self-splicing</strong> and need no proteins.</li></ul>
+<p><strong>Alternative splicing:</strong> different exons can be combined. So <strong>one gene can give several different proteins</strong>. The brain uses this a lot.</p>`,
+  questions: [
+    { q: "What is removed during splicing?",
+      options: ["*Introns", "Exons", "The 5' cap", "The poly(A) tail", "The start codon"],
+      why: "The exons are joined and stay in the mRNA." },
+    { q: "Which statements about splicing are correct?",
+      options: ["*Most introns start with GU and end with AG", "*The spliceosome contains RNA and proteins", "*The intron leaves as a lariat", "It takes place on the ribosome", "It adds new exons from other cells"],
+      why: "Splicing takes place in the nucleus, before translation." },
+    { q: "What is the advantage of alternative splicing?",
+      options: ["*One gene can give several proteins", "The DNA gets shorter", "No ribosomes are needed", "Mutations are repaired", "The mRNA needs no cap"],
+      why: "Different combinations of exons are used, for example in different cell types." }
+  ] },
+{ topic: "RNA editing", slides: "32–33",
+  learn: `<p><strong>RNA editing</strong> changes single bases in the RNA <strong>after transcription</strong>. The DNA stays the same.</p>
+<p>The enzyme <strong>ADAR</strong> changes adenosine to inosine. The ribosome reads inosine like <strong>G</strong>.</p>
+<p>An important example is the glutamate receptor subunit <strong>GluR-B</strong> (GluA2) of AMPA receptors:</p>
+<ul><li>One codon changes from CAG (glutamine, <strong>Q</strong>) to CGG (arginine, <strong>R</strong>).</li><li>Arginine is positively charged and sits in the pore of the channel.</li><li>So the edited receptor lets through <strong>hardly any Ca<sup>2+</sup></strong>.</li></ul>`,
+  questions: [
+    { q: "What is changed in RNA editing?",
+      options: ["*Single bases of the RNA", "The bases of the DNA", "The amino acids of a finished protein", "The number of chromosomes", "The lipids of the membrane"],
+      why: "The gene itself stays the same. Only the RNA copy is changed." },
+    { q: "What is the effect of editing on AMPA receptors with GluR-B?",
+      options: ["*Less Ca<sup>2+</sup> passes through", "More Ca<sup>2+</sup> passes through", "They no longer bind glutamate", "They become K<sup>+</sup> channels", "They move into the nucleus"],
+      why: "The positively charged arginine in the pore repels Ca<sup>2+</sup>." }
+  ] },
+{ topic: "RNA interference", slides: "37–41",
+  learn: `<p><strong>RNA interference (RNAi)</strong> uses small RNAs to switch genes off <strong>after transcription</strong>:</p>
+<ol><li>The enzyme <strong>Dicer</strong> cuts double-stranded RNA into small pieces of about 21 to 28 nucleotides.</li><li>One strand is loaded into the protein complex <strong>RISC</strong>.</li><li>RISC finds a matching mRNA. The mRNA is <strong>broken down</strong> or its <strong>translation is blocked</strong>.</li></ol>
+<ul><li><strong>miRNA</strong> (micro RNA): made from the cell's own genes. They control at least 30% of all human genes.</li><li><strong>siRNA</strong> (small interfering RNA): made from long double-stranded RNA, for example of viruses. They are also used in the lab.</li></ul>
+<p>Fire and Mello received the Nobel Prize for this in 2006.</p>`,
+  questions: [
+    { q: "What does the enzyme Dicer do?",
+      options: ["*It cuts double-stranded RNA into small pieces", "It joins exons", "It adds the poly(A) tail", "It copies RNA into DNA", "It loads amino acids onto tRNA"],
+      why: "One strand of the small pieces is then loaded into RISC." },
+    { q: "What can happen to an mRNA in RNA interference?",
+      options: ["*It is broken down", "*Its translation is blocked", "It is turned into DNA", "It gets additional introns", "It is translated faster"],
+      why: "In both cases, less protein is made." },
+    { q: "Which statements about micro RNAs are correct?",
+      options: ["*They come from the cell's own genes", "*They control many genes", "They code for large proteins", "They are longer than most mRNAs", "They are found only in viruses"],
+      why: "They have only about 21 to 28 nucleotides and are not translated into protein." }
+  ] },
+{ topic: "Sending mRNA to the right place", slides: "42–46",
+  learn: `<p>The finished mRNA leaves the nucleus through the <strong>nuclear pores</strong>. An export protein binds the mRNA and guides it through the pore.</p>
+<p>Neurons also transport some mRNAs into their <strong>dendrites</strong>. Proteins can then be made close to the synapses. Example: the mRNA of <strong>Arc</strong>. After strong activity, more of it is made and it moves into the dendrites.</p>
+<p>The protein <strong>FMRP</strong>, made from the gene FMR1, binds mRNA and helps with this transport. It is missing in <strong>fragile X syndrome</strong>. So a problem with mRNA can lead to intellectual disability.</p>`,
+  questions: [
+    { q: "Why do neurons transport some mRNAs into dendrites?",
+      options: ["*To make proteins close to the synapses", "To store them for ever", "To turn them into DNA", "To remove their introns there", "To release them into the blood"],
+      why: "This is faster and more precise than sending finished proteins from the soma." },
+    { q: "What is the job of the protein that is missing in fragile X syndrome?",
+      options: ["*It binds mRNA and helps to transport it", "It copies DNA", "It makes myelin", "It breaks down glycogen", "It pumps Ca<sup>2+</sup> out of the cell"],
+      why: "The protein is called FMRP. Without it, protein production at synapses is disturbed." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

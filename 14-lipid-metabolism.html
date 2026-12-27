@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14. Lipid metabolism: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>14. Lipid metabolism</h1>
+<p>21 questions in 8 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="15-nitrogen-metabolism.html">Next: 15. Amino acid and nucleotide metabolism</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Double bonds and melting point", slides: "6–10",
+  learn: `<p>Fatty acids are long chains with a carboxyl group at one end. At normal pH, this group is negatively charged.</p>
+<p>In most natural unsaturated fatty acids, the double bond has the <strong><em>cis</em></strong> form. It makes a <strong>kink</strong>:</p>
+<ol><li>The chains cannot lie close together.</li><li>The attraction between them is weaker.</li><li>The <strong>melting point is lower</strong>.</li></ol>
+<p>This is why olive oil, with many unsaturated fatty acids, is liquid at room temperature. Butter has more saturated fatty acids and is solid.</p>
+<p>Longer chains have more contact with each other, so they have a <strong>higher</strong> melting point.</p>`,
+  questions: [
+    { q: "Why do <em>cis</em> double bonds lower the melting point of fatty acids?",
+      options: ["*The kinks keep the chains apart", "The chains get longer", "The carboxyl group is lost", "The chains form covalent bonds with each other", "The molecules become positively charged"],
+      why: "Chains with kinks cannot pack closely, so less heat is needed to separate them." },
+    { q: "Which changes lower the melting point of a fatty acid?",
+      options: ["*A shorter chain", "*More <em>cis</em> double bonds", "A longer chain", "Removing all double bonds", "Straightening the chain"],
+      why: "Short chains and chains with kinks have less contact with each other." }
+  ] },
+{ topic: "Building fatty acids", slides: "12–14",
+  learn: `<p>Cells build fatty acids in the <strong>cytosol</strong>, from units with two carbon atoms.</p>
+<ol><li><strong>Acetyl-CoA</strong> is turned into <strong>malonyl-CoA</strong>.</li><li>The large enzyme <strong>fatty acid synthase</strong> adds one unit of <strong>2 carbons</strong> in each round.</li><li><strong>NADPH</strong> provides the electrons.</li><li>The chain is released at 16 carbons. This product is <strong>palmitate (C16)</strong>.</li></ol>
+<p>During the synthesis, the growing chain is bound to the <strong>acyl carrier protein (ACP)</strong>.</p>
+<p>Longer fatty acids and double bonds are made afterwards by other enzymes at the <strong>ER</strong>.</p>`,
+  questions: [
+    { q: "Which fatty acid does the fatty acid synthase release?",
+      options: ["*Palmitate (C16)", "Arachidonate (C20)", "Linolenate (C18)", "Acetate (C2)", "Phytanic acid (C20)"],
+      why: "Other enzymes at the ER can then make the chain longer or add double bonds." },
+    { q: "Which statements about the synthesis of fatty acids are correct?",
+      options: ["*It takes place in the cytosol", "*It uses NADPH", "*Each round adds two carbon atoms", "It takes place in the lysosome", "It releases a lot of ATP"],
+      why: "Building molecules costs energy. Breaking down fatty acids releases it." }
+  ] },
+{ topic: "Synthesis and breakdown compared", slides: "12, 31–32",
+  learn: `<p>Synthesis and breakdown are not the same pathway in reverse. The cell keeps them apart:</p>
+<div class="scroll"><table><tr><th></th><th>Synthesis</th><th>Breakdown (β-oxidation)</th></tr>
+<tr><td>Place</td><td>Cytosol</td><td>Mitochondria</td></tr>
+<tr><td>Chain bound to</td><td>ACP</td><td>Coenzyme A</td></tr>
+<tr><td>Electron carrier</td><td>NADPH gives electrons</td><td>NAD<sup>+</sup> and FAD take up electrons</td></tr>
+<tr><td>C2 unit</td><td>From malonyl</td><td>Released as acetyl-CoA</td></tr></table></div>
+<p><strong>Why is fat such a good store?</strong></p>
+<ul><li>Fat gives about <strong>38 kJ per gram</strong>, carbohydrates only about <strong>17 kJ</strong>.</li><li>Fat is stored <strong>without water</strong>. One gram of glycogen binds about 2 g of water.</li><li>So 1 g of fat stores about <strong>6 times more energy</strong> than 1 g of glycogen with its water.</li></ul>`,
+  questions: [
+    { q: "Where are fatty acids mainly broken down?",
+      options: ["*In the mitochondria", "In the cytosol", "In the nucleus", "In the Golgi complex", "In the cell membrane"],
+      why: "Synthesis takes place in the cytosol. So both pathways can be controlled separately." },
+    { q: "Which of these belong to the breakdown of fatty acids?",
+      options: ["*NAD<sup>+</sup> and FAD take up electrons", "*The chain is bound to coenzyme A", "*Acetyl-CoA is released", "NADPH gives electrons", "The chain is bound to ACP"],
+      why: "NADPH and ACP belong to the synthesis." },
+    { q: "Why does fat store so much energy per gram?",
+      options: ["*It is stored without water", "*Its carbon atoms are strongly reduced", "It contains a lot of oxygen", "It contains many sugars", "It binds twice its weight in water"],
+      why: "Reduced carbon can still give away many electrons. Glycogen binds water, and this makes it heavy." }
+  ] },
+{ topic: "Essential fatty acids and eicosanoids", slides: "15–19",
+  learn: `<p>Mammals cannot make double bonds <strong>beyond carbon 9</strong>. So we need <strong>linoleate (ω-6)</strong> and <strong>linolenate (ω-3)</strong> from food.</p>
+<p>From linoleate, the body makes <strong>arachidonate</strong>, a fatty acid with <strong>20 carbon atoms</strong>. It is the starting point for the <strong>eicosanoids</strong> (Greek <em>eikosa</em> = twenty):</p>
+<ul><li><strong>Prostaglandins</strong></li><li><strong>Prostacyclins</strong> and <strong>thromboxanes</strong></li><li><strong>Leukotrienes</strong>, made by the enzyme lipoxygenase</li></ul>
+<p>Eicosanoids are <strong>local hormones</strong>. They act close to the place where they are made. They control, for example, inflammation, blood flow and sleep.</p>`,
+  questions: [
+    { q: "From which fatty acid are most eicosanoids made?",
+      options: ["*Arachidonate", "Palmitate", "Stearate", "Phytanic acid", "Acetate"],
+      why: "Arachidonate has 20 carbon atoms, and “eikosa” means twenty." },
+    { q: "Which of these are eicosanoids?",
+      options: ["*Prostaglandins", "*Thromboxanes", "*Leukotrienes", "Ketone bodies", "Glucocorticoids"],
+      why: "Glucocorticoids are steroid hormones made from cholesterol. Ketone bodies are fuel." },
+    { q: "Why must linoleate come from food?",
+      options: ["*We cannot make double bonds beyond carbon 9", "We cannot make any fatty acids", "It is destroyed in the liver", "It is a carbohydrate", "Our cells do not need it"],
+      why: "The same is true for linolenate. Both are essential fatty acids." }
+  ] },
+{ topic: "Phospholipases and sphingolipids", slides: "21–25",
+  learn: `<p><strong>Phospholipases</strong> are enzymes that cut phospholipids. There are four types, <strong>A1, A2, C and D</strong>. Each one cuts at a different place. Some of the pieces are signals for the cell or are used to make signals.</p>
+<p><strong>Sphingolipids</strong> are built on <strong>sphingosine</strong>, not on glycerol:</p>
+<ul><li>sphingosine + fatty acid = <strong>ceramide</strong></li><li>ceramide + phosphocholine = <strong>sphingomyelin</strong></li><li>ceramide + sugar = <strong>glycolipid</strong></li></ul>
+<p>Sphingomyelin is typical of the membranes of <strong>oligodendrocytes</strong>, which form myelin.</p>`,
+  questions: [
+    { q: "What do phospholipases do?",
+      options: ["*They cut phospholipids", "They build phospholipids", "They add phosphate to proteins", "They move lipids across the membrane", "They break down glycogen"],
+      why: "The types A1, A2, C and D cut at different places. Some products work as signals." },
+    { q: "Which lipids are built on ceramide?",
+      options: ["*Sphingomyelin", "*Glycolipids", "Triacylglycerol", "Cholesterol", "Prostaglandins"],
+      why: "Ceramide consists of sphingosine and a fatty acid. Triacylglycerol is built on glycerol." }
+  ] },
+{ topic: "Cholesterol and steroid hormones", slides: "27–29",
+  learn: `<p>Cholesterol has 27 carbon atoms and a core of <strong>four linked rings</strong>. Its –OH group points to the heads of the membrane lipids, and the rest lies between the tails.</p>
+<ul><li>In nerve cells, it can make up to 25% of all lipids.</li><li>Bacteria (prokaryotes) usually have none.</li></ul>
+<p><strong>Cholesterol and fluidity:</strong> this lecture says that the bulky rings disturb the packing of the fatty acids and so <strong>increase</strong> fluidity. The lecture on lipids and membranes says that cholesterol makes the membrane <strong>stiffer</strong>. Both can happen. At low temperature it keeps the membrane fluid, and at high temperature it makes it stiffer.</p>
+<p>The body makes <strong>steroid hormones, bile salts and vitamin D</strong> from it. Steroid hormones cross the membrane and act on <strong>transcription factors</strong>. So they change gene expression directly.</p>`,
+  questions: [
+    { q: "What does the core of cholesterol look like?",
+      options: ["*Four linked rings", "Two long fatty acid tails", "A chain of glucose units", "A glycerol with three fatty acids", "A single ring with nitrogen"],
+      why: "This steroid core is also found in steroid hormones." },
+    { q: "How do steroid hormones act on a cell?",
+      options: ["*They enter the cell", "*They bind to receptors that control genes", "They always stay outside the cell", "They are broken down to make ATP", "They cut the DNA"],
+      why: "They are nonpolar and can cross the cell membrane. Their receptors work as transcription factors." },
+    { q: "Which of these are made from cholesterol?",
+      options: ["*Cortisol", "*Estrogens", "*Aldosterone", "Insulin", "Adrenaline"],
+      why: "The first three are steroid hormones. Insulin is a protein, and adrenaline is made from tyrosine." }
+  ] },
+{ topic: "Ketone bodies", slides: "34–35",
+  learn: `<p>Acetyl-CoA needs <strong>oxaloacetate</strong> to enter the citric acid cycle. In <strong>fasting</strong> and in <strong>diabetes</strong>, oxaloacetate is used to make glucose, so there is too little of it. Acetyl-CoA from fat then piles up.</p>
+<p>The <strong>liver</strong> turns it into <strong>ketone bodies</strong>:</p>
+<ul><li>acetoacetate</li><li>D-3-hydroxybutyrate</li><li>acetone (not important as fuel)</li></ul>
+<p>Ketone bodies are <strong>not waste</strong>. They are soluble in water and travel in the blood. Heart, kidney and brain use them as fuel. During long starvation, they cover up to <strong>75% of the energy of the brain</strong>.</p>`,
+  questions: [
+    { q: "Where are ketone bodies made?",
+      options: ["*In the liver", "In the brain", "In the muscles", "In red blood cells", "In the lungs"],
+      why: "The liver makes them from acetyl-CoA and sends them to other organs through the blood." },
+    { q: "Which of these are ketone bodies?",
+      options: ["*Acetoacetate", "*D-3-hydroxybutyrate", "*Acetone", "Oxaloacetate", "Palmitate"],
+      why: "Oxaloacetate belongs to the citric acid cycle. Palmitate is a fatty acid." },
+    { q: "Which molecule is missing when the body makes many ketone bodies?",
+      options: ["*Oxaloacetate", "Acetyl-CoA", "Fatty acids", "Water", "Cholesterol"],
+      why: "Without enough oxaloacetate, acetyl-CoA cannot enter the citric acid cycle." },
+    { q: "Which statements about ketone bodies are correct?",
+      options: ["*The brain can use them during fasting", "*They are soluble in water", "They are useless waste", "They are made only after sugary meals", "They are stored in fat tissue"],
+      why: "They are an important fuel when glucose is short." }
+  ] },
+{ topic: "Fatty acids and brain diseases", slides: "5, 36–39",
+  learn: `<div class="scroll"><table><tr><th>Disease</th><th>What piles up</th></tr>
+<tr><td><strong>Refsum disease</strong></td><td><strong>Phytanic acid</strong>, a branched fatty acid that comes from chlorophyll in the food chain</td></tr>
+<tr><td><strong>X-ALD</strong> (X-linked adrenoleukodystrophy)</td><td><strong>Very long-chain fatty acids</strong></td></tr></table></div>
+<p>Both are inherited. Both have to do with <strong>peroxisomes</strong>, because these organelles normally break down such unusual fatty acids. Refsum disease damages, among other things, the retina.</p>
+<p>The ω-3 fatty acid <strong>DHA</strong> and the ω-6 fatty acid <strong>arachidonate</strong> are important for the membranes and the function of the brain.</p>`,
+  questions: [
+    { q: "Which fatty acid piles up in Refsum disease?",
+      options: ["*Phytanic acid", "Palmitic acid", "Linoleic acid", "Oleic acid", "DHA"],
+      why: "Phytanic acid is branched and needs a special breakdown in the peroxisomes." },
+    { q: "Which organelle is important in both Refsum disease and X-ALD?",
+      options: ["*Peroxisome", "Lysosome", "Nucleus", "Golgi complex", "Ribosome"],
+      why: "Peroxisomes break down branched and very long-chain fatty acids." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

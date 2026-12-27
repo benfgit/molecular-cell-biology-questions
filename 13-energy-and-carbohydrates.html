@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13. Energy and carbohydrates: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>13. Energy and carbohydrates</h1>
+<p>22 questions in 8 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="14-lipid-metabolism.html">Next: 14. Lipid metabolism</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Each organ has its own fuel", slides: "5–12",
+  learn: `<div class="scroll"><table><tr><th>Organ</th><th>Fuel and stores</th></tr>
+<tr><td><strong>Brain</strong></td><td>Needs glucose almost all the time. Stores very little</td></tr>
+<tr><td><strong>Skeletal muscle</strong></td><td>Uses glucose, fatty acids and ketone bodies. Stores a lot of glycogen for itself</td></tr>
+<tr><td><strong>Liver</strong></td><td>Supplies the brain and muscles with fuel, for example glucose from its glycogen</td></tr>
+<tr><td><strong>Fat tissue</strong></td><td>Stores fat. Needs glucose to make it</td></tr></table></div>
+<p>The brain has about 2% of the body weight but uses about <strong>25% of the body's glucose</strong>. Glucose is not only fuel there. The brain also uses it to make the neurotransmitters <strong>glutamate, GABA and acetylcholine</strong>.</p>
+<p>If the blood sugar is too low (<strong>hypoglycemia</strong>), for example after too much insulin, the brain soon stops working properly. This can lead to a <strong>coma</strong>. During long fasting, the brain can switch to <strong>ketone bodies</strong>.</p>`,
+  questions: [
+    { q: "Which organ supplies the brain with glucose between meals?",
+      options: ["*Liver", "Skeletal muscle", "Heart", "Fat tissue", "Skin"],
+      why: "The liver releases glucose into the blood. Muscle keeps its glycogen for itself." },
+    { q: "Which statements about the brain and glucose are correct?",
+      options: ["*Glucose is its normal fuel", "*It stores very little fuel", "*It makes neurotransmitters from glucose", "It never uses any other fuel", "It uses less than 1% of the body's glucose"],
+      why: "During long fasting, the brain also uses ketone bodies. It uses about 25% of the body's glucose." },
+    { q: "What can happen to the brain when the blood sugar is far too low?",
+      options: ["*Loss of consciousness (coma)", "It stores more glycogen", "It grows new neurons", "It makes glucose for the liver", "It works faster"],
+      why: "The brain depends on a constant supply of glucose from the blood." }
+  ] },
+{ topic: "How glucose enters cells", slides: "15–20",
+  learn: `<p>Glucose is hydrophilic, so it cannot cross the lipid bilayer well. There are two families of transporters:</p>
+<div class="scroll"><table><tr><th></th><th>GLUT</th><th>SGLT</th></tr>
+<tr><td>Type</td><td>Facilitated diffusion (uniport)</td><td>Secondary active transport (symport with Na<sup>+</sup>)</td></tr>
+<tr><td>Direction</td><td><strong>Down</strong> the glucose gradient</td><td><strong>Against</strong> the glucose gradient</td></tr>
+<tr><td>Energy</td><td>None</td><td>The Na<sup>+</sup> gradient, which the Na<sup>+</sup>/K<sup>+</sup>-ATPase builds with ATP</td></tr>
+<tr><td>Where</td><td>Most cells</td><td>Gut and kidney</td></tr></table></div>`,
+  questions: [
+    { q: "Which statements about GLUT transporters are correct?",
+      options: ["*They need no energy", "*They carry glucose down its gradient", "*They are found in most cells", "They carry Na<sup>+</sup> together with glucose", "They split ATP"],
+      why: "Transport together with Na<sup>+</sup> is typical of SGLT." },
+    { q: "Where does SGLT get the energy to move glucose against its gradient?",
+      options: ["*From the Na<sup>+</sup> gradient", "Directly from ATP", "From the glucose gradient", "From light", "From NADH"],
+      why: "ATP is needed only indirectly. The Na<sup>+</sup>/K<sup>+</sup>-ATPase uses it to keep up the Na<sup>+</sup> gradient." }
+  ] },
+{ topic: "Glycolysis", slides: "22–27, 31",
+  learn: `<p><strong>Glycolysis</strong> splits one glucose (6 carbons) into <strong>two pyruvate</strong> (3 carbons each). It takes place in the <strong>cytosol</strong> and needs <strong>no oxygen</strong>.</p>
+<ol><li><strong>Stage 1, investment:</strong> glucose gets two phosphates and is split into two small sugars. This <strong>costs 2 ATP</strong>.</li><li><strong>Stage 2, payoff:</strong> the two small sugars become pyruvate. This <strong>makes 4 ATP and 2 NADH</strong>.</li></ol>
+<p><strong>Net result: 2 pyruvate, 2 ATP and 2 NADH.</strong></p>
+<p>The ATP is made by <strong>substrate-level phosphorylation</strong>. This means that a phosphate group is passed directly from a molecule to ADP.</p>`,
+  questions: [
+    { q: "Where in the cell does glycolysis take place?",
+      options: ["*In the cytosol", "In the mitochondria", "In the nucleus", "In the lysosomes", "In the Golgi complex"],
+      why: "The citric acid cycle and oxidative phosphorylation take place in the mitochondria." },
+    { q: "How many ATP does glycolysis make from one glucose (net)?",
+      options: ["*2", "1", "4", "26", "30"],
+      why: "4 ATP are made, but 2 ATP are used at the beginning." },
+    { q: "Which statements about glycolysis are correct?",
+      options: ["*It works without oxygen", "*Its end product is pyruvate", "*It produces NADH", "It releases CO<sub>2</sub>", "It turns glucose into glycogen"],
+      why: "CO<sub>2</sub> is released later, when pyruvate becomes acetyl-CoA and in the citric acid cycle." },
+    { q: "What does substrate-level phosphorylation mean?",
+      options: ["*A phosphate group passes directly from a molecule to ADP", "ATP is made with a proton gradient", "A kinase adds a phosphate to a protein", "Glucose is stored as glycogen", "Phosphate is taken up from food"],
+      why: "ATP synthase in the mitochondria works differently. It uses a proton gradient." }
+  ] },
+{ topic: "Lactate and the lactate shuttle", slides: "28–30",
+  learn: `<p>The enzyme <strong>lactate dehydrogenase</strong> can turn pyruvate into <strong>lactate</strong>. This turns NADH back into <strong>NAD<sup>+</sup></strong>, which glycolysis needs to go on.</p>
+<p>The brain makes some lactate even at rest and with enough oxygen. About 15% of its glucose becomes lactate.</p>
+<p><strong>The astrocyte–neuron lactate shuttle:</strong></p>
+<ol><li>Glucose from the blood enters mainly the <strong>astrocytes</strong>.</li><li>Astrocytes turn it into <strong>lactate</strong> and release it.</li><li><strong>Neurons</strong> take up the lactate and use it to make ATP.</li><li>Active neurons release glutamate. Astrocytes take it up, and this makes them take up more glucose.</li></ol>`,
+  questions: [
+    { q: "Why do cells turn pyruvate into lactate?",
+      options: ["*To get NAD<sup>+</sup> back for glycolysis", "To make CO<sub>2</sub>", "To store energy as fat", "To make DNA", "To use up all ATP"],
+      why: "Glycolysis stops without NAD<sup>+</sup>." },
+    { q: "What happens in the astrocyte–neuron lactate shuttle?",
+      options: ["*Astrocytes make lactate", "*Neurons take up lactate", "*Glutamate makes astrocytes take up more glucose", "Neurons send lactate to the muscles", "Astrocytes give glycogen granules to neurons"],
+      why: "Neurons use the lactate as fuel. Glycogen itself stays inside the astrocytes." }
+  ] },
+{ topic: "The citric acid cycle", slides: "33–34",
+  learn: `<p>With oxygen, pyruvate enters the <strong>mitochondria</strong> and becomes acetyl-CoA. The <strong>citric acid cycle</strong> then oxidizes the acetyl group to <strong>CO<sub>2</sub></strong>.</p>
+<p>The electrons are passed to carriers. The cycle produces:</p>
+<ul><li><strong>NADH</strong> and <strong>FADH<sub>2</sub></strong></li><li><strong>GTP</strong>, a little energy made directly</li><li><strong>CO<sub>2</sub></strong></li></ul>
+<p>The cycle is the common end of the breakdown of carbohydrates, fats and amino acids.</p>
+<p>It is <strong>amphibolic</strong>. This means that it breaks molecules down (<strong>catabolic</strong>), but also provides building blocks for new ones (<strong>anabolic</strong>).</p>`,
+  questions: [
+    { q: "Which products come out of the citric acid cycle?",
+      options: ["*CO<sub>2</sub>", "*NADH", "*FADH<sub>2</sub>", "*GTP", "Glucose"],
+      why: "NADH and FADH<sub>2</sub> bring their electrons to the respiratory chain." },
+    { q: "What does it mean that the citric acid cycle is amphibolic?",
+      options: ["*It breaks down molecules and provides building blocks", "It works in water and in fat", "It works with and without enzymes", "It takes place in two different organs", "It runs only at night"],
+      why: "It is catabolic and anabolic at the same time. Working in water and fat would be “amphipathic”." },
+    { q: "Which molecule brings the carbon atoms from sugars, fats and many amino acids into the cycle?",
+      options: ["*Acetyl-CoA", "Lactate", "Glycogen", "Urea", "NADPH"],
+      why: "Acetyl-CoA brings two carbon atoms into the cycle." }
+  ] },
+{ topic: "Oxidative phosphorylation", slides: "36–37",
+  learn: `<p>Most ATP is made in the inner membrane of the <strong>mitochondria</strong>:</p>
+<ol><li>NADH and FADH<sub>2</sub> give their electrons to the <strong>respiratory chain</strong> (complexes I to IV).</li><li>The energy is used to pump H<sup>+</sup> out of the matrix. This builds a <strong>proton gradient</strong>.</li><li>At the end, <strong>oxygen</strong> takes up the electrons and becomes <strong>water</strong>.</li><li>H<sup>+</sup> flows back through the <strong>ATP synthase</strong>. This drives the production of <strong>ATP</strong>.</li></ol>
+<p>One glucose gives about <strong>30 ATP</strong> in total. <strong>26 of them</strong> come from oxidative phosphorylation.</p>`,
+  questions: [
+    { q: "Which process makes most of the ATP from glucose?",
+      options: ["*Oxidative phosphorylation", "Glycolysis", "Citric acid cycle", "Pentose phosphate pathway", "Gluconeogenesis"],
+      why: "It makes about 26 of the 30 ATP from one glucose." },
+    { q: "What is the job of oxygen in the respiratory chain?",
+      options: ["*It takes up the electrons at the end", "It gives electrons to complex I", "It is turned into CO<sub>2</sub>", "It binds to glucose", "It carries the phosphate to ADP"],
+      why: "Oxygen becomes water. The CO<sub>2</sub> we breathe out comes from the carbon atoms of our food." },
+    { q: "Which statements about oxidative phosphorylation are correct?",
+      options: ["*It takes place in mitochondria", "*It uses a proton gradient", "*It needs oxygen", "It takes place in the cytosol", "It produces glucose"],
+      why: "H<sup>+</sup> flows back through the ATP synthase and drives the production of ATP." }
+  ] },
+{ topic: "Making glucose: gluconeogenesis", slides: "38–40",
+  learn: `<p><strong>Gluconeogenesis</strong> makes new glucose from molecules that are not sugars, for example from pyruvate, lactate and some amino acids. It takes place mainly in the <strong>liver</strong> and keeps the blood sugar stable during fasting.</p>
+<p>It costs more energy than glycolysis gives:</p>
+<div class="scroll"><table><tr><th></th><th>Glycolysis</th><th>Gluconeogenesis</th></tr><tr><td>Direction</td><td>Glucose → 2 pyruvate</td><td>2 pyruvate → glucose</td></tr><tr><td>Energy</td><td>Gives 2 ATP</td><td>Costs 4 ATP and 2 GTP</td></tr></table></div>
+<p>The two pathways are controlled in opposite ways (<strong>reciprocal</strong> regulation). When one is active, the other is slowed down. Otherwise the cell would only waste energy.</p>`,
+  questions: [
+    { q: "What is gluconeogenesis?",
+      options: ["*Making glucose from molecules that are not sugars", "Breaking glycogen down to glucose", "Breaking glucose down to pyruvate", "Storing glucose as glycogen", "Turning glucose into fat"],
+      why: "“Neo” means new. The breakdown of glycogen is called glycogenolysis." },
+    { q: "Which statements about gluconeogenesis are correct?",
+      options: ["*It takes place mainly in the liver", "*It costs energy", "It gives 2 ATP", "It always runs at full speed together with glycolysis", "It takes place mainly in red blood cells"],
+      why: "Making one glucose costs 4 ATP and 2 GTP. Glycolysis and gluconeogenesis are controlled in opposite ways." }
+  ] },
+{ topic: "Pentose phosphate pathway and brain glycogen", slides: "41–49",
+  learn: `<p>Glucose-6-phosphate can also go into the <strong>pentose phosphate pathway</strong>. Its two important products are:</p>
+<ul><li><strong>NADPH</strong>: gives electrons for building molecules, for example fatty acids</li><li><strong>Ribose-5-phosphate</strong>: a sugar for nucleotides, RNA and DNA</li></ul>
+<p><strong>Glycogen</strong> is the store of glucose. Two words are easy to mix up:</p>
+<ul><li><strong>Glycogenolysis:</strong> breakdown of glycogen</li><li><strong>Glycogenogenesis:</strong> building of glycogen</li></ul>
+<p>The brain has only little glycogen. It is a <strong>small emergency store in astrocytes</strong> for times when glucose gets low. Its breakdown can start without using any ATP.</p>`,
+  questions: [
+    { q: "What are the important products of the pentose phosphate pathway?",
+      options: ["*NADPH", "*Ribose-5-phosphate", "Lactate", "Acetyl-CoA", "Urea"],
+      why: "NADPH is needed to build molecules, and ribose-5-phosphate is needed for nucleotides." },
+    { q: "For what does a cell use NADPH?",
+      options: ["*For building molecules such as fatty acids", "For breaking down fatty acids", "For carrying oxygen", "For storing glucose", "For opening ion channels"],
+      why: "NADPH gives electrons for synthesis. Breaking down fatty acids uses NAD<sup>+</sup> and FAD." },
+    { q: "What is typical of the glycogen store of the brain?",
+      options: ["*It is a small store", "*It is used when glucose gets low", "*Its breakdown can start without ATP", "It is enough for several weeks", "It is larger than the store in the liver"],
+      why: "The brain has much less glycogen than liver and muscle. It is found mostly in astrocytes." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

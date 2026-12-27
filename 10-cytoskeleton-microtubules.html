@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10. Cytoskeleton 2: microtubules and intermediate filaments: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>10. Cytoskeleton 2: microtubules and intermediate filaments</h1>
+<p>24 questions in 8 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="11-muscle.html">Next: 11. Muscle</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Three parts of the cytoskeleton", slides: "2",
+  learn: `<div class="scroll"><table><tr><th></th><th>Microfilaments</th><th>Intermediate filaments</th><th>Microtubules</th></tr>
+<tr><td>Building block</td><td>Actin</td><td>Several, for example keratin, vimentin, lamin</td><td>Tubulin</td></tr>
+<tr><td>Diameter</td><td>7 nm (thinnest)</td><td>10 nm</td><td>24 nm (thickest)</td></tr>
+<tr><td>Structure</td><td>Bundles and networks</td><td>Rope-like filaments</td><td>Hollow tubes</td></tr>
+<tr><td>Main jobs</td><td>Movement, shape, cell division</td><td>Mechanical strength</td><td>Transport, mitotic spindle, cilia and flagella</td></tr></table></div>
+<p>All three are <strong>polymers</strong>: long chains of small protein units.</p>`,
+  questions: [
+    { q: "Which cytoskeletal filament has the largest diameter?",
+      options: ["*Microtubules", "Microfilaments", "Intermediate filaments", "Actin filaments", "All have the same diameter"],
+      why: "Microtubules measure 24 nm, intermediate filaments 10 nm and actin filaments 7 nm." },
+    { q: "Which pairs of structure and building block are correct?",
+      options: ["*Microtubules – tubulin", "*Microfilaments – actin", "*Intermediate filaments – keratin", "Microtubules – lamin", "Microfilaments – vimentin"],
+      why: "Lamin and vimentin form intermediate filaments." }
+  ] },
+{ topic: "How microtubules are built", slides: "4–7",
+  learn: `<p>A microtubule is a hollow tube. Its unit is a pair (dimer) of <strong>α-tubulin and β-tubulin</strong>. Both bind GTP, but only the GTP on <strong>β-tubulin</strong> is split to GDP.</p>
+<p>Microtubules are polar:</p>
+<ul><li>The <strong>minus end</strong> sits in the <strong>centrosome</strong>. It is the <strong>microtubule organizing centre (MTOC)</strong> and contains two centrioles.</li><li>The <strong>plus end</strong> points outwards. It grows and shrinks.</li></ul>
+<p>The GTP at the plus end works like a safety cap:</p>
+<ul><li>With a <strong>GTP cap</strong>, the microtubule is stable and grows.</li><li>If the cap is lost, the microtubule shrinks very fast. This is called <strong>catastrophe</strong>. When it starts to grow again, this is a rescue.</li></ul>`,
+  questions: [
+    { q: "What is the building block of microtubules?",
+      options: ["*A dimer of α- and β-tubulin", "A dimer of two actins", "A single keratin chain", "A dimer of kinesin and dynein", "A tetramer of lamin"],
+      why: "Many tubulin dimers form a hollow tube." },
+    { q: "What happens when a microtubule loses its GTP cap?",
+      options: ["*It shrinks quickly", "It grows faster", "It becomes a branch", "It turns into an actin filament", "Nothing changes"],
+      why: "This sudden shrinking is called catastrophe." },
+    { q: "Which statements about microtubules are correct?",
+      options: ["*Their minus end sits in the centrosome", "*They grow and shrink mainly at the plus end", "*GTP on β-tubulin is split to GDP", "They need ATP in place of GTP to grow", "Both of their ends are identical"],
+      why: "Actin uses ATP, tubulin uses GTP. Microtubules are polar." }
+  ] },
+{ topic: "Drugs that act on microtubules", slides: "8",
+  learn: `<div class="scroll"><table><tr><th>Effect</th><th>Drugs</th></tr>
+<tr><td><strong>Stabilizes</strong> microtubules</td><td><strong>Taxol</strong> (from the yew tree)</td></tr>
+<tr><td><strong>Prevents</strong> tubulin from forming microtubules</td><td><strong>Colchicine</strong>, colcemid, nocodazole, vinblastine, vincristine</td></tr></table></div>
+<p>Both effects are bad for dividing cells. The mitotic spindle has to grow <em>and</em> shrink. If it cannot do this, the cell gets <strong>stuck in mitosis</strong> and often dies.</p>
+<p>Cancer cells divide often. So some of these drugs, for example taxol and vincristine, are used <strong>against cancer</strong>.</p>`,
+  questions: [
+    { q: "Which drug stabilizes microtubules?",
+      options: ["*Taxol", "Colchicine", "Nocodazole", "Vincristine", "Latrunculin"],
+      why: "Colchicine, nocodazole and vincristine prevent the growth of microtubules. Latrunculin acts on actin." },
+    { q: "Which drugs prevent tubulin from forming microtubules?",
+      options: ["*Colchicine", "*Nocodazole", "*Vinblastine", "Taxol", "Phalloidin"],
+      why: "Taxol stabilizes microtubules. Phalloidin stabilizes actin filaments." },
+    { q: "Why can drugs against microtubules be used to treat cancer?",
+      options: ["*They stop cell division", "They block the uptake of glucose", "They repair the DNA", "They open ion channels", "They remove the cell membrane"],
+      why: "The spindle no longer works, so cells that divide often are hit hardest." }
+  ] },
+{ topic: "Microtubules in cell division", slides: "9–17",
+  learn: `<p>During mitosis, microtubules form the <strong>mitotic spindle</strong>:</p>
+<ol><li>The <strong>centrosome</strong> is doubled. The two centrosomes move to opposite sides of the cell.</li><li>Microtubules bind to the chromosomes. The place on the chromosome where they bind is the <strong>kinetochore</strong>.</li><li><strong>Metaphase:</strong> all chromosomes line up in the middle, at the metaphase plate.</li><li><strong>Anaphase:</strong> the microtubules get shorter at the kinetochores. This pulls the chromosomes to the poles.</li></ol>
+<p>Motor proteins push the two poles further apart.</p>
+<p>In the developing brain, the progenitor cells of neurons divide close to the ventricles.</p>`,
+  questions: [
+    { q: "What is the kinetochore?",
+      options: ["*The place on a chromosome where microtubules bind", "The centre of the cell", "The ring that divides the cell", "A motor protein on actin", "The outer membrane of the nucleus"],
+      why: "It connects the plus ends of the microtubules with the centromere of the chromosome." },
+    { q: "What happens to the chromosomes in anaphase?",
+      options: ["*They are pulled to the poles", "They line up in the middle", "They are copied", "They leave the cell", "They fuse with each other"],
+      why: "They line up in the middle in metaphase. The DNA is copied before mitosis starts." },
+    { q: "Which statements about the mitotic spindle are correct?",
+      options: ["*It consists of microtubules", "*It has two poles with a centrosome each", "*Motor proteins help to move its parts", "It consists of keratin", "It is found only in resting neurons"],
+      why: "The spindle is needed for cell division. Mature neurons do not divide." }
+  ] },
+{ topic: "Transport in neurons", slides: "28–39",
+  learn: `<p>Axons can be very long, so neurons need active transport. Two motor proteins walk along microtubules and use <strong>ATP</strong>:</p>
+<div class="scroll"><table><tr><th>Motor</th><th>Walks to</th><th>Direction in the axon</th></tr>
+<tr><td><strong>Kinesin</strong></td><td>Plus end</td><td><strong>Anterograde</strong>: from the soma to the synapse</td></tr>
+<tr><td><strong>Dynein</strong></td><td>Minus end</td><td><strong>Retrograde</strong>: from the synapse back to the soma</td></tr></table></div>
+<ul><li>In <strong>axons</strong>, all plus ends point away from the soma.</li><li>In <strong>dendrites</strong>, the microtubules point in <strong>both</strong> directions.</li></ul>
+<p>Cargo: vesicles, mitochondria, protein complexes and RNA.</p>
+<p>Signals travel too. The growth factor <strong>NGF</strong> binds to its receptor <strong>TrkA</strong> at the axon end. Both are taken up in a vesicle, and dynein carries it to the soma. There it changes gene activity.</p>`,
+  questions: [
+    { q: "Which motor protein carries vesicles from the soma to the axon end?",
+      options: ["*Kinesin", "Dynein", "Myosin II", "Tubulin", "Tau"],
+      why: "Kinesin walks to the plus ends, which point away from the soma in an axon." },
+    { q: "Which statements about dynein are correct?",
+      options: ["*It walks to the minus end", "*It is used for retrograde transport in axons", "*It uses ATP", "It walks along actin", "It is part of the extracellular matrix"],
+      why: "Dynein brings cargo from the axon end back to the soma." },
+    { q: "How are microtubules arranged in neurons?",
+      options: ["*Same direction in axons, mixed in dendrites", "Mixed in axons, same direction in dendrites", "Same direction in axons and dendrites", "Mixed in axons and dendrites", "There are none in dendrites"],
+      why: "In axons, all plus ends point away from the soma." },
+    { q: "NGF binds to its receptor at the axon end. How does the signal reach the nucleus?",
+      options: ["*Dynein carries it in a vesicle to the soma", "Kinesin carries it in a vesicle to the soma", "NGF diffuses through the blood", "The nucleus moves to the axon end", "It travels through the synaptic cleft"],
+      why: "This is retrograde transport, towards the minus ends of the microtubules." }
+  ] },
+{ topic: "Stability, tau and MAP2", slides: "22–27",
+  learn: `<p>Cells control how stable their microtubules are.</p>
+<p><strong>1. Chemical changes of tubulin</strong></p>
+<ul><li><strong>Acetylated</strong> tubulin: stable microtubules, for example in the axon</li><li><strong>Tyrosinated</strong> tubulin: dynamic microtubules, for example at the front of the growth cone</li></ul>
+<p><strong>2. MAPs</strong> (microtubule-associated proteins)</p>
+<ul><li><strong>Tau</strong> is typical of the <strong>axon</strong>.</li><li><strong>MAP2</strong> is typical of <strong>dendrites</strong>. Its arm is longer, so the microtubules lie further apart.</li></ul>
+<p>Phosphorylation of tau is a normal way to control microtubules. But <strong>too much phosphorylation</strong> makes tau clump into filaments. The microtubules fall apart and the cell can die. This happens in Alzheimer's disease.</p>`,
+  questions: [
+    { q: "Where are tau and MAP2 typically found?",
+      options: ["*Tau in axons, MAP2 in dendrites", "Tau in dendrites, MAP2 in axons", "Both only in the nucleus", "Both only in astrocytes", "Tau in the synaptic cleft, MAP2 in axons"],
+      why: "Both proteins bind to microtubules, but in different parts of the neuron." },
+    { q: "What can happen when tau is phosphorylated too strongly?",
+      options: ["*Tau forms filaments", "*Microtubules become disorganized", "*The cell can die", "Tau turns into actin", "The axon gets more myelin"],
+      why: "This is seen in Alzheimer's disease. Normal phosphorylation of tau is not harmful." },
+    { q: "Which change of tubulin is typical of stable microtubules?",
+      options: ["*Acetylation", "Tyrosination", "Loss of the GTP cap", "Binding of colchicine", "Binding of nocodazole"],
+      why: "Tyrosinated microtubules are more dynamic. The other three make microtubules fall apart." }
+  ] },
+{ topic: "Intermediate filaments", slides: "41–46",
+  learn: `<p>Intermediate filaments are tough like ropes. They <strong>protect the cell against mechanical stress</strong>. They differ from actin and microtubules:</p>
+<ul><li>They are <strong>not polar</strong>. Both ends are the same.</li><li>They need <strong>no ATP or GTP</strong> to form.</li><li>They are very stable. Less than 5% is free in the cell.</li></ul>
+<p>How they form:</p>
+<ol><li>Two chains wind around each other: <strong>coiled-coil dimer</strong></li><li>Two dimers lie side by side in opposite directions: <strong>tetramer</strong></li><li>Many tetramers form the filament</li></ol>
+<p>Two examples outside the nervous system:</p>
+<ul><li><strong>Keratin</strong>: in epithelial cells, for example the skin</li><li><strong>Lamin</strong>: in the <strong>nucleus</strong>. It supports the nuclear envelope. A mutation causes <strong>progeria</strong>, a disease in which children age very early</li></ul>`,
+  questions: [
+    { q: "What is the main job of intermediate filaments?",
+      options: ["*Protecting the cell against mechanical stress", "Transporting vesicles", "Pulling the chromosomes apart", "Producing ATP", "Moving the front edge of the cell"],
+      why: "They are strong like ropes. Transport and chromosome movement need microtubules." },
+    { q: "How do intermediate filaments differ from microtubules?",
+      options: ["*They are not polar", "*They need no GTP to form", "*They are more stable", "They are hollow tubes", "They are the tracks for kinesin"],
+      why: "Because the dimers lie in opposite directions, both ends of the filament are the same." },
+    { q: "Which intermediate filament is found in the nucleus?",
+      options: ["*Lamin", "Keratin", "GFAP", "Neurofilament", "Vimentin"],
+      why: "Lamin supports the nuclear envelope. Mutations can cause progeria." }
+  ] },
+{ topic: "Intermediate filaments of the nervous system", slides: "47–51",
+  learn: `<p>Each cell type has its own intermediate filaments. This makes them good <strong>markers</strong>:</p>
+<div class="scroll"><table><tr><th>Protein</th><th>Found in</th></tr>
+<tr><td><strong>Nestin</strong></td><td>Neural stem cells</td></tr>
+<tr><td><strong>GFAP</strong></td><td>Astrocytes</td></tr>
+<tr><td><strong>Neurofilaments</strong> (L, M, H)</td><td>Axons and dendrites of neurons</td></tr>
+<tr><td><strong>Peripherin</strong></td><td>Neurons of the peripheral nervous system</td></tr>
+<tr><td><strong>α-internexin</strong></td><td>Growing axons in the central nervous system</td></tr></table></div>
+<p><strong>Neurofilaments</strong> set the <strong>diameter of the axon</strong>. Their long arms keep the filaments apart. They also help damaged axons to grow again.</p>
+<p>In several diseases, neurofilaments <strong>pile up</strong> in neurons, for example in <strong>ALS</strong> and Parkinson's disease.</p>`,
+  questions: [
+    { q: "Which pairs of protein and cell type are correct?",
+      options: ["*Nestin – neural stem cells", "*GFAP – astrocytes", "*Neurofilament – neurons", "Keratin – microglia", "Peripherin – astrocytes"],
+      why: "Keratin is typical of epithelial cells. Peripherin is found in neurons of the peripheral nervous system." },
+    { q: "What do neurofilaments determine?",
+      options: ["*The diameter of the axon", "The number of synapses", "The size of the nucleus", "The type of neurotransmitter", "The thickness of the synaptic cleft"],
+      why: "Their arms keep the filaments apart, and this gives the axon its width." },
+    { q: "In which diseases do neurofilaments pile up in neurons?",
+      options: ["*ALS", "*Parkinson's disease", "Progeria", "Zellweger syndrome", "Diabetes"],
+      why: "Progeria is caused by lamin, and Zellweger syndrome by defective peroxisomes." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

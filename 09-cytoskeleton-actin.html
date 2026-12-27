@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9. Cytoskeleton 1: actin: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>9. Cytoskeleton 1: actin</h1>
+<p>24 questions in 8 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="10-cytoskeleton-microtubules.html">Next: 10. Cytoskeleton 2: microtubules and intermediate filaments</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Actin: from single units to filaments", slides: "6–7",
+  learn: `<p>Actin filaments are also called <strong>microfilaments</strong>. Actin exists in two forms:</p>
+<ul><li><strong>G-actin</strong> (globular): a single unit. It binds ATP or ADP.</li><li><strong>F-actin</strong> (filamentous): many units joined in a helix.</li></ul>
+<p>The filament is polar. Its two ends are different:</p>
+<ul><li><strong>Plus end</strong> (barbed end): grows fast</li><li><strong>Minus end</strong> (pointed end): grows slowly</li></ul>
+<div class="scroll"><table><tr><th>Form</th><th>Found mainly in</th></tr><tr><td>α-actin</td><td>Contractile structures, for example muscle</td></tr><tr><td>β-actin</td><td>The front edge of moving cells</td></tr><tr><td>γ-actin</td><td>Stress fibres</td></tr></table></div>
+<p>Actin has hardly changed during evolution. It is very similar in different species.</p>`,
+  questions: [
+    { q: "What is G-actin?",
+      options: ["*A single globular actin unit", "A long actin filament", "A motor protein", "A bundle of microtubules", "An enzyme that cuts actin"],
+      why: "G stands for globular. Many G-actin units form F-actin, the filament." },
+    { q: "Which statements about actin filaments are correct?",
+      options: ["*They are also called microfilaments", "*Their two ends are different", "*They grow faster at the plus end", "They are built from tubulin", "They are the same as DNA strands"],
+      why: "Tubulin is the building block of microtubules." },
+    { q: "Where is α-actin mainly found?",
+      options: ["*In contractile structures such as muscle", "At the front edge of moving cells", "In the nucleus of neurons", "In the synaptic cleft", "In the lipid bilayer"],
+      why: "β-actin is typical of the front edge of moving cells." }
+  ] },
+{ topic: "How actin filaments grow", slides: "13–17",
+  learn: `<ol><li><strong>Nucleation:</strong> a few ATP-actin units form a small starter, called a nucleus. This step is slow.</li><li><strong>Elongation:</strong> more units are added quickly.</li><li><strong>Steady state:</strong> as many units are added as are lost.</li></ol>
+<p>After a unit has been added, its <strong>ATP is split to ADP</strong>. This is slower than growth, so the growing end still carries ATP. This part is called the <strong>ATP cap</strong>.</p>
+<p>The <strong>critical concentration</strong> is the amount of free G-actin at which an end neither grows nor shrinks. It is <strong>lower at the plus end</strong>.</p>
+<p>If the concentration lies between the values of the two ends, units are added at the plus end and leave at the minus end. The units move through the filament, but its length stays the same. This is called <strong>treadmilling</strong>.</p>`,
+  questions: [
+    { q: "What happens during treadmilling?",
+      options: ["*Units are added at the plus end and leave at the minus end", "Units are added at the minus end and leave at the plus end", "Units are added at both ends", "Units leave at both ends", "The filament does not exchange any units"],
+      why: "The units travel through the filament while its length stays about the same." },
+    { q: "Which nucleotide is bound to actin units that are added to a growing filament?",
+      options: ["*ATP", "GTP", "GDP", "cAMP", "NADH"],
+      why: "Actin uses ATP, which is split to ADP later. Microtubules use GTP." },
+    { q: "Which statements about the growth of actin filaments are correct?",
+      options: ["*Forming the first small nucleus is slow", "*The critical concentration is lower at the plus end", "*The growing end carries an ATP cap", "The oldest units are found at the plus end", "Filaments grow only at the minus end"],
+      why: "The oldest units are at the minus end, because new ones are added at the plus end." }
+  ] },
+{ topic: "Proteins that control actin dynamics", slides: "19–26",
+  learn: `<p>Many proteins control how fast actin filaments grow and shrink:</p>
+<div class="scroll"><table><tr><th>Protein</th><th>What it does</th></tr>
+<tr><td><strong>Profilin</strong></td><td>Exchanges ADP for ATP on G-actin and brings it to the plus end. Supports growth</td></tr>
+<tr><td><strong>Thymosin β4</strong></td><td>Holds G-actin back as a reserve</td></tr>
+<tr><td><strong>Cofilin</strong></td><td>Cuts filaments and helps units to leave the minus end. It is switched <strong>off by phosphorylation</strong></td></tr>
+<tr><td><strong>CapZ, gelsolin</strong></td><td>Cap the <strong>plus</strong> end. Gelsolin also cuts filaments</td></tr>
+<tr><td><strong>Tropomodulin</strong></td><td>Caps the <strong>minus</strong> end</td></tr>
+<tr><td><strong>Tropomyosin</strong></td><td>Lies along the filament and controls which proteins can bind</td></tr></table></div>
+<p>A capped end can no longer grow or shrink. The filament then changes only at the other end.</p>`,
+  questions: [
+    { q: "What does profilin do?",
+      options: ["*It helps G-actin to exchange ADP for ATP", "It cuts actin filaments", "It caps the minus end", "It forms branches", "It carries vesicles along actin"],
+      why: "Profilin then brings the ATP-actin to the plus end, so the filament can grow." },
+    { q: "Which statements about cofilin are correct?",
+      options: ["*It cuts actin filaments", "*It is inactive when it is phosphorylated", "It holds two filaments together", "It is a motor protein", "It joins actin to the membrane"],
+      why: "Kinases switch cofilin off, and phosphatases switch it on again." },
+    { q: "Which proteins cap the plus end of actin filaments?",
+      options: ["*CapZ", "*Gelsolin", "Tropomodulin", "Profilin", "Thymosin β4"],
+      why: "Tropomodulin caps the minus end. Profilin and thymosin β4 bind single actin units." }
+  ] },
+{ topic: "Bundles, branches and the membrane", slides: "27–35",
+  learn: `<p>Other proteins arrange actin filaments into larger structures:</p>
+<div class="scroll"><table><tr><th>Job</th><th>Protein</th></tr>
+<tr><td>Tight bundles, for example in microvilli</td><td><strong>Fimbrin</strong></td></tr>
+<tr><td>Loose bundles, for example in stress fibres</td><td><strong>α-actinin</strong></td></tr>
+<tr><td>Branches</td><td><strong>Arp2/3</strong>. It binds to the side of a filament and starts a new one at an angle of <strong>70°</strong></td></tr>
+<tr><td>Connection to the membrane</td><td><strong>Spectrin</strong> and <strong>filamin</strong></td></tr></table></div>
+<p>The branched network below the membrane can create force. Growing filaments <strong>push the membrane forward</strong>.</p>`,
+  questions: [
+    { q: "Which protein complex creates branches in actin networks?",
+      options: ["*Arp2/3", "CapZ", "Fimbrin", "Profilin", "Spectrin"],
+      why: "It starts a new filament on the side of an existing one, at an angle of 70°." },
+    { q: "Which pairs of protein and job are correct?",
+      options: ["*Fimbrin – tight bundles", "*α-actinin – loose bundles", "*Spectrin – connection to the membrane", "Arp2/3 – capping the plus end", "Filamin – splitting ATP for movement"],
+      why: "Arp2/3 makes branches. Filamin connects actin to membrane proteins and is not a motor." },
+    { q: "How can actin push the cell membrane forward?",
+      options: ["*By growing filaments below the membrane", "By dissolving the membrane", "By pumping ions out of the cell", "By cutting microtubules", "By making new lipids"],
+      why: "New actin units are added at the ends near the membrane. This pushes it outwards." }
+  ] },
+{ topic: "Myosin, the motor on actin", slides: "8–11",
+  learn: `<p><strong>Myosins</strong> are motor proteins. They use the energy of <strong>ATP</strong> to move along actin filaments.</p>
+<div class="scroll"><table><tr><th>Part</th><th>Job</th></tr><tr><td><strong>Head</strong></td><td>Binds actin, splits ATP and creates the force</td></tr><tr><td><strong>Neck</strong></td><td>Regulation</td></tr><tr><td><strong>Tail</strong></td><td>Binds the cargo or other myosins</td></tr></table></div>
+<p>There are many types of myosin:</p>
+<ul><li><strong>Myosin II</strong> forms filaments and slides actin filaments past each other, for example in muscle.</li><li><strong>Myosin V</strong> carries vesicles.</li></ul>`,
+  questions: [
+    { q: "Which part of myosin splits ATP?",
+      options: ["*Head", "Neck", "Tail", "Cargo", "None, myosin uses GTP"],
+      why: "The head also binds to actin and creates the force." },
+    { q: "Which statements about myosins are correct?",
+      options: ["*They move along actin filaments", "*Their tail can bind cargo", "*Myosin II is important in muscle", "They move along microtubules", "They work without energy"],
+      why: "Kinesin and dynein move along microtubules. Myosin needs ATP." }
+  ] },
+{ topic: "Drugs that act on actin", slides: "37",
+  learn: `<div class="scroll"><table><tr><th>Drug</th><th>Source</th><th>Effect</th></tr>
+<tr><td><strong>Cytochalasin</strong></td><td>Fungus</td><td>Caps the plus end, so the filament cannot grow</td></tr>
+<tr><td><strong>Latrunculin</strong></td><td>Sea sponge</td><td>Binds free G-actin, so it cannot be built in</td></tr>
+<tr><td><strong>Phalloidin</strong></td><td>Death cap mushroom</td><td><strong>Stabilizes</strong> filaments</td></tr></table></div>
+<p>Cytochalasin and latrunculin <strong>destabilize</strong> actin. Phalloidin with a fluorescent dye is used to <strong>make F-actin visible</strong> under the microscope.</p>`,
+  questions: [
+    { q: "Which drug stabilizes actin filaments?",
+      options: ["*Phalloidin", "Latrunculin", "Cytochalasin", "Colchicine", "Nocodazole"],
+      why: "Latrunculin and cytochalasin destabilize actin. Colchicine and nocodazole act on microtubules." },
+    { q: "Which drugs destabilize actin filaments?",
+      options: ["*Latrunculin", "*Cytochalasin", "Phalloidin", "Taxol", "Vincristine"],
+      why: "Phalloidin stabilizes actin. Taxol and vincristine act on microtubules." },
+    { q: "How does latrunculin prevent the growth of actin filaments?",
+      options: ["*It binds free actin units", "It caps the plus end", "It binds to tubulin", "It blocks the myosin head", "It removes all ATP from the cell"],
+      why: "Capping the plus end is the effect of cytochalasin." },
+    { q: "You want to see the actin filaments of a cell. What can you use?",
+      options: ["*Phalloidin with a fluorescent dye", "Colchicine", "Annexin V with a dye", "Radioactive glucose", "Taxol"],
+      why: "Phalloidin binds to F-actin. Annexin V shows dying cells." }
+  ] },
+{ topic: "Actin in shape, division and movement", slides: "41–52",
+  learn: `<ul><li><strong>Cell shape:</strong> bundles and networks below the membrane support the cell.</li>
+<li><strong>Cell division:</strong> at the end of division, actin and myosin form a <strong>contractile ring</strong>. It separates the two daughter cells. This is called <strong>cytokinesis</strong>.</li>
+<li><strong>Cell migration:</strong> many young neurons move to their final place, often along glial cells. The front edge pushes forward, sticks to the ground, and myosin pulls the cell body behind.</li></ul>
+<p>Two actin structures at the front edge:</p>
+<ul><li><strong>Lamellipodia:</strong> broad, flat sheets with a branched network</li><li><strong>Filopodia:</strong> thin, finger-like protrusions with bundles</li></ul>
+<p>At the tip of a growing axon or dendrite sits the <strong>growth cone</strong>. It has both structures. It senses signals from outside that attract or repel it, and leads the way.</p>`,
+  questions: [
+    { q: "For which of these does a cell need actin?",
+      options: ["*Keeping its shape", "*Moving forward", "*Separating the two daughter cells", "Copying its DNA", "Moving chromosomes to the poles"],
+      why: "DNA is copied by DNA polymerase. Chromosomes are moved by microtubules." },
+    { q: "What does the contractile ring of actin and myosin do?",
+      options: ["*It separates the two daughter cells", "It separates the chromosomes", "It copies the DNA", "It holds the nucleus in place", "It closes the synaptic cleft"],
+      why: "This step is called cytokinesis. Chromosomes are moved by microtubules." },
+    { q: "What are filopodia?",
+      options: ["*Thin, finger-like protrusions with actin", "Broad, flat sheets with actin", "Vesicles filled with actin", "Pores in the nucleus", "Bundles of DNA"],
+      why: "The broad, flat sheets are called lamellipodia." },
+    { q: "Which statements about the growth cone are correct?",
+      options: ["*It sits at the tip of a growing axon", "*It reacts to signals from outside", "*It contains lamellipodia and filopodia", "It contains the nucleus of the neuron", "It is found only in muscle cells"],
+      why: "The growth cone steers the growth. The nucleus stays in the soma." }
+  ] },
+{ topic: "Actin in synapses and memory", slides: "53–60",
+  learn: `<p>Actin is found on both sides of a synapse, but especially in <strong>dendritic spines</strong>. It gives them their shape.</p>
+<ul><li>When a new spine forms, actin collects and a thin filopodium grows out. Later the synapse matures and the spine becomes <strong>stable</strong>.</li>
+<li>When a synapse gets stronger, the actin in the spine changes and the spine can grow. This is part of <strong>synaptic plasticity</strong>.</li>
+<li>The <strong>presynapse</strong> also contains actin, near the synaptic vesicles.</li></ul>
+<p>Actin must be able to change so that we can form memories. If phalloidin is injected into the amygdala soon after training, animals remember the fear training less well.</p>`,
+  questions: [
+    { q: "Where in a neuron is actin especially important for shape changes during learning?",
+      options: ["*In dendritic spines", "In the nucleolus", "In the myelin sheath", "In lysosomes", "In mitochondria"],
+      why: "Actin forms the skeleton of the spine. When it changes, the spine changes too." },
+    { q: "Phalloidin was injected into the amygdala soon after fear training. Why did the memory get worse?",
+      options: ["*The actin filaments could no longer change", "All actin filaments were dissolved", "The neurons ran out of glucose", "The microtubules were cut", "The myelin was removed"],
+      why: "Phalloidin stabilizes actin filaments. To store a memory, actin has to be flexible." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

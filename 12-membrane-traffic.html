@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12. Membrane traffic: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>12. Membrane traffic</h1>
+<p class="note"><strong>We do not have the slides for this lecture.</strong> These questions are based on the topics in the course schedule and on general textbook knowledge. Compare them with your own notes.</p>
+<p>22 questions in 7 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Passive transport and gradients", slides: "",
+  learn: `<p><strong>Passive transport</strong> needs no energy from the cell. Substances move <strong>down</strong> their gradient.</p>
+<ul><li><strong>Simple diffusion:</strong> straight through the lipid bilayer. This works for small uncharged molecules such as O<sub>2</sub> and CO<sub>2</sub>, and for hydrophobic ones.</li><li><strong>Facilitated diffusion:</strong> through a protein, a channel or a uniporter such as GLUT1. Ions and glucose need this help.</li></ul>
+<p>For ions, two forces count:</p>
+<ul><li>the difference in <strong>concentration</strong></li><li>the difference in <strong>electrical charge</strong> across the membrane</li></ul>
+<p>Together they form the <strong>electrochemical gradient</strong>. For Na<sup>+</sup>, both forces point into the cell, because there is less Na<sup>+</sup> inside and the inside is negative.</p>`,
+  questions: [
+    { q: "Which molecules can cross the lipid bilayer by simple diffusion?",
+      options: ["*O<sub>2</sub>", "*CO<sub>2</sub>", "Na<sup>+</sup>", "Glucose", "Proteins"],
+      why: "Small uncharged molecules pass easily. Ions, glucose and proteins need help." },
+    { q: "What makes up the electrochemical gradient of an ion?",
+      options: ["*The difference in concentration", "*The difference in charge across the membrane", "The size of the nucleus", "The number of ribosomes", "The amount of DNA"],
+      why: "Both forces together decide in which direction an ion flows." },
+    { q: "Why is facilitated diffusion a passive process?",
+      options: ["*The substance moves down its gradient", "It needs no protein", "It uses ATP directly", "It moves substances against their gradient", "It happens only in dead cells"],
+      why: "A protein helps, but the gradient does the work. The cell spends no energy." }
+  ] },
+{ topic: "Primary, secondary and tertiary active transport", slides: "",
+  learn: `<p><strong>Active transport</strong> moves a substance <strong>against</strong> its gradient and needs energy.</p>
+<div class="scroll"><table><tr><th>Type</th><th>Energy source</th><th>Example</th></tr>
+<tr><td><strong>Primary</strong></td><td>ATP directly</td><td>Na<sup>+</sup>/K<sup>+</sup>-ATPase, Ca<sup>2+</sup> pump</td></tr>
+<tr><td><strong>Secondary</strong></td><td>A gradient made by a pump</td><td>Na<sup>+</sup>-glucose symporter</td></tr>
+<tr><td><strong>Tertiary</strong></td><td>A gradient made by secondary transport</td><td>H<sup>+</sup>-peptide symporter in the gut</td></tr></table></div>
+<p>The gut shows all three steps in a row:</p>
+<ol><li>The Na<sup>+</sup>/K<sup>+</sup> pump uses ATP and builds a Na<sup>+</sup> gradient.</li><li>The Na<sup>+</sup>/H<sup>+</sup> antiporter uses this gradient to move H<sup>+</sup> out of the cell.</li><li>The H<sup>+</sup> flows back in and takes small peptides along.</li></ol>
+<p>If the Na<sup>+</sup>/K<sup>+</sup> pump stops, all three stop sooner or later.</p>`,
+  questions: [
+    { q: "Which transport proteins use ATP directly?",
+      options: ["*Na<sup>+</sup>/K<sup>+</sup>-ATPase", "*Ca<sup>2+</sup> pump of the ER", "Na<sup>+</sup>-glucose symporter", "Aquaporin", "GLUT1"],
+      why: "Pumps are primary active. The symporter uses the Na<sup>+</sup> gradient. Aquaporin and GLUT1 are passive." },
+    { q: "What drives tertiary active transport?",
+      options: ["*A gradient made by secondary active transport", "Direct splitting of ATP", "Light", "Simple diffusion of O<sub>2</sub>", "The breakdown of DNA"],
+      why: "Example: H<sup>+</sup> is moved out by a Na<sup>+</sup>/H<sup>+</sup> antiporter and then takes peptides into the cell." },
+    { q: "The Na<sup>+</sup>/K<sup>+</sup>-ATPase is blocked by a poison. What happens after some time?",
+      options: ["*The Na<sup>+</sup> gradient gets smaller", "*The Na<sup>+</sup>-glucose symporter stops working", "The K<sup>+</sup> gradient gets larger", "The cell saves its Na<sup>+</sup> gradient for ever", "Glucose is pumped in by ATP directly"],
+      why: "Secondary active transport depends on the Na<sup>+</sup> gradient, and the pump has to keep it up." }
+  ] },
+{ topic: "Channels, transporters and pumps", slides: "",
+  learn: `<div class="scroll"><table><tr><th></th><th>Channel</th><th>Transporter (carrier)</th><th>Pump</th></tr>
+<tr><td>How it works</td><td>Forms an open pore</td><td>Binds the substance and changes its shape</td><td>Changes its shape using ATP</td></tr>
+<tr><td>Speed</td><td>Very fast</td><td>Slower</td><td>Slowest</td></tr>
+<tr><td>Direction</td><td>Only down the gradient</td><td>Down the gradient, or against it if coupled</td><td>Against the gradient</td></tr></table></div>
+<p><strong>Aquaporins</strong> are channels for water. Water moves to the side with more dissolved particles. This is called <strong>osmosis</strong>. Aquaporins do not let ions pass, not even H<sup>+</sup>.</p>
+<p>What happens to a red blood cell in water?</p>
+<ul><li>In pure water (<strong>hypotonic</strong>), water flows in. The cell swells and can burst.</li><li>In very salty water (<strong>hypertonic</strong>), water flows out. The cell shrinks.</li></ul>`,
+  questions: [
+    { q: "Which membrane protein lets the most particles through per second?",
+      options: ["*An open ion channel", "A pump", "A uniporter", "A symporter", "An antiporter"],
+      why: "Ions flow freely through an open pore. The others have to change their shape for each transport step." },
+    { q: "A red blood cell is placed in pure water. What happens?",
+      options: ["*Water flows in and the cell swells", "Water flows out and the cell shrinks", "Nothing changes", "The cell starts to divide", "The cell pumps the water out with ATP"],
+      why: "Inside the cell there are more dissolved particles. Water moves to this side by osmosis." },
+    { q: "Which statements about aquaporins are correct?",
+      options: ["*They are channels for water", "*They need no ATP", "*They do not let H<sup>+</sup> pass", "They pump water against its gradient", "They carry glucose"],
+      why: "Water flows through them passively, by osmosis." }
+  ] },
+{ topic: "Endocytosis and pinocytosis", slides: "",
+  learn: `<p><strong>Endocytosis</strong> brings material into the cell. A piece of the cell membrane folds inwards and forms a vesicle.</p>
+<div class="scroll"><table><tr><th>Type</th><th>What is taken up</th></tr>
+<tr><td><strong>Phagocytosis</strong> (“cell eating”)</td><td>Large particles, for example bacteria or dead cells. Done by special cells such as macrophages and microglia</td></tr>
+<tr><td><strong>Pinocytosis</strong> (“cell drinking”)</td><td>Fluid with dissolved substances. Done by almost all cells</td></tr>
+<tr><td><strong>Receptor-mediated endocytosis</strong></td><td>Certain molecules that bind to a receptor, for example LDL with cholesterol</td></tr></table></div>
+<p>In receptor-mediated endocytosis, the protein <strong>clathrin</strong> forms a coat around the budding vesicle. The protein <strong>dynamin</strong> cuts the vesicle off from the membrane and uses GTP for this.</p>
+<p>Neurons also use endocytosis to get the membrane of synaptic vesicles back.</p>`,
+  questions: [
+    { q: "What is pinocytosis?",
+      options: ["*Uptake of fluid with dissolved substances", "Uptake of whole bacteria", "Release of neurotransmitter", "Division of the cell", "Transport of ions through a channel"],
+      why: "Think of it as “cell drinking”. The uptake of large particles is phagocytosis." },
+    { q: "Which cells take up large particles by phagocytosis?",
+      options: ["*Macrophages", "*Microglia", "Red blood cells", "Muscle fibres", "Pyramidal cells"],
+      why: "Both are immune cells. Microglia work in the brain." },
+    { q: "Which proteins help to form vesicles in receptor-mediated endocytosis?",
+      options: ["*Clathrin", "*Dynamin", "Hemoglobin", "Insulin", "Tubulin"],
+      why: "Clathrin forms the coat, and dynamin cuts the vesicle off from the membrane." },
+    { q: "How do cells take up LDL particles with cholesterol?",
+      options: ["*By receptor-mediated endocytosis", "By simple diffusion", "Through an aquaporin", "Through an ion channel", "With the Na<sup>+</sup>/K<sup>+</sup> pump"],
+      why: "LDL is much too large for channels. It binds to its receptor and is taken up in a vesicle." }
+  ] },
+{ topic: "Endosomes and lysosomes", slides: "",
+  learn: `<p>What happens to the material after endocytosis?</p>
+<ol><li>The vesicle fuses with an <strong>early endosome</strong>. This is the sorting station. The pH is slightly acidic (about 6).</li><li>Many <strong>receptors</strong> are sent back to the cell membrane. This is <strong>recycling</strong>.</li><li>The rest stays. The endosome becomes a <strong>late endosome</strong> and gets more acidic.</li><li>It fuses with a <strong>lysosome</strong> (pH about 5). Enzymes break the material down.</li></ol>
+<p>A <strong>H<sup>+</sup> pump</strong> (V-type ATPase) makes these compartments acidic. The low pH makes many molecules <strong>let go of their receptors</strong>.</p>
+<p>Lysosomes also break down old parts of the cell itself. This is called <strong>autophagy</strong>.</p>`,
+  questions: [
+    { q: "In which order does material pass through the cell after endocytosis?",
+      options: ["*Early endosome → late endosome → lysosome", "Lysosome → late endosome → early endosome", "Late endosome → lysosome → early endosome", "Early endosome → lysosome → late endosome", "Nucleus → early endosome → lysosome"],
+      why: "The pH falls on the way, from about 6 in the early endosome to about 5 in the lysosome." },
+    { q: "What can happen in the early endosome?",
+      options: ["*Molecules let go of their receptors", "*Receptors are sent back to the cell membrane", "DNA is copied", "ATP is made from glucose", "Proteins are made by translation"],
+      why: "The early endosome is a sorting station. Its slightly acidic pH separates many molecules from their receptors." },
+    { q: "How do endosomes and lysosomes become acidic?",
+      options: ["*A pump brings H<sup>+</sup> in and uses ATP", "H<sup>+</sup> leaves through aquaporins", "They take up acid from the stomach", "They make lactate from glucose", "SNARE proteins make H<sup>+</sup>"],
+      why: "The pump is a V-type ATPase. It moves H<sup>+</sup> against its gradient." }
+  ] },
+{ topic: "Exocytosis", slides: "",
+  learn: `<p><strong>Exocytosis</strong> is the opposite of endocytosis. A vesicle fuses with the cell membrane and releases its content to the outside. At the same time, new lipids and proteins are added to the cell membrane.</p>
+<div class="scroll"><table><tr><th>Type</th><th>When</th><th>Example</th></tr>
+<tr><td><strong>Constitutive</strong></td><td>All the time, in all cells</td><td>Proteins of the extracellular matrix</td></tr>
+<tr><td><strong>Regulated</strong></td><td>Only after a signal, often <strong>Ca<sup>2+</sup></strong></td><td>Neurotransmitters, insulin</td></tr></table></div>
+<p>In a synapse, the vesicles are already waiting at the membrane. When Ca<sup>2+</sup> flows in, the sensor <strong>synaptotagmin</strong> binds it and the vesicles fuse within less than a millisecond.</p>
+<p>The bacterial toxins that cause <strong>tetanus</strong> and <strong>botulism</strong> cut SNARE proteins. The vesicles can then no longer fuse.</p>`,
+  questions: [
+    { q: "Which signal usually starts the release of neurotransmitter?",
+      options: ["*A rise of Ca<sup>2+</sup> in the axon end", "A fall of Ca<sup>2+</sup> in the axon end", "A rise of glucose in the soma", "Copying of DNA", "A low pH in the synaptic cleft"],
+      why: "The Ca<sup>2+</sup> sensor synaptotagmin then makes the vesicles fuse." },
+    { q: "Which of these are released by regulated exocytosis?",
+      options: ["*Neurotransmitters", "*Insulin", "O<sub>2</sub>", "Na<sup>+</sup>", "DNA"],
+      why: "They wait in vesicles until a signal arrives. O<sub>2</sub> diffuses through the membrane, and Na<sup>+</sup> uses pumps and channels." },
+    { q: "How does botulinum toxin (Botox) paralyse muscles?",
+      options: ["*It cuts SNARE proteins, so vesicles cannot fuse", "It destroys the muscle fibres", "It opens all Ca<sup>2+</sup> channels", "It breaks down acetylcholine", "It blocks the uptake of glucose"],
+      why: "Without fusion, the motor neuron cannot release acetylcholine." }
+  ] },
+{ topic: "Membrane self-healing and trafficking routes", slides: "",
+  learn: `<p><strong>Self-healing:</strong> lipid bilayers close on their own. An open edge would bring the hydrophobic tails into contact with water. So small holes close <strong>by themselves</strong>, driven by the hydrophobic effect.</p>
+<p>Larger holes need help from the cell:</p>
+<ol><li><strong>Ca<sup>2+</sup></strong> flows in through the hole. This is the alarm signal.</li><li>Vesicles from inside the cell, for example lysosomes, fuse with the membrane near the hole.</li><li>Their membrane is used as a <strong>patch</strong>.</li></ol>
+<p><strong>Main trafficking routes:</strong></p>
+<ul><li><strong>Secretory pathway:</strong> ER → Golgi complex → vesicle → cell membrane or outside</li><li><strong>Endocytic pathway:</strong> cell membrane → endosome → lysosome</li></ul>`,
+  questions: [
+    { q: "Why do small holes in a lipid bilayer close by themselves?",
+      options: ["*The hydrophobic tails avoid contact with water", "The lipids are joined by covalent bonds", "DNA repair enzymes close them", "ATP is built into the hole", "The membrane is made of solid protein"],
+      why: "A closed bilayer hides all tails from water, so this is the best arrangement." },
+    { q: "Which ion is the alarm signal when the cell membrane is damaged?",
+      options: ["*Ca<sup>2+</sup>", "K<sup>+</sup>", "Cl<sup>−</sup>", "Fe<sup>2+</sup>", "Zn<sup>2+</sup>"],
+      why: "There is much more Ca<sup>2+</sup> outside the cell than inside, so it flows in through the hole." },
+    { q: "Which route does a protein take when it is released from the cell?",
+      options: ["*ER → Golgi complex → vesicle → outside", "Golgi complex → ER → vesicle → outside", "Endosome → lysosome → outside", "Nucleus → mitochondrion → outside", "Lysosome → ER → outside"],
+      why: "This is the secretory pathway. Endosome and lysosome belong to the endocytic pathway." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

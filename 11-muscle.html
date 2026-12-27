@@ -10,21 +10,20 @@
 <main>
 <a href="index.html">All lectures</a>
 <h1>11. Muscle</h1>
-<p class="note"><strong>We do not have the slides for this lecture.</strong> These questions are based on the topics in the course schedule and on general textbook knowledge. Compare them with your own notes.</p>
-<p>22 questions in 6 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p>33 questions in 9 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
 <p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
 <div id="questions"></div>
 <p class="end"><a href="index.html">All lectures</a><a href="12-membrane-traffic.html">Next: 12. Membrane traffic</a></p>
 </main>
 <script>
 const LECTURE = [
-{ topic: "Three types of muscle", slides: "",
+{ topic: "Three types of muscle", slides: "2, 39, 43–47",
   learn: `<div class="scroll"><table><tr><th></th><th>Skeletal muscle</th><th>Heart muscle</th><th>Smooth muscle</th></tr>
 <tr><td>Where</td><td>On the bones</td><td>Heart</td><td>Walls of organs and blood vessels</td></tr>
 <tr><td>Stripes (sarcomeres)</td><td>Yes</td><td>Yes</td><td>No</td></tr>
 <tr><td>Control</td><td>Voluntary</td><td>Involuntary, own pacemaker</td><td>Involuntary</td></tr>
 <tr><td>Cells</td><td>Long, with many nuclei</td><td>Branched, connected by gap junctions</td><td>Spindle-shaped, one nucleus</td></tr></table></div>
-<p>Heart muscle cells are connected by <strong>gap junctions</strong>. The electrical signal passes from cell to cell, so the heart beats as one unit.</p>`,
+<p>Heart muscle cells are joined by <strong>intercalated discs</strong>, which contain <strong>gap junctions</strong>. The electrical signal passes from cell to cell, so the heart beats as one unit.</p>`,
   questions: [
     { q: "Which types of muscle are striated (have stripes)?",
       options: ["*Skeletal muscle", "*Heart muscle", "Smooth muscle", "Muscle of blood vessels", "Muscle of the gut wall"],
@@ -39,7 +38,7 @@ const LECTURE = [
       options: ["*We can control it voluntarily", "*Its cells have many nuclei", "*It contains sarcomeres", "It has its own pacemaker", "It is found in the walls of blood vessels"],
       why: "The heart has its own pacemaker. Blood vessels contain smooth muscle." }
   ] },
-{ topic: "The sarcomere", slides: "",
+{ topic: "The sarcomere", slides: "5–10, 21",
   learn: `<p>A muscle cell (muscle fibre) is filled with <strong>myofibrils</strong>. These consist of many <strong>sarcomeres</strong> in a row. The sarcomere is the smallest unit that can contract.</p>
 <ul><li><strong>Thin filaments:</strong> actin, with tropomyosin and troponin</li><li><strong>Thick filaments:</strong> myosin</li><li><strong>Z-discs:</strong> the borders of a sarcomere. The thin filaments are attached here</li></ul>
 <p><strong>Sliding filament model:</strong> during contraction, the thin filaments slide between the thick ones. The filaments themselves <strong>do not get shorter</strong>. But they overlap more, so the <strong>sarcomere gets shorter</strong>.</p>
@@ -55,10 +54,10 @@ const LECTURE = [
       options: ["*It is the smallest unit that can contract", "*Z-discs form its borders", "It contains only myosin", "It is the nucleus of a muscle cell", "It is found only in smooth muscle"],
       why: "A sarcomere contains both actin and myosin. Smooth muscle has no sarcomeres." }
   ] },
-{ topic: "The neuromuscular junction", slides: "",
+{ topic: "The neuromuscular junction", slides: "11–14",
   learn: `<p>The <strong>neuromuscular junction</strong> is the synapse between a motor neuron and a muscle fibre. The muscle side is called the <strong>motor end plate</strong>. Its membrane has many folds.</p>
 <ol><li>An action potential arrives at the end of the axon.</li><li>Voltage-gated <strong>Ca<sup>2+</sup> channels</strong> open. Ca<sup>2+</sup> flows into the axon end.</li><li>Vesicles fuse with the membrane and release <strong>acetylcholine</strong>.</li><li>Acetylcholine binds to <strong>nicotinic receptors</strong> on the muscle. These are ion channels. Na<sup>+</sup> flows in and the membrane is depolarized (end plate potential).</li><li>The enzyme <strong>acetylcholinesterase</strong> breaks acetylcholine down, so the signal ends quickly.</li></ol>
-<p>In the disease <strong>myasthenia gravis</strong>, antibodies attack the acetylcholine receptors. The muscles get weak and tired quickly.</p>`,
+<p>In the disease <strong>myasthenia gravis</strong>, antibodies attack the acetylcholine receptors. The muscles get weak and tired quickly, for example the eyelids hang down (ptosis). Medicines that block acetylcholinesterase help, because more acetylcholine stays in the synaptic cleft.</p>`,
   questions: [
     { q: "Which neurotransmitter is released at the neuromuscular junction of skeletal muscle?",
       options: ["*Acetylcholine", "GABA", "Glutamate", "Dopamine", "Serotonin"],
@@ -73,7 +72,7 @@ const LECTURE = [
       options: ["*Acetylcholine acts for longer", "No acetylcholine is released", "The muscle loses its nuclei", "The motor neuron stops making ATP", "Ca<sup>2+</sup> channels disappear"],
       why: "The enzyme normally ends the signal by breaking down acetylcholine." }
   ] },
-{ topic: "From action potential to Ca<sup>2+</sup> release", slides: "",
+{ topic: "From action potential to Ca<sup>2+</sup> release", slides: "15–17, 22",
   learn: `<p>How does an electrical signal make a muscle contract? This is called <strong>electromechanical coupling</strong> (excitation–contraction coupling).</p>
 <ol><li>The end plate potential opens voltage-gated Na<sup>+</sup> channels. An <strong>action potential</strong> spreads over the muscle membrane.</li><li>It runs into the <strong>T-tubules</strong>. These are deep, tube-like folds of the cell membrane.</li><li>A voltage sensor in the T-tubule, the <strong>dihydropyridine receptor</strong>, changes its shape.</li><li>It opens the <strong>ryanodine receptor</strong>, a Ca<sup>2+</sup> channel in the <strong>sarcoplasmic reticulum</strong>. This is the Ca<sup>2+</sup> store of the muscle cell.</li><li><strong>Ca<sup>2+</sup> flows into the cytosol</strong> and starts the contraction.</li></ol>
 <p>To relax the muscle, a pump called <strong>SERCA</strong> brings the Ca<sup>2+</sup> back into the store. This needs <strong>ATP</strong>.</p>`,
@@ -91,10 +90,10 @@ const LECTURE = [
       options: ["*Ca<sup>2+</sup> is pumped back into the store", "*It needs ATP", "More Ca<sup>2+</sup> is released", "The actin filaments are broken down", "It needs a second action potential"],
       why: "The pump SERCA moves Ca<sup>2+</sup> against its gradient, so it needs ATP." }
   ] },
-{ topic: "How actin and myosin create force", slides: "",
+{ topic: "How actin and myosin create force", slides: "18–20, 45",
   learn: `<p>At rest, <strong>tropomyosin</strong> covers the places on actin where myosin can bind. When Ca<sup>2+</sup> arrives, it binds to <strong>troponin</strong>. Troponin pulls tropomyosin away. Now the <strong>cross-bridge cycle</strong> can run:</p>
-<ol><li>The myosin head binds to actin.</li><li><strong>Power stroke:</strong> the head tilts and pulls the actin filament. P<sub>i</sub> and ADP leave.</li><li>A <strong>new ATP</strong> binds. The head <strong>lets go</strong> of actin.</li><li>ATP is split. The head is cocked again and ready for the next stroke.</li></ol>
-<p>So ATP is needed to <strong>release</strong> the head from actin. After death there is no ATP. The heads stay attached and the muscles get stiff (<strong>rigor mortis</strong>).</p>
+<ol><li>The myosin head binds to actin.</li><li><strong>Power stroke:</strong> the head tilts and pulls the actin filament. Then ADP and P<sub>i</sub> leave.</li><li>A <strong>new ATP</strong> binds. The head <strong>lets go</strong> of actin.</li><li>ATP is split. The head is cocked again and ready for the next stroke.</li></ol>
+<p>So ATP is needed to <strong>release</strong> the head from actin. After death there is no ATP. The heads stay attached and the muscles get stiff (<strong>rigor mortis</strong>). This starts about 2 hours after death.</p>
 <p>Smooth muscle has no troponin. There, Ca<sup>2+</sup> binds to <strong>calmodulin</strong>, which switches on an enzyme that phosphorylates myosin.</p>`,
   questions: [
     { q: "To which protein does Ca<sup>2+</sup> bind to start contraction in skeletal muscle?",
@@ -107,28 +106,90 @@ const LECTURE = [
       options: ["*Tropomyosin covers the binding sites on actin", "*There is little Ca<sup>2+</sup> in the cytosol", "All myosin heads pull on actin", "Troponin is bound to a lot of Ca<sup>2+</sup>", "The Ca<sup>2+</sup> store is empty"],
       why: "At rest, Ca<sup>2+</sup> is kept in the sarcoplasmic reticulum, so myosin cannot bind strongly to actin." }
   ] },
-{ topic: "Energy for the muscle", slides: "",
-  learn: `<p>A muscle has only enough ATP for a few seconds. It makes new ATP in several ways:</p>
-<div class="scroll"><table><tr><th>Source</th><th>Speed</th><th>Lasts for</th></tr>
-<tr><td><strong>Creatine phosphate</strong> gives its phosphate to ADP</td><td>Fastest</td><td>About 10 seconds</td></tr>
-<tr><td><strong>Glycolysis without oxygen</strong>, ends in lactate</td><td>Fast</td><td>About 1 to 2 minutes</td></tr>
-<tr><td><strong>Oxidative phosphorylation</strong> with oxygen</td><td>Slow</td><td>Hours</td></tr></table></div>
-<p>Muscle activity and metabolism are <strong>coupled by Ca<sup>2+</sup></strong>. The same Ca<sup>2+</sup> that starts the contraction also switches on the breakdown of <strong>glycogen</strong>. So the fuel arrives exactly when it is needed.</p>
-<p>There are two main types of skeletal muscle fibres:</p>
-<ul><li><strong>Slow (type I):</strong> red, many mitochondria, a lot of myoglobin, do not tire quickly. Good for endurance</li><li><strong>Fast (type II):</strong> strong and fast, use more glycolysis, tire quickly. Good for sprints</li></ul>`,
+{ topic: "Contraction and motor units", slides: "23–26",
+  learn: `<p>Types of contraction:</p>
+<ul><li><strong>Isotonic:</strong> the muscle gets shorter and moves the bone</li><li><strong>Isometric:</strong> the muscle creates force but keeps its length, for example when you push against a wall</li></ul>
+<p>The force also depends on the length of the sarcomere. It is highest at a <strong>medium length</strong>, when actin and myosin overlap best.</p>
+<p>One action potential gives one short twitch. With many action potentials in a short time, the twitches add up (<strong>summation</strong>). If they fuse completely, this is a <strong>tetanus</strong>. More Ca<sup>2+</sup> then stays in the cytosol.</p>
+<p>A <strong>motor unit</strong> is one motor neuron and all the muscle fibres it controls.</p>
+<ul><li><strong>Small motor units</strong> allow precise movements, for example of the eyes.</li><li>For more force, more motor units are switched on (<strong>recruitment</strong>). Small ones come first, large ones later.</li></ul>`,
+  questions: [
+    { q: "What is a motor unit?",
+      options: ["*One motor neuron and all muscle fibres it controls", "One muscle fibre and all neurons that reach it", "All motor neurons of the spinal cord together", "One sarcomere with its two Z-discs", "Two muscles that work against each other"],
+      why: "All fibres of a motor unit contract together." },
+    { q: "How can a muscle increase its force?",
+      options: ["*By recruiting more motor units", "*By receiving action potentials more often", "By making its actin filaments shorter", "By removing Ca<sup>2+</sup> from the cytosol", "By blocking acetylcholine receptors"],
+      why: "More active fibres and the summation of twitches both increase the force." },
+    { q: "You push against a wall that does not move. Which type of contraction is this?",
+      options: ["*Isometric", "Isotonic", "Peristaltic", "Rhythmic", "Voluntary relaxation"],
+      why: "The muscle creates force, but its length stays the same." }
+  ] },
+{ topic: "Motor neurons and reflexes", slides: "28–32",
+  learn: `<div class="scroll"><table><tr><th></th><th>Upper motor neuron</th><th>Lower motor neuron</th></tr><tr><td>Place</td><td>Motor cortex</td><td>Anterior horn of the spinal cord</td></tr><tr><td>Job</td><td>Controls voluntary movement through the lower motor neuron</td><td>Contacts the muscle directly</td></tr></table></div>
+<p>In <strong>ALS</strong> (amyotrophic lateral sclerosis), <strong>both</strong> types die. Patients get weaker and weaker. Sensation stays normal. Only about 5% of cases are inherited.</p>
+<p>Two sensors inform about the state of the muscle:</p>
+<ul><li><strong>Muscle spindle:</strong> measures <strong>length</strong></li><li><strong>Golgi tendon organ:</strong> measures <strong>tension</strong></li></ul>
+<p>Two reflexes:</p>
+<ul><li><strong>Patellar reflex:</strong> a tap below the knee stretches the thigh muscle. The spindle activates the motor neuron of the <strong>same</strong> muscle. There is only one synapse (<strong>monosynaptic</strong>).</li><li><strong>Withdrawal reflex:</strong> pulls a limb away from <strong>pain</strong>.</li></ul>`,
+  questions: [
+    { q: "Which statements about the patellar reflex are correct?",
+      options: ["*It is monosynaptic", "*Muscle spindles start it", "It is a reaction to pain", "It needs the motor cortex", "Golgi tendon organs start it"],
+      why: "Stretching the thigh muscle activates its spindles. The reaction to pain is the withdrawal reflex." },
+    { q: "Which cells die in ALS?",
+      options: ["*Upper motor neurons", "*Lower motor neurons", "Sensory neurons of the skin", "Heart muscle cells", "Smooth muscle cells"],
+      why: "This leads to weakness and paralysis, but sensation stays normal." },
+    { q: "What does a muscle spindle measure?",
+      options: ["*The length of the muscle", "The tension at the tendon", "The temperature of the muscle", "The amount of ATP", "The blood pressure"],
+      why: "Tension is measured by the Golgi tendon organ." }
+  ] },
+{ topic: "Energy for the muscle", slides: "27, 33–37",
+  learn: `<p><strong>ATP</strong> is the only energy source that is used directly for contraction. The store lasts only about 4 to 6 seconds. Then new ATP is made:</p>
+<div class="scroll"><table><tr><th>Source</th><th>Oxygen</th><th>Lasts for</th></tr>
+<tr><td><strong>Creatine phosphate</strong> gives its phosphate to ADP</td><td>Not needed</td><td>Seconds (fastest)</td></tr>
+<tr><td><strong>Anaerobic glycolysis</strong>, ends in lactate</td><td>Not needed</td><td>About a minute</td></tr>
+<tr><td><strong>Aerobic respiration</strong></td><td>Needed</td><td>Hours</td></tr></table></div>
+<p>Activity and metabolism are <strong>coupled by Ca<sup>2+</sup></strong>. The Ca<sup>2+</sup> that starts the contraction also switches on the breakdown of <strong>glycogen</strong>.</p>
+<div class="scroll"><table><tr><th>Fibre type</th><th>Metabolism</th><th>Colour</th><th>Tires</th></tr>
+<tr><td><strong>I</strong> (slow)</td><td>Oxidative</td><td>Red, most myoglobin</td><td>Slowly</td></tr>
+<tr><td><strong>IIa</strong> (fast)</td><td>Oxidative</td><td>Pink to red</td><td>Slowly</td></tr>
+<tr><td><strong>IIb</strong> (fast)</td><td>Glycolytic</td><td>White, little myoglobin</td><td>Quickly</td></tr></table></div>
+<p>With age, we lose muscle mass. <strong>Exercise</strong> slows this down. In mice, running also led to more new neurons in the hippocampus and better learning.</p>`,
   questions: [
     { q: "Which source gives new ATP fastest at the start of a sprint?",
       options: ["*Creatine phosphate", "Fatty acids", "Oxidative phosphorylation", "Amino acids", "Ketone bodies"],
-      why: "Creatine phosphate passes its phosphate directly to ADP. This lasts for about 10 seconds." },
+      why: "Creatine phosphate passes its phosphate directly to ADP. This lasts only for seconds." },
     { q: "Which statements about slow (type I) muscle fibres are correct?",
       options: ["*They have many mitochondria", "*They do not tire quickly", "*They contain a lot of myoglobin", "They make ATP only without oxygen", "They are best for short sprints"],
       why: "Myoglobin stores oxygen and makes the fibres red. Fast fibres are better for sprints." },
+    { q: "Which muscle fibres tire quickly?",
+      options: ["*Type IIb, white and glycolytic", "Type I, red and oxidative", "Type IIa, pink and oxidative", "Fibres with the most myoglobin", "Fibres with the best blood supply"],
+      why: "Type IIb fibres have little myoglobin and depend on glycolysis." },
     { q: "How does Ca<sup>2+</sup> couple contraction and metabolism?",
       options: ["*It also switches on the breakdown of glycogen", "It is burned to make ATP", "It turns lactate into fat", "It blocks glycolysis", "It carries oxygen in the blood"],
       why: "Glycogen gives glucose units for glycolysis, so the working muscle gets fuel at the right time." },
     { q: "What does muscle produce from pyruvate when there is not enough oxygen?",
       options: ["*Lactate", "Glycogen", "Creatine", "Cholesterol", "Urea"],
       why: "Making lactate gives back NAD<sup>+</sup>, which glycolysis needs to continue." }
+  ] },
+{ topic: "Heart and smooth muscle in detail", slides: "39–46",
+  learn: `<p><strong>Heart muscle</strong></p>
+<ul><li>Voltage-gated channels let a little <strong>Ca<sup>2+</sup> into the cell</strong>. This Ca<sup>2+</sup> triggers the release of much more from the store. In skeletal muscle, the channel of the store is opened by direct contact.</li><li>Its <strong>refractory period is long</strong>. This prevents excitation from circling through the heart.</li><li><strong>Noradrenaline</strong> (sympathetic) makes it stronger and faster. <strong>Acetylcholine</strong> (parasympathetic) slows it down.</li></ul>
+<p><strong>Smooth muscle</strong></p>
+<ul><li>It has no troponin and no T-tubules. It uses <strong>calmodulin</strong>.</li><li>It reacts to neurotransmitters, hormones and stretching.</li><li>It is slow but hardly tires.</li></ul>
+<div class="scroll"><table><tr><th>Type</th><th>Cells</th><th>Where</th></tr><tr><td><strong>Visceral</strong> (single-unit)</td><td>Joined by gap junctions, work together. Peristalsis</td><td>Most hollow organs</td></tr><tr><td><strong>Multiunit</strong></td><td>Work separately</td><td>Iris of the eye, blood vessels</td></tr></table></div>`,
+  questions: [
+    { q: "What triggers the release of Ca<sup>2+</sup> from the store in heart muscle?",
+      options: ["*Ca<sup>2+</sup> that flows in from outside", "Direct contact with troponin", "A fall in blood sugar", "Binding of calmodulin to actin", "The breakdown of glycogen"],
+      why: "A little Ca<sup>2+</sup> enters through voltage-gated channels and causes the release of much more." },
+    { q: "Why is the long refractory period of the heart important?",
+      options: ["*It prevents excitation from circling", "It makes the heart independent of ATP", "It allows voluntary control", "It lets the heart grow new cells", "It closes the gap junctions for ever"],
+      why: "During this time, the cells cannot be excited again." },
+    { q: "Which signals change the activity of the heart?",
+      options: ["*Noradrenaline makes it stronger", "*Acetylcholine slows it down", "Noradrenaline stops it", "Acetylcholine makes it faster", "Neither has an effect"],
+      why: "The sympathetic and parasympathetic systems have opposite effects." },
+    { q: "Which statements about the contraction of smooth muscle are correct?",
+      options: ["*It uses calmodulin", "*It is slow but hardly tires", "*Stretching can trigger it", "It needs troponin", "It is controlled voluntarily"],
+      why: "Smooth muscle has no troponin and works without our will." }
   ] }
 ];
 </script>

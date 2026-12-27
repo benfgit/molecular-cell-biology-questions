@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8. Enzymes: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>8. Enzymes</h1>
+<p>32 questions in 10 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "What enzymes are", slides: "3–8",
+  learn: `<p>Enzymes are <strong>catalysts</strong> of the cell. They make a reaction faster and are <strong>not used up</strong>.</p>
+<ul><li>Most enzymes are <strong>proteins</strong>. A few are RNA. These are called <strong>ribozymes</strong>.</li>
+<li>The <strong>substrate</strong> is the molecule that is changed. It binds to the <strong>active site</strong>. The reaction happens there.</li>
+<li>Enzymes are <strong>specific</strong>. Each one works only with certain substrates.</li>
+<li>The right <strong>shape</strong> is important. An enzyme that has lost its shape does not work.</li></ul>
+<p>Two important discoveries:</p>
+<ul><li><strong>Buchner</strong> showed that fermentation also works without living cells. So enzymes are molecules.</li><li><strong>Sumner</strong> made crystals of the enzyme urease and showed that enzymes are proteins.</li></ul>`,
+  questions: [
+    { q: "Which statements about enzymes are correct?",
+      options: ["*They make reactions faster", "*They are not used up", "*Most of them are proteins", "They work with any substrate", "They are all made of DNA"],
+      why: "Enzymes are specific, so each one works only with certain substrates. A few enzymes consist of RNA." },
+    { q: "What is the active site of an enzyme?",
+      options: ["*The place where the substrate binds and reacts", "The place in the cell where the enzyme is made", "The end of the amino acid chain", "The part that holds the enzyme in the membrane", "The place where the enzyme is broken down"],
+      why: "Certain amino acids of the active site hold the substrate and take part in the reaction." },
+    { q: "What is a ribozyme?",
+      options: ["*An RNA that works as an enzyme", "An enzyme that breaks down RNA", "A ribosome without RNA", "An enzyme without an active site", "A protein that copies DNA"],
+      why: "Most enzymes are proteins, but a few RNA molecules can also speed up reactions." },
+    { q: "What did Buchner show with his experiments on fermentation?",
+      options: ["*It works without living cells", "It works only in living cells", "Enzymes are made of DNA", "Enzymes have six classes", "Enzymes change the equilibrium"],
+      why: "An extract of yeast was enough. Later, Sumner showed that enzymes are proteins." }
+  ] },
+{ topic: "How the substrate fits", slides: "9–14",
+  learn: `<p>Three models describe how a substrate fits into its enzyme:</p>
+<div class="scroll"><table><tr><th>Model</th><th>Idea</th></tr>
+<tr><td><strong>Lock and key</strong></td><td>The active site already has exactly the right shape and does not change</td></tr>
+<tr><td><strong>Induced fit</strong></td><td>The enzyme <strong>changes its shape when the substrate binds</strong></td></tr>
+<tr><td><strong>Conformational selection</strong></td><td>The enzyme switches between several shapes all the time. The substrate binds to the shape that fits and holds it</td></tr></table></div>`,
+  questions: [
+    { q: "What does the induced fit model say?",
+      options: ["*The enzyme changes its shape when the substrate binds", "The active site is rigid and always fits exactly", "The substrate binds outside the active site", "The enzyme works with every substrate", "The enzyme is used up in the reaction"],
+      why: "A rigid active site that always fits is the idea of the lock and key model." },
+    { q: "Which model says that the enzyme already switches between several shapes before the substrate binds?",
+      options: ["*Conformational selection", "Lock and key", "Induced fit", "Fluid mosaic model", "Double helix model"],
+      why: "The substrate then selects the shape that fits. The last two models describe membranes and DNA." }
+  ] },
+{ topic: "Cofactors and coenzymes", slides: "15–17",
+  learn: `<p>Some enzymes need a helper that is not made of amino acids. It is called a <strong>cofactor</strong>. There are two kinds:</p>
+<ul><li><strong>Metal ions</strong>, for example Zn<sup>2+</sup> or Mg<sup>2+</sup></li><li><strong>Coenzymes</strong>: small organic molecules that carry chemical groups or electrons, for example NAD<sup>+</sup>. Many are made from <strong>vitamins</strong></li></ul>
+<div class="scroll"><table><tr><th>Word</th><th>Meaning</th></tr><tr><td><strong>Apoenzyme</strong></td><td>Only the protein part</td></tr><tr><td><strong>Holoenzyme</strong></td><td>Protein together with its cofactor. This is the whole, active enzyme</td></tr><tr><td><strong>Prosthetic group</strong></td><td>A cofactor that is bound very tightly, often covalently</td></tr></table></div>`,
+  questions: [
+    { q: "What is a holoenzyme?",
+      options: ["*The enzyme together with its cofactor", "The protein part without the cofactor", "The cofactor alone", "An enzyme without an active site", "An enzyme that is no longer active"],
+      why: "Think of “holo” as “whole”. The protein part alone is called the apoenzyme." },
+    { q: "Which of these can be cofactors of enzymes?",
+      options: ["*Metal ions such as Zn<sup>2+</sup>", "*Molecules made from vitamins", "*NAD<sup>+</sup>", "Glycogen", "Cholesterol"],
+      why: "Glycogen is an energy store and cholesterol is a membrane lipid." },
+    { q: "What is a prosthetic group?",
+      options: ["*A cofactor that is tightly bound", "A substrate that cannot react", "A group of enzymes with the same job", "An inhibitor of the active site", "The first amino acids of an enzyme"],
+      why: "Other cofactors bind only for a short time and then leave the enzyme again." }
+  ] },
+{ topic: "The six classes of enzymes", slides: "18",
+  learn: `<p>Enzymes are named and sorted by the reaction they catalyse:</p>
+<div class="scroll"><table><tr><th>Class</th><th>What it does</th><th>Example</th></tr>
+<tr><td>1. <strong>Oxidoreductases</strong></td><td>Transfer electrons</td><td>Dehydrogenases</td></tr>
+<tr><td>2. <strong>Transferases</strong></td><td>Transfer a chemical group</td><td>Kinases (move a phosphate)</td></tr>
+<tr><td>3. <strong>Hydrolases</strong></td><td>Split a bond with water</td><td>Proteases, lipases</td></tr>
+<tr><td>4. <strong>Lyases</strong></td><td>Split a bond without water, often forming a double bond</td><td>Decarboxylases</td></tr>
+<tr><td>5. <strong>Isomerases</strong></td><td>Rearrange a molecule</td><td>Mutases</td></tr>
+<tr><td>6. <strong>Ligases</strong></td><td>Join two molecules, using ATP</td><td>DNA ligase</td></tr></table></div>`,
+  questions: [
+    { q: "A kinase moves a phosphate group from ATP to a protein. To which class does it belong?",
+      options: ["*Transferases", "Hydrolases", "Lyases", "Isomerases", "Ligases"],
+      why: "It transfers a chemical group from one molecule to another." },
+    { q: "Which pairs of enzyme class and reaction are correct?",
+      options: ["*Oxidoreductases – transfer electrons", "*Hydrolases – split bonds with water", "*Isomerases – rearrange a molecule", "*Ligases – join two molecules", "Lyases – transfer phosphate groups"],
+      why: "Lyases split bonds without water. Phosphate groups are transferred by transferases." },
+    { q: "A protease splits a peptide bond with the help of water. To which class does it belong?",
+      options: ["*Hydrolases", "Oxidoreductases", "Transferases", "Isomerases", "Ligases"],
+      why: "“Hydro” stands for water and “lysis” for splitting." }
+  ] },
+{ topic: "Energy: what enzymes change", slides: "20–27, 37",
+  learn: `<p>A reaction needs a push to start, even if it releases energy. This push is the <strong>activation energy</strong>. An enzyme <strong>lowers the activation energy</strong>. So the reaction becomes much faster.</p>
+<p>What an enzyme does <strong>not</strong> change:</p>
+<ul><li>the energy difference between substrate and product (<strong>ΔG</strong>)</li><li>the <strong>equilibrium</strong>. It is only reached faster, because the enzyme speeds up both directions</li></ul>
+<p><strong>ΔG</strong> tells you if a reaction can run by itself:</p>
+<ul><li>ΔG negative: the reaction releases energy and can run by itself</li><li>ΔG positive: the reaction needs energy</li></ul>
+<p>Cells can <strong>couple</strong> a reaction with a positive ΔG to one with a strongly negative ΔG. Most often this is the splitting of <strong>ATP</strong>. The two ΔG values are added.</p>`,
+  questions: [
+    { q: "What does an enzyme lower?",
+      options: ["*The activation energy", "The ΔG of the reaction", "The energy of the product", "The energy of the substrate", "The amount of product at equilibrium"],
+      why: "Only the energy hill gets lower. Substrate and product keep their energy." },
+    { q: "Which statements about enzymes and equilibrium are correct?",
+      options: ["*The equilibrium is reached faster", "*The equilibrium itself stays the same", "*Both directions of the reaction get faster", "Only the forward reaction gets faster", "There is more product at equilibrium"],
+      why: "The enzyme lowers the same energy hill for both directions." },
+    { q: "A reaction has a positive ΔG. How can the cell still make it run?",
+      options: ["*By coupling it to the splitting of ATP", "By adding more enzyme", "By adding an inhibitor", "By lowering only the activation energy", "By removing the cofactor"],
+      why: "More enzyme does not help, because an enzyme cannot change ΔG. Splitting ATP releases enough energy for both reactions." }
+  ] },
+{ topic: "How enzymes speed up a reaction", slides: "28–37, 57",
+  learn: `<p>When the substrate binds, many weak bonds form. This releases <strong>binding energy</strong>, which helps to lower the activation energy. The enzyme</p>
+<ul><li>holds the substrates in the <strong>right position</strong></li><li>removes the <strong>water</strong> around them</li><li>stabilizes the <strong>transition state</strong>, the short moment at the top of the energy hill</li></ul>
+<p>Three mechanisms are used in the active site:</p>
+<ul><li><strong>Acid–base catalysis:</strong> side chains give away or take up H<sup>+</sup></li><li><strong>Covalent catalysis:</strong> the substrate is covalently bound to the enzyme for a short time</li><li><strong>Metal ion catalysis:</strong> a metal ion takes part</li></ul>
+<p>Every enzyme has a <strong>best pH</strong>. If the pH changes, the side chains gain or lose H<sup>+</sup>, so their charge changes.</p>`,
+  questions: [
+    { q: "How can an enzyme lower the activation energy?",
+      options: ["*It holds the substrates in the right position", "*It removes water around the substrate", "*It stabilizes the transition state", "It heats up the cell", "It makes the product heavier"],
+      why: "All three make it easier to reach the top of the energy hill." },
+    { q: "Which of these are mechanisms of catalysis?",
+      options: ["*Acid–base catalysis", "*Covalent catalysis", "*Metal ion catalysis", "Osmotic catalysis", "Genetic catalysis"],
+      why: "Many enzymes combine two or all three of them." },
+    { q: "Why does the activity of an enzyme depend on the pH?",
+      options: ["*The pH changes the charge of the side chains", "The pH changes the amino acid sequence", "The pH changes the gene of the enzyme", "All enzymes work best at pH 7", "H<sup>+</sup> is the substrate of all enzymes"],
+      why: "With the wrong charge, the active site cannot bind the substrate or take part in the reaction. The best pH differs from enzyme to enzyme." }
+  ] },
+{ topic: "Speed: V<sub>max</sub> and K<sub>m</sub>", slides: "38–45",
+  learn: `<p>With more substrate, the reaction gets faster, but only up to a limit.</p>
+<ul><li><strong>V<sub>max</sub></strong> is the <strong>maximum speed</strong>. It is reached when all enzyme molecules are busy.</li>
+<li><strong>K<sub>m</sub></strong> is the <strong>substrate concentration at which the reaction runs at half of V<sub>max</sub></strong>.</li></ul>
+<p>A <strong>small K<sub>m</sub> means high affinity</strong>. The enzyme needs only little substrate to work well.</p>
+<p>The Michaelis–Menten equation connects these values:</p>
+<p>V<sub>0</sub> = V<sub>max</sub> × [S] / (K<sub>m</sub> + [S])</p>
+<ul><li><strong>k<sub>cat</sub></strong> (turnover number): how many substrate molecules one enzyme converts per second when it is saturated.</li>
+<li><strong>k<sub>cat</sub>/K<sub>m</sub></strong>: shows how efficient an enzyme is. Use it to compare enzymes.</li></ul>`,
+  questions: [
+    { q: "What is the K<sub>m</sub> of an enzyme?",
+      options: ["*The substrate concentration at half of V<sub>max</sub>", "The highest speed of the reaction", "Half of the highest speed", "The number of enzyme molecules", "The time until all substrate is used up"],
+      why: "K<sub>m</sub> is a concentration, not a speed." },
+    { q: "Enzyme A has a K<sub>m</sub> of 0.1 mM and enzyme B has a K<sub>m</sub> of 5 mM for the same substrate. What follows?",
+      options: ["*A has a higher affinity for the substrate", "B has a higher affinity for the substrate", "Both have the same affinity", "A must have a higher V<sub>max</sub>", "B needs less substrate to work well"],
+      why: "A small K<sub>m</sub> means high affinity. K<sub>m</sub> alone tells you nothing about V<sub>max</sub>." },
+    { q: "Why can the reaction not get faster than V<sub>max</sub>, even with more substrate?",
+      options: ["*All enzyme molecules are busy", "The substrate is used up", "The product destroys the enzyme", "The enzyme loses its cofactor", "The equilibrium moves back"],
+      why: "This is called saturation. Only more enzyme would make the reaction faster." },
+    { q: "The substrate concentration is equal to K<sub>m</sub>. Which statements are correct?",
+      options: ["*The reaction runs at half of its maximum speed", "*More substrate would still make it faster", "The reaction runs at its maximum speed", "The reaction has stopped", "The enzyme is saturated"],
+      why: "This is the definition of K<sub>m</sub>. The enzyme is saturated only at much higher substrate concentrations." },
+    { q: "What does the turnover number k<sub>cat</sub> tell you?",
+      options: ["*How many substrate molecules one enzyme converts per second", "How strongly the enzyme binds its substrate", "How many enzyme molecules a cell contains", "How long an enzyme molecule lives", "How large the enzyme is"],
+      why: "It is measured when the enzyme is saturated with substrate." }
+  ] },
+{ topic: "Inhibitors", slides: "46–54",
+  learn: `<p>Inhibitors slow down enzymes. Many medicines are enzyme inhibitors.</p>
+<div class="scroll"><table><tr><th>Type</th><th>Binds to</th><th>K<sub>m</sub></th><th>V<sub>max</sub></th></tr>
+<tr><td><strong>Competitive</strong></td><td>Active site</td><td>Higher</td><td>Same</td></tr>
+<tr><td><strong>Non-competitive</strong></td><td>Another site</td><td>Same</td><td>Lower</td></tr>
+<tr><td><strong>Uncompetitive</strong></td><td>Only the enzyme with bound substrate</td><td>Lower</td><td>Lower</td></tr></table></div>
+<p>A <strong>competitive</strong> inhibitor competes with the substrate for the same place. If you add a lot of substrate, the substrate wins. This is why V<sub>max</sub> stays the same.</p>
+<p>These three types are <strong>reversible</strong>. An <strong>irreversible</strong> inhibitor switches the enzyme off for good, often by a covalent bond. Examples:</p>
+<ul><li><strong>Aspirin</strong> blocks the enzyme COX</li><li><strong>Penicillin</strong> blocks an enzyme that bacteria need for their cell wall</li></ul>`,
+  questions: [
+    { q: "Where does a competitive inhibitor bind?",
+      options: ["*To the active site", "To a site far away from the active site", "Only to the enzyme with bound substrate", "To the product", "To the gene of the enzyme"],
+      why: "It competes with the substrate for the same place." },
+    { q: "Which statements about competitive inhibition are correct?",
+      options: ["*K<sub>m</sub> gets higher", "*V<sub>max</sub> stays the same", "*Much substrate can overcome the inhibition", "V<sub>max</sub> gets lower", "K<sub>m</sub> stays the same"],
+      why: "You need more substrate to reach half of V<sub>max</sub>. With enough substrate, V<sub>max</sub> is still reached." },
+    { q: "What does a non-competitive inhibitor change?",
+      options: ["*V<sub>max</sub> gets lower, K<sub>m</sub> stays the same", "K<sub>m</sub> gets higher, V<sub>max</sub> stays the same", "Both get lower", "Both get higher", "Both stay the same"],
+      why: "It binds to another site and switches off some of the enzyme molecules. The others keep their normal affinity." },
+    { q: "Which of these are irreversible inhibitors?",
+      options: ["*Aspirin", "*Penicillin", "Glucose", "Oxygen", "Water"],
+      why: "Aspirin blocks COX, and penicillin blocks an enzyme of bacteria. The enzymes do not recover." }
+  ] },
+{ topic: "How cells control their enzymes", slides: "55–62, 68",
+  learn: `<p>A cell can control an enzyme in several ways:</p>
+<ul><li><strong>Amount:</strong> make more or less of it, or break it down in the proteasome.</li>
+<li><strong>Place:</strong> move it, for example from the cytosol to the nucleus, or bring several enzymes together.</li>
+<li><strong>Cutting:</strong> some enzymes are made as an inactive <strong>proenzyme</strong>. They become active when a part is cut off. Example: trypsinogen becomes trypsin. This cannot be reversed.</li>
+<li><strong>Covalent changes:</strong> the most important one is <strong>phosphorylation</strong>. A <strong>kinase</strong> adds a phosphate group and a <strong>phosphatase</strong> removes it. This works like a switch. The phosphate can switch an enzyme on or off, depending on the enzyme.</li></ul>
+<p>Kinases are very specific. Phosphatases work with many different proteins.</p>`,
+  questions: [
+    { q: "How can a cell control the activity of an enzyme?",
+      options: ["*By changing the amount of enzyme", "*By moving it to another place", "*By adding a phosphate group", "*By cutting an inactive precursor", "By changing the genetic code"],
+      why: "The genetic code is the same in almost all living things. A cell cannot change it." },
+    { q: "Which statements about phosphorylation are correct?",
+      options: ["*Kinases add phosphate groups", "*Phosphatases remove phosphate groups", "*It can switch an enzyme on or off", "It cannot be reversed", "It changes the amino acid sequence"],
+      why: "Because phosphatases can remove the phosphate, this is a fast and reversible switch." },
+    { q: "How does an inactive proenzyme become active?",
+      options: ["*A part of it is cut off", "It is copied", "It is unfolded", "It is moved into the nucleus", "It loses its active site"],
+      why: "For example, trypsinogen is cut and becomes the active enzyme trypsin." }
+  ] },
+{ topic: "Allosteric enzymes and feedback", slides: "63–67",
+  learn: `<p>In a metabolic pathway, one enzyme often sets the pace for all the others. This <strong>regulatory enzyme</strong> usually works at the beginning.</p>
+<p><strong>Feedback inhibition:</strong> the <strong>end product</strong> blocks this early enzyme. So the cell does not make more than it needs.</p>
+<p>Many regulatory enzymes are <strong>allosteric</strong>:</p>
+<ul><li>They have an extra binding site for a <strong>modulator</strong>. It can activate or inhibit the enzyme.</li><li>When the modulator binds, the enzyme <strong>changes its shape</strong>.</li><li>They often have several subunits.</li><li>Their speed curve is <strong>S-shaped</strong>. They do not follow Michaelis–Menten kinetics.</li></ul>
+<p>Because of the S-shape, a small change in substrate has a large effect.</p>`,
+  questions: [
+    { q: "What is feedback inhibition?",
+      options: ["*The end product blocks an early enzyme of the pathway", "The first substrate blocks the last enzyme", "The end product speeds up its own pathway", "The enzyme breaks itself down", "The substrate leaves the cell"],
+      why: "When there is enough end product, the pathway slows down." },
+    { q: "Which statements about allosteric enzymes are correct?",
+      options: ["*They have an extra site for modulators", "*They change their shape when a modulator binds", "*Their speed curve is S-shaped", "They follow Michaelis–Menten kinetics", "They cannot be inhibited"],
+      why: "The S-shaped curve does not fit Michaelis–Menten kinetics. Modulators can activate or inhibit them." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

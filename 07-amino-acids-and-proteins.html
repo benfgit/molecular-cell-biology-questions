@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7. Amino acids and proteins: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>7. Amino acids and proteins</h1>
+<p>39 questions in 13 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="08-enzymes.html">Next: 8. Enzymes</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "The basic plan of an amino acid", slides: "6–13",
+  learn: `<p>All amino acids of proteins are built in the same way. Four things are bound to a central carbon atom, the <strong>α-carbon</strong>:</p>
+<ul><li>an <strong>amino group</strong></li><li>a <strong>carboxyl group</strong></li><li>a <strong>hydrogen atom</strong></li><li>a <strong>side chain</strong> (R), which is different in each amino acid</li></ul>
+<p>The side chain decides the properties of the amino acid. One changed amino acid can change a whole protein. For example, some mutations in the enzyme SOD1 cause the disease ALS.</p>
+<p>Because four different groups are bound, the α-carbon is <strong>chiral</strong>. There are two mirror-image forms, called L and D. Proteins are made of <strong>L-amino acids</strong>.</p>
+<p><strong>Glycine</strong> is the exception. Its side chain is only a hydrogen atom, so it has two equal groups and is not chiral.</p>`,
+  questions: [
+    { q: "What is bound to the α-carbon of an amino acid?",
+      options: ["*An amino group", "*A carboxyl group", "*A hydrogen atom", "*A side chain", "A phosphate group"],
+      why: "Only the side chain differs between the amino acids. The other three are always the same." },
+    { q: "Which form of amino acids are proteins made of?",
+      options: ["*L-amino acids", "D-amino acids", "Equal amounts of L- and D-amino acids", "Amino acids without a side chain", "Amino acids without an amino group"],
+      why: "L and D are mirror images of each other. The ribosome uses only the L form." },
+    { q: "Which amino acid is not chiral?",
+      options: ["*Glycine", "Alanine", "Serine", "Leucine", "Lysine"],
+      why: "Glycine has two hydrogen atoms at the α-carbon. A chiral carbon needs four different groups." }
+  ] },
+{ topic: "Charge and isoelectric point", slides: "14–15",
+  learn: `<p>At pH 7, the carboxyl group has given away its H<sup>+</sup> (–COO<sup>−</sup>). The amino group has taken up an H<sup>+</sup> (–NH<sub>3</sub><sup>+</sup>). So the molecule has a negative and a positive charge at the same time. This is called a <strong>zwitterion</strong>.</p>
+<p>Typical pK<sub>a</sub> values are <strong>2.2</strong> for the carboxyl group and <strong>9.4</strong> for the amino group. Some side chains add a third pK<sub>a</sub>.</p>
+<p>The <strong>isoelectric point (pI)</strong> is the pH at which the <strong>net charge is zero</strong>. If the side chain has no charge, the pI is the mean of the two pK<sub>a</sub> values:</p>
+<p>(2.2 + 9.4) / 2 = 5.8</p>
+<p>At its pI, an amino acid</p>
+<ul><li>does not move in an electric field</li><li>is less soluble in water</li></ul>`,
+  questions: [
+    { q: "What is a zwitterion?",
+      options: ["*A molecule with a positive and a negative charge", "A molecule without any charged group", "A molecule with two positive charges", "The mirror image of another molecule", "Two amino acids joined by a peptide bond"],
+      why: "At pH 7, amino acids carry –NH<sub>3</sub><sup>+</sup> and –COO<sup>−</sup> at the same time." },
+    { q: "An amino acid has the pK<sub>a</sub> values 2.2 and 9.4. What is its isoelectric point?",
+      options: ["*5.8", "2.2", "7.2", "9.4", "11.6"],
+      why: "The side chain has no charge, so the pI is the mean: (2.2 + 9.4) / 2 = 5.8." },
+    { q: "What is true for an amino acid at its isoelectric point?",
+      options: ["*Its net charge is zero", "*It does not move in an electric field", "*It is less soluble in water", "It has no charged groups at all", "The pH is always exactly 7"],
+      why: "The positive and the negative charge are both there, but they cancel each other out." }
+  ] },
+{ topic: "Groups of side chains", slides: "16–28",
+  learn: `<p>The 20 amino acids are sorted by their side chains:</p>
+<div class="scroll"><table><tr><th>Group</th><th>Amino acids</th></tr>
+<tr><td><strong>Nonpolar</strong></td><td>Glycine, alanine, valine, leucine, isoleucine, methionine, proline</td></tr>
+<tr><td><strong>Aromatic</strong> (ring)</td><td>Phenylalanine, tyrosine, tryptophan</td></tr>
+<tr><td><strong>Polar, no charge</strong></td><td>Serine, threonine, cysteine, asparagine, glutamine</td></tr>
+<tr><td><strong>Positive</strong> (basic)</td><td>Lysine, arginine, histidine</td></tr>
+<tr><td><strong>Negative</strong> (acidic)</td><td>Aspartate, glutamate</td></tr></table></div>
+<ul><li>Nonpolar side chains avoid water, so they are often found <strong>inside</strong> a protein.</li><li>Polar and charged side chains are often found on the <strong>outside</strong>.</li><li><strong>Tryptophan and tyrosine absorb UV light at 280 nm.</strong> This is used to measure how much protein a solution contains.</li></ul>`,
+  questions: [
+    { q: "Which amino acids have a negatively charged side chain at pH 7?",
+      options: ["*Aspartate", "*Glutamate", "Lysine", "Serine", "Valine"],
+      why: "Their side chains contain a second carboxyl group. Lysine is positive, serine is polar without a charge, and valine is nonpolar." },
+    { q: "Which amino acids belong to the basic group?",
+      options: ["*Lysine", "*Arginine", "*Histidine", "Glutamate", "Leucine"],
+      why: "Their side chains can take up H<sup>+</sup> and become positively charged." },
+    { q: "Which amino acids have an aromatic side chain?",
+      options: ["*Phenylalanine", "*Tyrosine", "*Tryptophan", "Methionine", "Alanine"],
+      why: "These three have an aromatic ring. Methionine and alanine have simple nonpolar chains." },
+    { q: "Which amino acids do you expect inside a protein, away from water?",
+      options: ["*Valine", "*Leucine", "*Isoleucine", "Aspartate", "Arginine"],
+      why: "Valine, leucine and isoleucine are hydrophobic. Aspartate and arginine are charged and like water." },
+    { q: "Proteins absorb UV light at 280 nm. Which amino acids are the reason?",
+      options: ["*Tryptophan and tyrosine", "Glycine and alanine", "Lysine and arginine", "Serine and threonine", "Aspartate and glutamate"],
+      why: "Their aromatic rings absorb the light." }
+  ] },
+{ topic: "Side chains with special jobs", slides: "19–28",
+  learn: `<ul><li><strong>Glycine</strong> is the smallest amino acid. It makes the chain flexible.</li>
+<li><strong>Proline</strong> has a side chain that forms a ring with the backbone. It makes a kink in the chain.</li>
+<li><strong>Cysteine</strong> has an –SH group. Two cysteines can form a <strong>disulfide bond</strong> (–S–S–). This covalent bond makes proteins more stable, especially outside the cell.</li>
+<li><strong>Histidine</strong> has a side chain with a pK<sub>a</sub> of 6.0. This is close to the pH of the cell. So histidine easily <strong>takes up and gives away H<sup>+</sup></strong> and is often found in the active site of enzymes.</li>
+<li><strong>Serine, threonine and tyrosine</strong> have an –OH group. Protein kinases can add a <strong>phosphate</strong> to it.</li>
+<li><strong>Asparagine</strong> can carry sugar chains (N-linked).</li></ul>`,
+  questions: [
+    { q: "Which amino acid can form a disulfide bond?",
+      options: ["*Cysteine", "Methionine", "Serine", "Lysine", "Proline"],
+      why: "Two –SH groups of cysteine join to –S–S–. Methionine also contains sulfur, but it has no free –SH group." },
+    { q: "Which amino acids have an –OH group that can be phosphorylated?",
+      options: ["*Serine", "*Threonine", "*Tyrosine", "Valine", "Glycine"],
+      why: "Protein kinases add the phosphate to the –OH group. Valine and glycine do not have one." },
+    { q: "Why is histidine often found in the active site of enzymes?",
+      options: ["*It easily takes up and gives away H<sup>+</sup>", "It is the smallest amino acid", "It forms disulfide bonds", "It is always negatively charged", "It never reacts with other molecules"],
+      why: "The pK<sub>a</sub> of its side chain is 6.0, which is close to the pH of the cell." }
+  ] },
+{ topic: "The codes of the 20 amino acids", slides: "31–34",
+  learn: `<p>You should know the three-letter and one-letter codes by heart.</p>
+<p><strong>The first letter works for:</strong> Glycine (Gly, G), Alanine (Ala, A), Valine (Val, V), Leucine (Leu, L), Isoleucine (Ile, I), Methionine (Met, M), Proline (Pro, P), Serine (Ser, S), Threonine (Thr, T), Cysteine (Cys, C), Histidine (His, H)</p>
+<p><strong>For the others, use a trick:</strong></p>
+<div class="scroll"><table><tr><th>Letter</th><th>Amino acid</th><th>Trick</th></tr>
+<tr><td>F</td><td>Phenylalanine (Phe)</td><td><strong>F</strong>enylalanine</td></tr>
+<tr><td>Y</td><td>Tyrosine (Tyr)</td><td>t<strong>Y</strong>rosine</td></tr>
+<tr><td>W</td><td>Tryptophan (Trp)</td><td>t<strong>W</strong>yptophan</td></tr>
+<tr><td>R</td><td>Arginine (Arg)</td><td>a<strong>R</strong>ginine</td></tr>
+<tr><td>K</td><td>Lysine (Lys)</td><td>K comes just before L</td></tr>
+<tr><td>D</td><td>Aspartate (Asp)</td><td>aspar<strong>D</strong>ic acid</td></tr>
+<tr><td>E</td><td>Glutamate (Glu)</td><td>E comes just after D</td></tr>
+<tr><td>N</td><td>Asparagine (Asn)</td><td>asparagi<strong>N</strong>e</td></tr>
+<tr><td>Q</td><td>Glutamine (Gln)</td><td><strong>Q</strong>-tamine</td></tr></table></div>`,
+  questions: [
+    { q: "What is the one-letter code of lysine?",
+      options: ["*K", "L", "Y", "S", "N"],
+      why: "L is already used for leucine. K comes just before L in the alphabet." },
+    { q: "Which amino acid has the one-letter code W?",
+      options: ["*Tryptophan", "Tyrosine", "Threonine", "Valine", "Glutamine"],
+      why: "Tyrosine is Y, threonine is T, valine is V and glutamine is Q." },
+    { q: "Which pairs of code and amino acid are correct?",
+      options: ["*D – aspartate", "*E – glutamate", "*R – arginine", "*Q – glutamine", "T – tryptophan"],
+      why: "T stands for threonine. Tryptophan is W." },
+    { q: "A peptide has the sequence S-G-Y-A-L. Which amino acids does it contain?",
+      options: ["*Serine, glycine, tyrosine, alanine, leucine", "Serine, glutamate, tyrosine, alanine, leucine", "Serine, glycine, tryptophan, alanine, lysine", "Cysteine, glycine, tyrosine, arginine, leucine", "Serine, glycine, threonine, asparagine, leucine"],
+      why: "S is serine, G is glycine, Y is tyrosine, A is alanine and L is leucine." }
+  ] },
+{ topic: "Unusual amino acids", slides: "35–38",
+  learn: `<p>Some amino acids do not belong to the standard 20:</p>
+<ul><li><strong>Hydroxyproline and hydroxylysine:</strong> found in collagen. The cell makes them by changing proline and lysine after translation.</li>
+<li><strong>Selenocysteine:</strong> like cysteine, but with selenium in place of sulfur. It is built in at the codon UGA, which is normally a stop codon.</li>
+<li><strong>GABA:</strong> the most important <strong>inhibitory neurotransmitter</strong> of the brain. It is not built into proteins.</li>
+<li><strong>D-serine:</strong> binds to the <strong>NMDA receptor</strong> together with glutamate. It is a co-agonist, which means that it helps to open the receptor.</li></ul>`,
+  questions: [
+    { q: "Which statements about GABA are correct?",
+      options: ["*It is an inhibitory neurotransmitter", "*It is not built into proteins", "It is one of the 20 standard amino acids", "It contains selenium", "It is found mainly in collagen"],
+      why: "Selenocysteine contains selenium. Collagen contains hydroxyproline and hydroxylysine." },
+    { q: "Which molecule helps glutamate to open the NMDA receptor?",
+      options: ["*D-serine", "L-leucine", "Hydroxyproline", "Selenocysteine", "Collagen"],
+      why: "D-serine is a co-agonist. It is made from L-serine in the brain." }
+  ] },
+{ topic: "From amino acids to a protein", slides: "39–46",
+  learn: `<p>Amino acids are joined by <strong>peptide bonds</strong>. The chain has two different ends:</p>
+<ul><li><strong>N-terminus:</strong> free amino group, the start of the chain</li><li><strong>C-terminus:</strong> free carboxyl group, the end of the chain</li></ul>
+<p>Proteins are always made and written <strong>from N to C</strong>. The side chains stick out from the backbone. They do not take part in the peptide bond.</p>
+<div class="scroll"><table><tr><th>Name</th><th>Number of amino acids</th></tr><tr><td>Oligopeptide</td><td>Up to 10</td></tr><tr><td>Polypeptide</td><td>10 to 100</td></tr><tr><td>Protein</td><td>More than 100</td></tr></table></div>
+<p><strong>Size:</strong> 100 amino acids weigh about <strong>11 kDa</strong>.</p>
+<p><strong>Charge at pH 7:</strong> the N-terminus is positive (+1) and the C-terminus is negative (−1). Then you add the charges of the side chains.</p>`,
+  questions: [
+    { q: "In which direction is a protein made?",
+      options: ["*From the N-terminus to the C-terminus", "From the C-terminus to the N-terminus", "From the middle to both ends", "From both ends to the middle", "The direction is random"],
+      why: "The first amino acid keeps its free amino group. Each new amino acid is added at the carboxyl end." },
+    { q: "A protein has 500 amino acids. What is its approximate mass?",
+      options: ["*55 kDa", "5 kDa", "11 kDa", "110 kDa", "500 kDa"],
+      why: "100 amino acids weigh about 11 kDa, so 500 weigh about 5 × 11 = 55 kDa." },
+    { q: "What is the net charge of the peptide Ser-Gly-Tyr-Ala-Leu at pH 7?",
+      options: ["*0", "+1", "+2", "−1", "−2"],
+      why: "The N-terminus has +1 and the C-terminus has −1. None of these side chains is charged at pH 7." }
+  ] },
+{ topic: "How proteins fold", slides: "47–51",
+  learn: `<p>A protein folds into the shape with the <strong>lowest energy</strong>. The information for this shape is in its <strong>amino acid sequence</strong>.</p>
+<p>What holds the fold together?</p>
+<ul><li><strong>Hydrophobic side chains gather inside</strong> and form the hydrophobic core. Polar side chains stay on the outside.</li><li>Hydrogen bonds, ionic bonds and van der Waals forces help. Each one is weak, but many together are strong.</li></ul>
+<p><strong>Urea</strong> unfolds a protein. This is called <strong>denaturation</strong>. When the urea is removed, many proteins fold back into their old shape. This shows that the sequence is enough to find the right fold.</p>
+<p>The AI program <strong>AlphaFold</strong> can predict the structure of a protein from its sequence. Its developers received the Nobel Prize in Chemistry in 2024.</p>`,
+  questions: [
+    { q: "What determines how a protein folds?",
+      options: ["*Its amino acid sequence", "The size of the cell", "The number of ribosomes", "The age of the cell", "The length of the DNA"],
+      why: "A protein can find its shape on its own, because the sequence contains the information." },
+    { q: "Urea unfolds a protein. What do many proteins do when the urea is removed?",
+      options: ["*They fold back into their old shape", "They stay unfolded for ever", "They break into single amino acids", "They fold into a completely new shape", "They become longer"],
+      why: "Urea breaks only the weak bonds. The sequence stays the same, so the protein can fold again." },
+    { q: "Which statements about protein folding are correct?",
+      options: ["*Hydrophobic side chains gather inside", "*Many weak bonds together hold the shape", "*The folded shape has a low energy", "Polar side chains always lie inside", "Folding breaks the peptide bonds"],
+      why: "Polar side chains usually point to the water outside. The peptide bonds stay intact." },
+    { q: "What can AlphaFold do?",
+      options: ["*Predict the structure of a protein from its sequence", "Cut a protein into single amino acids", "Measure the mass of a protein", "Copy a gene", "Colour the proteins in a gel"],
+      why: "Knowing the structure helps, for example, to develop new medicines." }
+  ] },
+{ topic: "α-helix and β-sheet", slides: "52–55",
+  learn: `<p>Two folding patterns are found in most proteins. Both are held by hydrogen bonds of the backbone.</p>
+<div class="scroll"><table><tr><th></th><th>α-helix</th><th>β-sheet</th></tr>
+<tr><td>Shape</td><td>Spiral</td><td>Strands lying side by side</td></tr>
+<tr><td>Hydrogen bonds</td><td>Within one chain, to the fourth next peptide bond</td><td>Between neighbouring strands</td></tr>
+<tr><td>Side chains</td><td>Point outwards</td><td>Point up and down in turns</td></tr>
+<tr><td>First found in</td><td>Keratin (hair, skin)</td><td>Fibroin (silk)</td></tr></table></div>
+<ul><li>The strands of a β-sheet can run in the same direction (<strong>parallel</strong>) or in opposite directions (<strong>antiparallel</strong>).</li>
+<li>Two or three α-helices can wind around each other. This <strong>coiled coil</strong> is very stable. Examples: keratin and myosin.</li></ul>`,
+  questions: [
+    { q: "Which statements about α-helices and β-sheets are correct?",
+      options: ["*The side chains of an α-helix point outwards", "*The strands of a β-sheet can be parallel or antiparallel", "*Two α-helices can wind around each other", "An α-helix always needs two protein chains", "Disulfide bonds hold a β-sheet together"],
+      why: "One chain is enough for an α-helix. Hydrogen bonds hold both structures together." },
+    { q: "Which proteins contain a coiled coil?",
+      options: ["*Keratin", "*Myosin", "Fibroin", "Hemoglobin", "Insulin"],
+      why: "A coiled coil consists of α-helices wound around each other. Fibroin, the protein of silk, consists of β-sheets." }
+  ] },
+{ topic: "Domains, families and subunits", slides: "56–60",
+  learn: `<ul><li>A <strong>domain</strong> is a part of a protein that folds on its own. It has about 40 to 350 amino acids and often a job of its own, for example binding ATP. Many proteins consist of several domains.</li>
+<li>A <strong>protein family</strong> is a group of related proteins with a similar structure. Example: the <strong>serine proteases</strong> trypsin, chymotrypsin and elastase. In evolution, the structure changes less than the sequence.</li>
+<li>A <strong>subunit</strong> is one protein chain in a larger complex. Two subunits form a <strong>dimer</strong>. In a homodimer they are the same, in a heterodimer they are different.</li></ul>
+<p><strong>Hemoglobin</strong> has four subunits: two α and two β.</p>`,
+  questions: [
+    { q: "What is a protein domain?",
+      options: ["*A part of a protein that folds on its own", "A complex of several proteins", "A single amino acid", "The gene for a protein", "A protein without a function"],
+      why: "Many proteins are built from several domains, like a construction kit." },
+    { q: "Which subunits does hemoglobin have?",
+      options: ["*Two α and two β", "Four α", "Four β", "One α and one β", "Three α and one β"],
+      why: "Hemoglobin has two kinds of subunits, so it is a heteromeric protein." },
+    { q: "Which enzymes belong to the family of serine proteases?",
+      options: ["*Trypsin", "*Chymotrypsin", "*Elastase", "DNA polymerase", "Protein kinase A"],
+      why: "They all cut proteins and have a serine in the active site. A kinase adds phosphate groups." }
+  ] },
+{ topic: "Separating proteins", slides: "61–67",
+  learn: `<p>To study one protein, you first have to separate it from the others. A solution of proteins flows through a <strong>column</strong> filled with small beads:</p>
+<div class="scroll"><table><tr><th>Method</th><th>Separates by</th><th>How it works</th></tr>
+<tr><td><strong>Ion exchange</strong></td><td>Charge</td><td>Proteins with the opposite charge stick to the beads</td></tr>
+<tr><td><strong>Size exclusion</strong> (gel filtration)</td><td>Size</td><td>Small proteins enter the pores of the beads and take longer. <strong>Large proteins come out first</strong></td></tr>
+<tr><td><strong>Affinity</strong></td><td>Binding</td><td>The beads carry a ligand, for example an antibody. Only the matching protein sticks</td></tr></table></div>`,
+  questions: [
+    { q: "Which proteins leave a size exclusion column first?",
+      options: ["*The largest ones", "The smallest ones", "The most negative ones", "The ones that bind an antibody", "All at the same time"],
+      why: "Large proteins do not fit into the pores of the beads, so they take the shorter way." },
+    { q: "Which pairs of method and property are correct?",
+      options: ["*Ion exchange – charge", "*Size exclusion – size", "*Affinity – binding to a ligand", "Size exclusion – charge", "Ion exchange – amino acid sequence"],
+      why: "The name of each method tells you what it uses. No column can read the sequence." }
+  ] },
+{ topic: "Gels and antibodies", slides: "68–77",
+  learn: `<div class="scroll"><table><tr><th>Method</th><th>What it does</th></tr>
+<tr><td><strong>SDS-PAGE</strong></td><td>The detergent SDS unfolds the proteins and makes all of them negative. They are separated <strong>only by size</strong>. Small proteins run faster</td></tr>
+<tr><td><strong>Native PAGE</strong></td><td>No SDS. Size, shape and charge all play a role</td></tr>
+<tr><td><strong>Isoelectric focusing</strong></td><td>The gel has a pH gradient. Each protein stops where the pH equals its pI</td></tr>
+<tr><td><strong>2D gel</strong></td><td>First isoelectric focusing, then SDS-PAGE. So proteins are separated by pI and by size</td></tr>
+<tr><td><strong>Western blot</strong></td><td>Proteins are moved from a gel to a membrane. An <strong>antibody</strong> finds one certain protein</td></tr>
+<tr><td><strong>ELISA</strong></td><td>The sample is bound to a plate. An <strong>antibody</strong> with an enzyme makes a colour. This shows how much of the protein is there</td></tr></table></div>`,
+  questions: [
+    { q: "By which property does SDS-PAGE separate proteins?",
+      options: ["*Size", "Shape", "Own charge", "Isoelectric point", "Function"],
+      why: "SDS unfolds the proteins and covers them with negative charge. Only the size makes a difference then." },
+    { q: "Which two steps are combined in a 2D gel?",
+      options: ["*Isoelectric focusing", "*SDS-PAGE", "Affinity chromatography", "Western blot", "ELISA"],
+      why: "The first step separates by isoelectric point, the second by size." },
+    { q: "Which methods use antibodies to detect a certain protein?",
+      options: ["*Western blot", "*ELISA", "SDS-PAGE", "Isoelectric focusing", "Size exclusion"],
+      why: "Antibodies bind very specifically, so they find one protein among thousands." }
+  ] },
+{ topic: "Identifying a protein", slides: "78–84",
+  learn: `<ul><li><strong>Edman degradation</strong> reads the sequence of a protein. It removes one amino acid after the other, starting at the <strong>N-terminus</strong>. Each one is identified.</li>
+<li><strong>Mass spectrometry</strong> measures the <strong>mass-to-charge ratio (m/z)</strong> of charged molecules.</li></ul>
+<p>How to identify a protein with mass spectrometry:</p>
+<ol><li>Take the protein, for example from a spot of a 2D gel.</li><li>Cut it into peptides with <strong>trypsin</strong>.</li><li>Measure the masses of the peptides.</li><li>Compare them with a <strong>database</strong>.</li></ol>
+<p>With labels you can also compare how much of each protein is in a healthy and in a sick sample.</p>`,
+  questions: [
+    { q: "Where does Edman degradation start?",
+      options: ["*At the N-terminus", "At the C-terminus", "In the middle of the chain", "At each cysteine", "At the active site"],
+      why: "One amino acid after the other is removed from the N-terminus and identified." },
+    { q: "Which statements about mass spectrometry of proteins are correct?",
+      options: ["*It measures the mass-to-charge ratio", "*The protein is often cut with trypsin first", "*A database helps to identify the protein", "It works only with living cells", "It needs an antibody for each protein"],
+      why: "Mass spectrometry needs charged molecules, not antibodies. The peptide masses work like a fingerprint." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

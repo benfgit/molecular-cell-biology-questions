@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1. Chemistry of life: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>1. Chemistry of life</h1>
+<p>30 questions in 9 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Inside the atom", slides: "17–22",
+  learn: `<p>An atom has a nucleus made of <strong>protons</strong> (positive) and <strong>neutrons</strong> (no charge). <strong>Electrons</strong> (negative) surround it.</p>
+<ul><li><strong>Atomic number</strong> = number of protons. A neutral atom has the same number of electrons.</li><li><strong>Atomic weight</strong> = protons + neutrons. Electrons weigh almost nothing.</li><li>So <strong>neutrons</strong> = atomic weight − atomic number.</li></ul>
+<div class="scroll"><table><tr><th>Element</th><th>Atomic number</th><th>Atomic weight</th><th>Neutrons</th></tr><tr><td>Carbon</td><td>6</td><td>12</td><td>12 − 6 = 6</td></tr><tr><td>Oxygen</td><td>8</td><td>16</td><td>16 − 8 = 8</td></tr></table></div>
+<p><strong>Isotopes</strong> are versions of the same element with different numbers of neutrons. The protons and electrons stay the same, so the chemistry is almost the same and only the weight changes. The small number in <sup>14</sup>C is the atomic weight.</p>`,
+  questions: [
+    { q: "What does the atomic number of an element tell you?",
+      options: ["*The number of protons", "The number of neutrons", "The number of protons plus neutrons", "The number of electron shells", "The number of bonds it can form"],
+      why: "Protons define the element. Protons plus neutrons give the atomic weight." },
+    { q: "Fluorine has the atomic number 9 and the atomic weight 19. How many neutrons does it have?",
+      options: ["*10", "9", "19", "28", "8"],
+      why: "Neutrons = atomic weight − protons = 19 − 9 = 10." },
+    { q: "How do the isotopes <sup>12</sup>C and <sup>14</sup>C differ?",
+      options: ["*In the number of neutrons", "In the number of protons", "In the number of electrons", "In the number of electron shells", "In their atomic number"],
+      why: "Both have 6 protons. <sup>12</sup>C has 6 neutrons and <sup>14</sup>C has 8." }
+  ] },
+{ topic: "Electron shells and the elements of life", slides: "13, 28–36",
+  learn: `<p>Electrons sit in shells around the nucleus. The inner shells fill first. The K shell holds 2 electrons, L holds 8, M holds 18 and N holds 32.</p>
+<p>The electrons in the outer shell are called <strong>valence electrons</strong>. They decide how an atom reacts. Atoms with an unfilled outer shell form bonds to fill it. Noble gases already have a full one, so they hardly react.</p>
+<p>Four light elements make up about 99% of the atoms in an organism. Each covalent bond adds one electron, so the number of free places is the usual number of bonds:</p>
+<div class="scroll"><table><tr><th>Element</th><th>Outer electrons</th><th>Usual bonds</th></tr><tr><td>Hydrogen (H)</td><td>1 of 2</td><td>1</td></tr><tr><td>Oxygen (O)</td><td>6 of 8</td><td>2</td></tr><tr><td>Nitrogen (N)</td><td>5 of 8</td><td>3</td></tr><tr><td>Carbon (C)</td><td>4 of 8</td><td>4</td></tr></table></div>
+<p>With 4 bonds, carbon can build chains, branches and rings. This is why life is based on it. Rarer elements, such as Na, K, Ca, P, S and Fe, are still essential.</p>`,
+  questions: [
+    { q: "Which four elements make up about 99% of the atoms in an organism?",
+      options: ["*C, H, N and O", "C, H, O and P", "C, N, Na and K", "H, O, Ca and Fe", "C, H, S and P"],
+      why: "Carbon, hydrogen, nitrogen and oxygen. All other elements together make up only about 1%." },
+    { q: "Why do noble gases hardly react with other atoms?",
+      options: ["*Their outer electron shell is full", "They have no electrons", "They have no neutrons", "Their nucleus has no charge", "They have only one electron in the outer shell"],
+      why: "A full outer shell is stable, so the atom has no need to share, take or give electrons." },
+    { q: "Carbon has 4 electrons in its outer shell. How many covalent bonds does it usually form?",
+      options: ["*4", "2", "3", "6", "8"],
+      why: "Carbon needs 4 more electrons to reach 8, so it forms 4 bonds." }
+  ] },
+{ topic: "Moles, daltons and molarity", slides: "23–27",
+  learn: `<p>A <strong>mole</strong> is a counting word, like "a dozen". It means 6.02 × 10<sup>23</sup> particles (the Avogadro constant). One mole of hydrogen atoms weighs 1 g and one mole of <sup>12</sup>C weighs 12 g: the same number of particles, but a different mass.</p>
+<p>The <strong>dalton (Da)</strong> is a tiny unit of mass, 1/12 of a <sup>12</sup>C atom. A particle of 1 Da has a <strong>molar mass</strong> of 1 g/mol. Protein sizes are given in kDa (1 kDa = 1,000 Da).</p>
+<p><strong>Molarity (M)</strong> = moles per litre. Two formulas are enough:</p>
+<ul><li><strong>Moles = mass ÷ molar mass</strong></li><li><strong>Mass = molarity × volume × molar mass</strong></li></ul>
+<p>Some salts contain water in their crystals. This water adds weight, so use the molar mass of the form in your bottle. For 1 litre of a 1 M solution:</p>
+<div class="scroll"><table><tr><th>Form</th><th>Mass needed</th></tr><tr><td>CaCl<sub>2</sub></td><td>111.0 g</td></tr><tr><td>CaCl<sub>2</sub> · 2H<sub>2</sub>O (dihydrate)</td><td>147.0 g</td></tr><tr><td>CaCl<sub>2</sub> · 6H<sub>2</sub>O (hexahydrate)</td><td>219.1 g</td></tr></table></div>`,
+  questions: [
+    { q: "What does 1 mole of a substance always contain?",
+      options: ["*About 6.02 × 10<sup>23</sup> particles", "Exactly 1 gram", "Exactly 12 grams", "Exactly 1 litre", "About 6.02 × 10<sup>−23</sup> particles"],
+      why: "A mole is a number of particles, not a mass or a volume." },
+    { q: "A protein has a mass of 50 kDa. What is its molar mass?",
+      options: ["*50,000 g/mol", "50 g/mol", "500 g/mol", "5,000 g/mol", "50,000 kg/mol"],
+      why: "1 Da corresponds to 1 g/mol, so 50 kDa = 50,000 Da corresponds to 50,000 g/mol." },
+    { q: "How much calcium chloride hexahydrate (219.1 g/mol) do you need for 1 litre of a 0.1 M CaCl<sub>2</sub> solution?",
+      options: ["*21.91 g", "219.1 g", "2.191 g", "11.1 g", "14.7 g"],
+      why: "0.1 mol/l × 1 l × 219.1 g/mol = 21.91 g. The value 11.1 g would be right for CaCl<sub>2</sub> without water." },
+    { q: "What is the concentration of water molecules in pure water? (Molar mass 18 g/mol, 1 litre weighs 1,000 g)",
+      options: ["*About 55.6 M", "About 5.6 M", "18 M", "1 M", "180 M"],
+      why: "1,000 g divided by 18 g/mol = 55.6 mol in one litre." }
+  ] },
+{ topic: "Covalent bonds", slides: "36–39, 46",
+  learn: `<p>Atoms can fill their outer shell in two ways:</p>
+<ul><li><strong>Covalent bond:</strong> the atoms <strong>share</strong> electrons. Example: H<sub>2</sub>.</li><li><strong>Ionic bond:</strong> one atom <strong>gives</strong> an electron to another. The positive and negative ions then attract each other. Example: Na<sup>+</sup> and Cl<sup>−</sup>.</li></ul>
+<p>Covalent bonds are strong. They hold the atoms of a molecule together. They can be single or double:</p>
+<div class="scroll"><table><tr><th></th><th>Single (C–C)</th><th>Double (C=C)</th></tr><tr><td>Shared electrons</td><td>2</td><td>4</td></tr><tr><td>Length</td><td>about 0.15 nm</td><td>about 0.13 nm</td></tr><tr><td>Rotation</td><td>Free</td><td>Not free</td></tr></table></div>
+<p>More shared electrons pull the atoms closer together and make the bond stronger.</p>`,
+  questions: [
+    { q: "What happens in a covalent bond?",
+      options: ["*Two atoms share electrons", "One atom gives an electron completely to the other", "Two atoms share protons", "Temporary dipoles attract each other", "Two ions with the same charge attract each other"],
+      why: "Shared electrons define a covalent bond. A complete transfer creates ions." },
+    { q: "What is true for a C=C double bond compared with a C–C single bond?",
+      options: ["*It is shorter", "*It is stronger", "*The atoms cannot rotate freely around it", "It contains 2 shared electrons", "It is a noncovalent bond"],
+      why: "A double bond has 4 shared electrons. That makes it shorter, stronger and rigid." }
+  ] },
+{ topic: "Noncovalent bonds and water", slides: "40–48",
+  learn: `<p>In <strong>noncovalent</strong> interactions, no electrons are shared:</p>
+<ul><li><strong>Ionic bonds:</strong> attraction between opposite full charges.</li><li><strong>Hydrogen bonds:</strong> attraction between a slightly positive H and a slightly negative O or N.</li><li><strong>Van der Waals attractions:</strong> electrons move all the time, so for a moment one side of an atom is more negative. This temporary dipole causes another one in the next atom, and the two attract each other. This is very weak and only works at very short distance.</li></ul>
+<p>In water, each one is much weaker than a covalent bond. Many together hold proteins and DNA in shape but keep them flexible.</p>
+<p><strong>Polar or nonpolar?</strong> Atoms pull on shared electrons with different strength: <strong>O &gt; N &gt; C, H</strong>. O–H and N–H bonds are therefore polar (permanent dipoles), and C–H bonds are nonpolar.</p>
+<ul><li><strong>Hydrophilic</strong> substances are charged or polar. They interact with water.</li><li><strong>Hydrophobic</strong> substances are nonpolar, such as molecules made mostly of C–H bonds. They do not mix with water.</li></ul>
+<p><strong>Water competes.</strong> It forms its own hydrogen bonds and surrounds ions, so ionic and hydrogen bonds between other molecules get weaker in water. This is why table salt dissolves.</p>`,
+  questions: [
+    { q: "Which of these are noncovalent interactions?",
+      options: ["*Hydrogen bonds", "*Ionic bonds", "*Van der Waals attractions", "C–C single bonds", "C=O double bonds"],
+      why: "In the first three, no electrons are shared. C–C and C=O are covalent bonds." },
+    { q: "What causes van der Waals attraction?",
+      options: ["*Temporary dipoles in neighbouring atoms", "Shared electrons", "The transfer of an electron", "Full positive and negative charges", "The transfer of a proton"],
+      why: "Moving electrons create a short-lived dipole, which causes another dipole in the next atom." },
+    { q: "Why is a water molecule polar?",
+      options: ["*Oxygen attracts the shared electrons more strongly than hydrogen", "Hydrogen attracts the shared electrons more strongly than oxygen", "Water always carries a full negative charge", "Oxygen and hydrogen share the electrons equally", "The bonds in water are ionic"],
+      why: "The electrons stay closer to oxygen. Oxygen is slightly negative and the hydrogens are slightly positive." },
+    { q: "What happens to the ionic and hydrogen bonds between two molecules when they are placed in water?",
+      options: ["*They get weaker because water interacts with the same groups", "They get stronger because water pushes the molecules together", "They become covalent bonds", "They become van der Waals attractions", "Nothing, because water is nonpolar"],
+      why: "Water forms its own hydrogen bonds with the molecules and surrounds charged groups, so it competes." },
+    { q: "Which of these is hydrophobic?",
+      options: ["*A long hydrocarbon chain (C–H bonds only)", "A sodium ion", "A chloride ion", "Glucose with its –OH groups", "A carboxylate group (–COO<sup>−</sup>)"],
+      why: "C–H bonds are nonpolar, so the chain cannot form good contacts with water." }
+  ] },
+{ topic: "Isomers", slides: "37, 52",
+  learn: `<p><strong>Isomers</strong> have the same atoms but are different molecules. (Isotopes are something else: atoms with different numbers of neutrons.)</p>
+<ul><li><strong>Constitutional isomers:</strong> the atoms are connected in a different order. Example: ethanol and dimethyl ether.</li><li><strong>Stereoisomers:</strong> the atoms are connected in the same order but arranged differently in space.</li></ul>
+<p>There are two kinds of stereoisomers to know:</p>
+<ul><li><strong><em>Cis</em>/<em>trans</em>:</strong> a double bond cannot rotate, so groups are fixed on the same side (<em>cis</em>, maleic acid) or on opposite sides (<em>trans</em>, fumaric acid).</li><li><strong>Enantiomers:</strong> mirror images, like your left and right hands. They occur when a carbon is bound to four different groups. Such a carbon is called <strong>chiral</strong>. Example: (+) and (−) lactic acid.</li></ul>`,
+  questions: [
+    { q: "What are isomers?",
+      options: ["*Molecules with the same atoms but a different structure", "Atoms with the same protons but different neutrons", "Molecules with the same structure but different atoms", "Atoms with different numbers of electrons", "Two names for exactly the same molecule"],
+      why: "Isomers have the same molecular formula. Atoms with different neutrons are isotopes." },
+    { q: "Maleic acid and fumaric acid differ only in the arrangement around a C=C double bond. What are they?",
+      options: ["*<em>Cis</em>/<em>trans</em> isomers", "Enantiomers", "Constitutional isomers", "Isotopes", "Ions of the same acid"],
+      why: "Maleic acid is the <em>cis</em> form and fumaric acid is the <em>trans</em> form." },
+    { q: "What makes a carbon atom chiral?",
+      options: ["*It is bound to four different groups", "It is bound to four identical groups", "It is part of a double bond", "It carries a negative charge", "It has 8 neutrons"],
+      why: "Four different groups can be arranged in two ways that are mirror images." }
+  ] },
+{ topic: "Names and chemical groups", slides: "53–56",
+  learn: `<p><strong>Names of carbon chains.</strong> The start gives the number of carbons: 1 meth-, 2 eth-, 3 prop-, 4 but-, 5 pent-, 6 hex-, 7 hept-, 8 oct-. The ending gives the type of bond:</p>
+<ul><li><strong>-ane</strong>: only single bonds</li><li><strong>-ene</strong>: a double bond</li><li><strong>-yne</strong>: a triple bond (the slides write "-ine")</li><li><strong>-yl</strong>: a group attached to something else</li></ul>
+<p><strong>Chemical groups</strong> decide how a molecule behaves:</p>
+<div class="scroll"><table><tr><th>Group</th><th>Name</th><th>In water</th></tr><tr><td>–OH</td><td>Hydroxyl (alcohols)</td><td>Polar</td></tr><tr><td>C=O</td><td>Carbonyl (aldehydes, ketones)</td><td>Polar</td></tr><tr><td>–COOH</td><td>Carboxyl (carboxylic acids)</td><td>Gives away H<sup>+</sup>, becomes –COO<sup>−</sup></td></tr><tr><td>–NH<sub>2</sub></td><td>Amino (amines)</td><td>Takes up H<sup>+</sup>, becomes –NH<sub>3</sub><sup>+</sup></td></tr></table></div>
+<p>In a <strong>condensation reaction</strong>, two molecules join and water is released:</p>
+<ul><li>Acid + alcohol → <strong>ester</strong> + water (found in fats)</li><li>Acid + amine → <strong>amide</strong> + water (found in proteins)</li></ul>`,
+  questions: [
+    { q: "What is propene?",
+      options: ["*A chain of 3 carbons with one double bond", "A chain of 3 carbons with only single bonds", "A chain of 3 carbons with one triple bond", "A chain of 2 carbons with one double bond", "A chain of 4 carbons with one double bond"],
+      why: "Prop- means 3 carbons and -ene means a double bond." },
+    { q: "What is the –COOH group called?",
+      options: ["*Carboxyl group", "Hydroxyl group", "Amino group", "Methyl group", "Phosphate group"],
+      why: "–COOH is the group of carboxylic acids. In water it loses H<sup>+</sup> and becomes –COO<sup>−</sup>." },
+    { q: "Which group takes up H<sup>+</sup> in water and becomes positively charged?",
+      options: ["*Amine", "Carboxylic acid", "Methyl group", "Ester", "Ketone"],
+      why: "–NH<sub>2</sub> + H<sup>+</sup> becomes –NH<sub>3</sub><sup>+</sup>. A carboxylic acid does the opposite and becomes negative." },
+    { q: "What forms when a carboxylic acid reacts with an alcohol?",
+      options: ["*An ester and water", "An amide and water", "A ketone and oxygen", "An aldehyde and hydrogen", "An amine and water"],
+      why: "This is a condensation reaction: two molecules join and water is released." }
+  ] },
+{ topic: "Oxidation and reduction", slides: "57–60",
+  learn: `<p>Memory aid: <strong>OIL RIG</strong>. Oxidation Is Loss, Reduction Is Gain (of electrons). Both always happen together, because the electrons one molecule loses are taken by another.</p>
+<div class="scroll"><table><tr><th>Oxidation</th><th>Reduction</th></tr><tr><td>Loses electrons</td><td>Gains electrons</td></tr><tr><td>Gains oxygen</td><td>Loses oxygen</td></tr><tr><td>Fewer C–H bonds</td><td>More C–H bonds</td></tr><tr><td>Oxidation number goes up</td><td>Oxidation number goes down</td></tr><tr><td>Energy is released</td><td>Energy is stored</td></tr></table></div>
+<p>To find the <strong>oxidation number</strong> of carbon in a small molecule, count its bonds: each bond to H is −1 and each bond to O is +1 (a double bond is +2).</p>
+<ul><li>Methane, CH<sub>4</sub>: 4 × −1 = −4 (fully reduced)</li><li>Methanol, CH<sub>3</sub>OH: 3 × −1 + 1 = −2</li><li>Carbon dioxide, CO<sub>2</sub>: 2 × +2 = +4 (fully oxidized)</li></ul>`,
+  questions: [
+    { q: "Which of these describe an oxidation?",
+      options: ["*Loss of electrons", "*Gain of oxygen", "*Increase in oxidation number", "Gain of electrons", "More C–H bonds"],
+      why: "Gain of electrons and more C–H bonds describe a reduction." },
+    { q: "In which molecule is carbon most oxidized?",
+      options: ["*Carbon dioxide (CO<sub>2</sub>)", "Methane (CH<sub>4</sub>)", "Methanol (CH<sub>3</sub>OH)", "Formaldehyde (CH<sub>2</sub>O)", "Formic acid (HCOOH)"],
+      why: "In CO<sub>2</sub>, carbon has no C–H bonds and only bonds to oxygen. Its oxidation number is +4." }
+  ] },
+{ topic: "Acids, bases, pH and pKa", slides: "62–65",
+  learn: `<ul><li>An <strong>acid</strong> gives away H<sup>+</sup> (a proton). A <strong>base</strong> takes it up.</li><li>In water, H<sup>+</sup> joins a water molecule and forms hydronium, H<sub>3</sub>O<sup>+</sup>.</li></ul>
+<p><strong>pH = −log [H<sup>+</sup>]</strong> describes the <strong>solution</strong>. One pH step is a factor of 10, and more H<sup>+</sup> means a <strong>lower</strong> pH. pH 7 is 10<sup>−7</sup> M H<sup>+</sup>, and pH 6 is 10<sup>−6</sup> M.</p>
+<p><strong>pKa = −log Ka</strong> describes the <strong>acid</strong>. It shows how easily the acid (AH) gives away its proton and does not depend on concentration:</p>
+<p><strong>Ka = [H<sup>+</sup>] × [A<sup>−</sup>] ÷ [AH]</strong></p>
+<ul><li>Strong acid: high Ka, <strong>low pKa</strong></li><li>Weak acid: low Ka, <strong>high pKa</strong></li></ul>
+<p><strong>Comparing pH and pKa</strong> (this follows from the formula, but is not on the slides):</p>
+<ul><li>pH below pKa: mostly AH, the proton stays on.</li><li>pH equal to pKa: half AH and half A<sup>−</sup>.</li><li>pH above pKa: mostly A<sup>−</sup>, the proton is gone.</li></ul>`,
+  questions: [
+    { q: "What is an acid?",
+      options: ["*A molecule that gives away H<sup>+</sup>", "A molecule that takes up H<sup>+</sup>", "A molecule that gives away neutrons", "Any molecule that dissolves in water", "Any molecule with a carbon chain"],
+      why: "An acid is an H<sup>+</sup> donor. A base is an H<sup>+</sup> acceptor." },
+    { q: "The pH of a solution falls from 7 to 5. What happens to the H<sup>+</sup> concentration?",
+      options: ["*It becomes 100 times higher", "It becomes 2 times higher", "It becomes 20 times higher", "It becomes 100 times lower", "It becomes 2 times lower"],
+      why: "Each pH step is a factor of 10. Two steps give 10 × 10 = 100. A lower pH means more H<sup>+</sup>." },
+    { q: "Which of these is the strongest acid?",
+      options: ["*Hydrochloric acid, pKa −3", "Acetic acid, pKa 4.8", "Carbonic acid, pKa 6.5", "Ammonium, pKa 9.3", "Water, pKa 15.7"],
+      why: "The lower the pKa, the stronger the acid." },
+    { q: "The pH of a solution is equal to the pKa of an acid. How much of this acid has given away its H<sup>+</sup>?",
+      options: ["*Half", "None", "All", "About 10%", "About 90%"],
+      why: "If pH = pKa, then [H<sup>+</sup>] = Ka. This is only possible if [A<sup>−</sup>] = [AH]." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

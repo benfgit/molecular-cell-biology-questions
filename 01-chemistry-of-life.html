@@ -10,7 +10,7 @@
 <main>
 <a href="index.html">All lectures</a>
 <h1>1. Chemistry of life</h1>
-<p>30 questions in 9 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p>27 questions in 9 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
 <p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
 <div id="questions"></div>
 </main>
@@ -33,11 +33,11 @@ const LECTURE = [
       why: "Both have 6 protons. <sup>12</sup>C has 6 neutrons and <sup>14</sup>C has 8." }
   ] },
 { topic: "Electron shells and the elements of life", slides: "13, 28–36",
-  learn: `<p>Electrons sit in shells around the nucleus. The inner shells fill first. The K shell holds 2 electrons, L holds 8, M holds 18 and N holds 32.</p>
+  learn: `<p>Electrons sit in shells around the nucleus. The inner shells fill first. The first shell holds 2 electrons and the second holds 8.</p>
 <p>The electrons in the outer shell are called <strong>valence electrons</strong>. They decide how an atom reacts. Atoms with an unfilled outer shell form bonds to fill it. Noble gases already have a full one, so they hardly react.</p>
 <p>Four light elements make up about 99% of the atoms in an organism. Each covalent bond adds one electron, so the number of free places is the usual number of bonds:</p>
 <div class="scroll"><table><tr><th>Element</th><th>Outer electrons</th><th>Usual bonds</th></tr><tr><td>Hydrogen (H)</td><td>1 of 2</td><td>1</td></tr><tr><td>Oxygen (O)</td><td>6 of 8</td><td>2</td></tr><tr><td>Nitrogen (N)</td><td>5 of 8</td><td>3</td></tr><tr><td>Carbon (C)</td><td>4 of 8</td><td>4</td></tr></table></div>
-<p>With 4 bonds, carbon can build chains, branches and rings. This is why life is based on it. Rarer elements, such as Na, K, Ca, P, S and Fe, are still essential.</p>`,
+<p>With 4 bonds, carbon can build chains, branches and rings. This is why life is based on it.</p>`,
   questions: [
     { q: "Which four elements make up about 99% of the atoms in an organism?",
       options: ["*C, H, N and O", "C, H, O and P", "C, N, Na and K", "H, O, Ca and Fe", "C, H, S and P"],
@@ -52,10 +52,8 @@ const LECTURE = [
 { topic: "Moles, daltons and molarity", slides: "23–27",
   learn: `<p>A <strong>mole</strong> is a counting word, like "a dozen". It means 6.02 × 10<sup>23</sup> particles (the Avogadro constant). One mole of hydrogen atoms weighs 1 g and one mole of <sup>12</sup>C weighs 12 g: the same number of particles, but a different mass.</p>
 <p>The <strong>dalton (Da)</strong> is a tiny unit of mass, 1/12 of a <sup>12</sup>C atom. A particle of 1 Da has a <strong>molar mass</strong> of 1 g/mol. Protein sizes are given in kDa (1 kDa = 1,000 Da).</p>
-<p><strong>Molarity (M)</strong> = moles per litre. Two formulas are enough:</p>
-<ul><li><strong>Moles = mass ÷ molar mass</strong></li><li><strong>Mass = molarity × volume × molar mass</strong></li></ul>
-<p>Some salts contain water in their crystals. This water adds weight, so use the molar mass of the form in your bottle. For 1 litre of a 1 M solution:</p>
-<div class="scroll"><table><tr><th>Form</th><th>Mass needed</th></tr><tr><td>CaCl<sub>2</sub></td><td>111.0 g</td></tr><tr><td>CaCl<sub>2</sub> · 2H<sub>2</sub>O (dihydrate)</td><td>147.0 g</td></tr><tr><td>CaCl<sub>2</sub> · 6H<sub>2</sub>O (hexahydrate)</td><td>219.1 g</td></tr></table></div>`,
+<p><strong>Molarity (M)</strong> = moles per litre. A 1 M NaCl solution has 1 mole of NaCl in 1 litre. To find out how much to weigh:</p>
+<p><strong>Mass = molarity × volume × molar mass</strong></p>`,
   questions: [
     { q: "What does 1 mole of a substance always contain?",
       options: ["*About 6.02 × 10<sup>23</sup> particles", "Exactly 1 gram", "Exactly 12 grams", "Exactly 1 litre", "About 6.02 × 10<sup>−23</sup> particles"],
@@ -63,12 +61,9 @@ const LECTURE = [
     { q: "A protein has a mass of 50 kDa. What is its molar mass?",
       options: ["*50,000 g/mol", "50 g/mol", "500 g/mol", "5,000 g/mol", "50,000 kg/mol"],
       why: "1 Da corresponds to 1 g/mol, so 50 kDa = 50,000 Da corresponds to 50,000 g/mol." },
-    { q: "How much calcium chloride hexahydrate (219.1 g/mol) do you need for 1 litre of a 0.1 M CaCl<sub>2</sub> solution?",
-      options: ["*21.91 g", "219.1 g", "2.191 g", "11.1 g", "14.7 g"],
-      why: "0.1 mol/l × 1 l × 219.1 g/mol = 21.91 g. The value 11.1 g would be right for CaCl<sub>2</sub> without water." },
-    { q: "What is the concentration of water molecules in pure water? (Molar mass 18 g/mol, 1 litre weighs 1,000 g)",
-      options: ["*About 55.6 M", "About 5.6 M", "18 M", "1 M", "180 M"],
-      why: "1,000 g divided by 18 g/mol = 55.6 mol in one litre." }
+    { q: "How much NaCl (molar mass 58.4 g/mol) do you need for 1 litre of a 0.1 M solution?",
+      options: ["*5.84 g", "58.4 g", "0.584 g", "584 g", "0.1 g"],
+      why: "0.1 mol/l × 1 l × 58.4 g/mol = 5.84 g." }
   ] },
 { topic: "Covalent bonds", slides: "36–39, 46",
   learn: `<p>Atoms can fill their outer shell in two ways:</p>
@@ -117,24 +112,19 @@ const LECTURE = [
     { q: "What are isomers?",
       options: ["*Molecules with the same atoms but a different structure", "Atoms with the same protons but different neutrons", "Molecules with the same structure but different atoms", "Atoms with different numbers of electrons", "Two names for exactly the same molecule"],
       why: "Isomers have the same molecular formula. Atoms with different neutrons are isotopes." },
-    { q: "Maleic acid and fumaric acid differ only in the arrangement around a C=C double bond. What are they?",
-      options: ["*<em>Cis</em>/<em>trans</em> isomers", "Enantiomers", "Constitutional isomers", "Isotopes", "Ions of the same acid"],
-      why: "Maleic acid is the <em>cis</em> form and fumaric acid is the <em>trans</em> form." },
+    { q: "How do the <em>cis</em> and <em>trans</em> forms of a molecule differ?",
+      options: ["*In the position of groups around a double bond", "In the number of carbon atoms", "In the number of neutrons", "In the electric charge", "In the number of double bonds"],
+      why: "In <em>cis</em>, the groups are on the same side of the double bond. In <em>trans</em>, they are on opposite sides." },
     { q: "What makes a carbon atom chiral?",
       options: ["*It is bound to four different groups", "It is bound to four identical groups", "It is part of a double bond", "It carries a negative charge", "It has 8 neutrons"],
       why: "Four different groups can be arranged in two ways that are mirror images." }
   ] },
-{ topic: "Names and chemical groups", slides: "53–56",
-  learn: `<p><strong>Names of carbon chains.</strong> The start gives the number of carbons: 1 meth-, 2 eth-, 3 prop-, 4 but-, 5 pent-, 6 hex-, 7 hept-, 8 oct-. The ending gives the type of bond:</p>
-<ul><li><strong>-ane</strong>: only single bonds</li><li><strong>-ene</strong>: a double bond</li><li><strong>-yne</strong>: a triple bond (the slides write "-ine")</li><li><strong>-yl</strong>: a group attached to something else</li></ul>
-<p><strong>Chemical groups</strong> decide how a molecule behaves:</p>
+{ topic: "Chemical groups", slides: "54–56",
+  learn: `<p><strong>Chemical groups</strong> decide how a molecule behaves:</p>
 <div class="scroll"><table><tr><th>Group</th><th>Name</th><th>In water</th></tr><tr><td>–OH</td><td>Hydroxyl (alcohols)</td><td>Polar</td></tr><tr><td>C=O</td><td>Carbonyl (aldehydes, ketones)</td><td>Polar</td></tr><tr><td>–COOH</td><td>Carboxyl (carboxylic acids)</td><td>Gives away H<sup>+</sup>, becomes –COO<sup>−</sup></td></tr><tr><td>–NH<sub>2</sub></td><td>Amino (amines)</td><td>Takes up H<sup>+</sup>, becomes –NH<sub>3</sub><sup>+</sup></td></tr></table></div>
 <p>In a <strong>condensation reaction</strong>, two molecules join and water is released:</p>
 <ul><li>Acid + alcohol → <strong>ester</strong> + water (found in fats)</li><li>Acid + amine → <strong>amide</strong> + water (found in proteins)</li></ul>`,
   questions: [
-    { q: "What is propene?",
-      options: ["*A chain of 3 carbons with one double bond", "A chain of 3 carbons with only single bonds", "A chain of 3 carbons with one triple bond", "A chain of 2 carbons with one double bond", "A chain of 4 carbons with one double bond"],
-      why: "Prop- means 3 carbons and -ene means a double bond." },
     { q: "What is the –COOH group called?",
       options: ["*Carboxyl group", "Hydroxyl group", "Amino group", "Methyl group", "Phosphate group"],
       why: "–COOH is the group of carboxylic acids. In water it loses H<sup>+</sup> and becomes –COO<sup>−</sup>." },
@@ -148,24 +138,21 @@ const LECTURE = [
 { topic: "Oxidation and reduction", slides: "57–60",
   learn: `<p>Memory aid: <strong>OIL RIG</strong>. Oxidation Is Loss, Reduction Is Gain (of electrons). Both always happen together, because the electrons one molecule loses are taken by another.</p>
 <div class="scroll"><table><tr><th>Oxidation</th><th>Reduction</th></tr><tr><td>Loses electrons</td><td>Gains electrons</td></tr><tr><td>Gains oxygen</td><td>Loses oxygen</td></tr><tr><td>Fewer C–H bonds</td><td>More C–H bonds</td></tr><tr><td>Oxidation number goes up</td><td>Oxidation number goes down</td></tr><tr><td>Energy is released</td><td>Energy is stored</td></tr></table></div>
-<p>To find the <strong>oxidation number</strong> of carbon in a small molecule, count its bonds: each bond to H is −1 and each bond to O is +1 (a double bond is +2).</p>
-<ul><li>Methane, CH<sub>4</sub>: 4 × −1 = −4 (fully reduced)</li><li>Methanol, CH<sub>3</sub>OH: 3 × −1 + 1 = −2</li><li>Carbon dioxide, CO<sub>2</sub>: 2 × +2 = +4 (fully oxidized)</li></ul>`,
+<p>For carbon, the two ends of the scale are <strong>methane (CH<sub>4</sub>)</strong>, which is fully reduced, and <strong>carbon dioxide (CO<sub>2</sub>)</strong>, which is fully oxidized. Cells oxidize food step by step to CO<sub>2</sub> and use the released energy.</p>`,
   questions: [
     { q: "Which of these describe an oxidation?",
       options: ["*Loss of electrons", "*Gain of oxygen", "*Increase in oxidation number", "Gain of electrons", "More C–H bonds"],
       why: "Gain of electrons and more C–H bonds describe a reduction." },
     { q: "In which molecule is carbon most oxidized?",
       options: ["*Carbon dioxide (CO<sub>2</sub>)", "Methane (CH<sub>4</sub>)", "Methanol (CH<sub>3</sub>OH)", "Formaldehyde (CH<sub>2</sub>O)", "Formic acid (HCOOH)"],
-      why: "In CO<sub>2</sub>, carbon has no C–H bonds and only bonds to oxygen. Its oxidation number is +4." }
+      why: "In CO<sub>2</sub>, carbon has no C–H bonds and only bonds to oxygen." }
   ] },
 { topic: "Acids, bases, pH and pKa", slides: "62–65",
   learn: `<ul><li>An <strong>acid</strong> gives away H<sup>+</sup> (a proton). A <strong>base</strong> takes it up.</li><li>In water, H<sup>+</sup> joins a water molecule and forms hydronium, H<sub>3</sub>O<sup>+</sup>.</li></ul>
 <p><strong>pH = −log [H<sup>+</sup>]</strong> describes the <strong>solution</strong>. One pH step is a factor of 10, and more H<sup>+</sup> means a <strong>lower</strong> pH. pH 7 is 10<sup>−7</sup> M H<sup>+</sup>, and pH 6 is 10<sup>−6</sup> M.</p>
 <p><strong>pKa = −log Ka</strong> describes the <strong>acid</strong>. It shows how easily the acid (AH) gives away its proton and does not depend on concentration:</p>
 <p><strong>Ka = [H<sup>+</sup>] × [A<sup>−</sup>] ÷ [AH]</strong></p>
-<ul><li>Strong acid: high Ka, <strong>low pKa</strong></li><li>Weak acid: low Ka, <strong>high pKa</strong></li></ul>
-<p><strong>Comparing pH and pKa</strong> (this follows from the formula, but is not on the slides):</p>
-<ul><li>pH below pKa: mostly AH, the proton stays on.</li><li>pH equal to pKa: half AH and half A<sup>−</sup>.</li><li>pH above pKa: mostly A<sup>−</sup>, the proton is gone.</li></ul>`,
+<ul><li>Strong acid: high Ka, <strong>low pKa</strong></li><li>Weak acid: low Ka, <strong>high pKa</strong></li></ul>`,
   questions: [
     { q: "What is an acid?",
       options: ["*A molecule that gives away H<sup>+</sup>", "A molecule that takes up H<sup>+</sup>", "A molecule that gives away neutrons", "Any molecule that dissolves in water", "Any molecule with a carbon chain"],
@@ -175,10 +162,7 @@ const LECTURE = [
       why: "Each pH step is a factor of 10. Two steps give 10 × 10 = 100. A lower pH means more H<sup>+</sup>." },
     { q: "Which of these is the strongest acid?",
       options: ["*Hydrochloric acid, pKa −3", "Acetic acid, pKa 4.8", "Carbonic acid, pKa 6.5", "Ammonium, pKa 9.3", "Water, pKa 15.7"],
-      why: "The lower the pKa, the stronger the acid." },
-    { q: "The pH of a solution is equal to the pKa of an acid. How much of this acid has given away its H<sup>+</sup>?",
-      options: ["*Half", "None", "All", "About 10%", "About 90%"],
-      why: "If pH = pKa, then [H<sup>+</sup>] = Ka. This is only possible if [A<sup>−</sup>] = [AH]." }
+      why: "The lower the pKa, the stronger the acid." }
   ] }
 ];
 </script>

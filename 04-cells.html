@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. Cells: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>4. Cells</h1>
+<p>30 questions in 10 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="05-membrane-proteins.html">Next: 5. Membrane proteins</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "The cells of the brain", slides: "3–7",
+  learn: `<p>The human brain has about <strong>86 billion neurons</strong> and about <strong>85 billion other cells</strong>. So there is roughly one other cell for each neuron.</p>
+<div class="scroll"><table><tr><th>Cell type</th><th>What it does</th></tr><tr><td>Neurons</td><td>Process signals and pass them on</td></tr><tr><td>Glial cells</td><td>Support and protect neurons</td></tr><tr><td>Ependymal cells</td><td>Line the fluid-filled ventricles</td></tr><tr><td>Endothelial cells</td><td>Line the blood vessels and form the blood–brain barrier</td></tr></table></div>
+<p>The space between the cells is filled with <strong>extracellular matrix</strong>. It takes up 20–25% of the brain volume.</p>
+<p><strong>A famous debate:</strong> Golgi thought that the nervous system is one continuous network. Cajal thought that it consists of separate cells. This idea is called the <strong>neuron doctrine</strong>, and Cajal was right. Both received the Nobel Prize in 1906.</p>`,
+  questions: [
+    { q: "What does the neuron doctrine say?",
+      options: ["*The nervous system consists of separate cells", "All neurons form one continuous network", "Neurons and glial cells are the same cell type", "Every neuron has only one synapse", "Neurons are found only in the brain"],
+      why: "Cajal proposed this idea. Golgi believed in one continuous network." },
+    { q: "Which statements about the cells of the human brain are correct?",
+      options: ["*There are about 86 billion neurons", "*There are about as many other cells as neurons", "*Ependymal cells line the ventricles", "There are ten times more glial cells than neurons", "Neurons are the only cell type"],
+      why: "There are about 86 billion neurons and about 85 billion other cells. The old idea of a 10 : 1 ratio is wrong." },
+    { q: "Which cells line the blood vessels and form the blood–brain barrier?",
+      options: ["*Endothelial cells", "Ependymal cells", "Pyramidal cells", "Microglia", "Granule cells"],
+      why: "Ependymal cells line the ventricles. Pyramidal cells and granule cells are neurons. Microglia are immune cells." }
+  ] },
+{ topic: "Neurons are polarized", slides: "4, 8–9, 24",
+  learn: `<p>A neuron has parts with different structures and different jobs. This is what <strong>polarized</strong> means.</p>
+<ul><li><strong>Soma</strong> (cell body, perikaryon): contains the nucleus</li><li><strong>Dendrites</strong>: receive signals</li><li><strong>Axon</strong>: sends signals to other cells</li></ul>
+<p>Axon and dendrites together are called <strong>neurites</strong>.</p>
+<p>A young neuron starts with several short processes that look the same. One of them grows fast and becomes the axon. The others become dendrites later.</p>
+<div class="scroll"><table><tr><th>Part</th><th>Special areas</th></tr><tr><td>Axon</td><td>Axon hillock, axon initial segment, nodes of Ranvier, synaptic boutons with vesicles, active zone</td></tr><tr><td>Dendrites</td><td>Dendritic spines, spine apparatus, postsynaptic density</td></tr></table></div>`,
+  questions: [
+    { q: "What does it mean that neurons are polarized?",
+      options: ["*Their axon and dendrites have different structures and jobs", "The inside of the cell is always positively charged", "They consist only of polar molecules", "They can divide in only one direction", "They have no cell body"],
+      why: "Polarity means that the two ends of the cell differ. Dendrites receive signals and the axon sends them." },
+    { q: "What are neurites?",
+      options: ["*The axon and the dendrites of a neuron", "Glial cells around a neuron", "Vesicles in a synapse", "Neurons that still divide", "Pores in the nucleus"],
+      why: "Neurite is the common word for all long processes of a neuron." },
+    { q: "Which structures belong to the axon?",
+      options: ["*Axon initial segment", "*Nodes of Ranvier", "*Active zone", "Postsynaptic density", "Spine apparatus"],
+      why: "The postsynaptic density and the spine apparatus belong to the dendrites." }
+  ] },
+{ topic: "Dendrites and spines", slides: "10–16",
+  learn: `<p>Many dendrites carry small protrusions called <strong>dendritic spines</strong>. They receive input from other neurons. Spines make up about 40% of the surface of a neuron. The soma makes up only about 4%.</p>
+<ul><li>The <strong>postsynaptic density (PSD)</strong> is a dense layer of proteins below the postsynaptic membrane. It holds the receptors in place. Marker proteins: <strong>PSD-95, Shank, Homer</strong>.</li>
+<li>The <strong>spine apparatus</strong> is a small membrane store found in some spines. Marker protein: <strong>synaptopodin</strong>.</li>
+<li><strong>Polyribosomes</strong> (groups of ribosomes on one mRNA) lie close to spines. So proteins can be made right at the synapse.</li></ul>
+<p>A <strong>marker protein</strong> is found mainly in one place. If you stain it, you can see this place under the microscope.</p>`,
+  questions: [
+    { q: "Which proteins are markers of the postsynaptic density?",
+      options: ["*PSD-95", "*Shank", "*Homer", "Bassoon", "Piccolo"],
+      why: "Bassoon and Piccolo are found on the other side of the synapse, in the presynaptic active zone." },
+    { q: "Polyribosomes are found close to dendritic spines. What does this allow?",
+      options: ["*Proteins can be made near the synapse", "DNA can be copied in the spine", "The spine can form its own nucleus", "The spine can turn into an axon", "Neurotransmitters can be stored in the spine"],
+      why: "Ribosomes make proteins. The mRNA has to be transported to the spine first." },
+    { q: "Which statements about dendritic spines are correct?",
+      options: ["*They are small protrusions of dendrites", "*They receive input from other neurons", "They contain the nucleus", "They are found on every glial cell", "They cover the axon like myelin"],
+      why: "Spines carry the receiving side of many synapses. The nucleus lies in the soma." }
+  ] },
+{ topic: "The axon", slides: "17–23",
+  learn: `<p>The axon carries the action potential from the soma to the synapses.</p>
+<ul><li><strong>Axon hillock:</strong> the place where the axon leaves the soma.</li>
+<li><strong>Axon initial segment:</strong> the first part of the axon. Here, excitatory and inhibitory inputs are added up and the <strong>action potential starts</strong>. Marker: βIV spectrin.</li>
+<li><strong>Nodes of Ranvier:</strong> gaps in the myelin sheath with many Na<sup>+</sup> channels. The action potential is renewed here.</li>
+<li><strong>Synaptic bouton:</strong> a swelling filled with synaptic vesicles.</li>
+<li><strong>Active zone:</strong> the place in the bouton where vesicles release neurotransmitter. Markers: <strong>Bassoon, Piccolo</strong>.</li></ul>
+<p>To tell axons and dendrites apart, researchers often stain <strong>MAP2</strong>. It is found in dendrites, not in axons.</p>`,
+  questions: [
+    { q: "Where does the action potential normally start?",
+      options: ["*At the axon initial segment", "At the postsynaptic density", "In the nucleus", "At the active zone", "In the synaptic cleft"],
+      why: "The inputs are added up at the axon initial segment. If they are strong enough, the action potential starts there." },
+    { q: "Which pairs of marker protein and place are correct?",
+      options: ["*Bassoon – active zone", "*PSD-95 – postsynaptic density", "*MAP2 – dendrites", "*βIV spectrin – axon initial segment", "Homer – nodes of Ranvier"],
+      why: "Homer is a marker of the postsynaptic density." },
+    { q: "Which statements about the nodes of Ranvier are correct?",
+      options: ["*They are gaps in the myelin sheath", "*They contain many Na<sup>+</sup> channels", "They are found on dendritic spines", "They release neurotransmitter", "They contain ribosomes that make myelin"],
+      why: "The action potential is renewed at each node. Neurotransmitter is released at the active zone." }
+  ] },
+{ topic: "The nucleus", slides: "25–26",
+  learn: `<p>The nucleus contains the DNA. It has <strong>two membranes</strong> with <strong>nuclear pores</strong>. The pores control what goes in and out.</p>
+<p>This separates two steps: <strong>transcription</strong> (DNA to RNA) happens in the nucleus, <strong>translation</strong> (RNA to protein) in the cytosol.</p>
+<p>Inside the nucleus lies the <strong>nucleolus</strong>. This is where ribosomes are made.</p>
+<p>A protein needs an address label to enter the nucleus: a <strong>nuclear localization signal</strong>. One example is the protein <strong>Jacob</strong>. When NMDA receptors at a synapse are activated, Jacob moves to the nucleus. In this way, a synapse can send messages to the genes.</p>
+<p><strong>NeuN</strong> is a marker protein for the nuclei of neurons.</p>`,
+  questions: [
+    { q: "Which statements about the nucleus are correct?",
+      options: ["*It has two membranes", "*It has pores", "*Transcription takes place there", "Translation takes place there", "It has no contact with the cytosol"],
+      why: "Translation takes place in the cytosol. The pores connect the nucleus with the cytosol." },
+    { q: "What is made in the nucleolus?",
+      options: ["*Ribosomes", "Lysosomes", "Synaptic vesicles", "ATP", "Myelin"],
+      why: "Ribosomes are built from RNA and proteins in the nucleolus. They are then sent to the cytosol." },
+    { q: "What happens to the protein Jacob after NMDA receptors are activated?",
+      options: ["*It moves to the nucleus", "It is released into the synaptic cleft", "It becomes an ion channel", "It moves to the lysosome", "It binds to myelin"],
+      why: "Jacob carries a nuclear localization signal. It passes information from the synapse to the nucleus." }
+  ] },
+{ topic: "Glial cells", slides: "27–36",
+  learn: `<div class="scroll"><table><tr><th>Cell</th><th>What to know</th></tr>
+<tr><td><strong>Astrocytes</strong></td><td>Their fine processes contact synapses and blood vessels. The parts on the vessels are called endfeet. One astrocyte can cover up to 100,000 synapses. Marker: GFAP</td></tr>
+<tr><td><strong>Oligodendrocytes</strong></td><td>Make the myelin in the brain and spinal cord</td></tr>
+<tr><td><strong>NG2 cells</strong></td><td>Can develop into oligodendrocytes. They can form synapses with neurons. Marker: the protein NG2</td></tr>
+<tr><td><strong>Microglia</strong></td><td>Immune cells of the brain. They eat waste and dead cells (phagocytosis)</td></tr></table></div>
+<p>Microglia are also active in the healthy brain. Their processes move all the time and check the synapses.</p>
+<p>Microglia have a special origin. They come from <strong>macrophages of the yolk sac</strong>, which enter the brain early in development.</p>`,
+  questions: [
+    { q: "Which cells are the immune cells of the brain?",
+      options: ["*Microglia", "Astrocytes", "Oligodendrocytes", "NG2 cells", "Ependymal cells"],
+      why: "Microglia defend the brain and remove waste and dead cells." },
+    { q: "Which statements about astrocytes are correct?",
+      options: ["*They contact blood vessels", "*They contact synapses", "*GFAP is their typical marker", "They make the myelin in the brain", "They are the smallest type of neuron"],
+      why: "Oligodendrocytes make the myelin in the brain. Astrocytes are glial cells, not neurons." },
+    { q: "Into which cells can NG2 cells develop?",
+      options: ["*Oligodendrocytes", "Microglia", "Endothelial cells", "Ependymal cells", "Red blood cells"],
+      why: "NG2 cells are the precursors of oligodendrocytes." },
+    { q: "Which statements about microglia are correct?",
+      options: ["*They can take up dead cells", "*They come from macrophages of the yolk sac", "They only move when the brain is injured", "They form the blood–brain barrier", "They develop from neurons"],
+      why: "Their processes move all the time, also in the healthy brain." }
+  ] },
+{ topic: "The Golgi complex", slides: "38–39",
+  learn: `<p>The <strong>Golgi complex</strong> is the logistics centre of the cell. It receives proteins and lipids from the endoplasmic reticulum (ER). It <strong>modifies</strong> them and <strong>sorts</strong> them to the right place.</p>
+<p>It is a stack of flat compartments with three regions:</p>
+<ol><li><strong>cis</strong>: entry side, close to the ER</li><li><strong>medial</strong>: middle</li><li><strong>trans</strong>: exit side</li></ol>
+<p>An important modification is <strong>glycosylation</strong>: sugars are added to proteins. Vesicles then bring the products to the cell membrane, to the lysosomes or out of the cell.</p>
+<p>Neurons also have small <strong>Golgi outposts</strong> in their dendrites, for example at branch points.</p>`,
+  questions: [
+    { q: "What are the main jobs of the Golgi complex?",
+      options: ["*Modifying proteins", "*Sorting proteins to the right place", "Making ATP", "Copying DNA", "Breaking down old mitochondria"],
+      why: "ATP is made mainly in mitochondria, DNA is copied in the nucleus, and lysosomes break down old cell parts." },
+    { q: "In which order does a protein pass through the Golgi complex?",
+      options: ["*cis → medial → trans", "trans → medial → cis", "medial → cis → trans", "cis → trans → medial", "trans → cis → medial"],
+      why: "Proteins from the ER enter on the <em>cis</em> side and leave on the <em>trans</em> side." }
+  ] },
+{ topic: "Mitochondria", slides: "40–42",
+  learn: `<p>Mitochondria have two membranes and make most of the ATP. Neurons need a lot of ATP, so they depend on healthy mitochondria.</p>
+<p>Mitochondria change all the time. They <strong>fuse</strong> with each other and they <strong>divide</strong> (fission). Division can separate a damaged part from the healthy rest.</p>
+<p>What happens to a damaged mitochondrion?</p>
+<ol><li>The cell tries to <strong>repair</strong> it.</li><li>If this is not possible, the proteins <strong>PINK1</strong> and <strong>Parkin</strong> mark it. The cell then breaks it down by <strong>autophagy</strong>.</li><li>If this fails too, the mitochondrion releases factors that start <strong>apoptosis</strong> (programmed cell death).</li></ol>
+<p>Defects in mitochondria play a role in many neurodegenerative diseases.</p>`,
+  questions: [
+    { q: "Which statements about mitochondria are correct?",
+      options: ["*They can fuse with each other", "*They can divide", "*They make most of the ATP", "They have only one membrane", "They are found only in axons"],
+      why: "Mitochondria have two membranes. They are found in all parts of a neuron." },
+    { q: "What do the proteins PINK1 and Parkin do?",
+      options: ["*They mark damaged mitochondria for removal", "They carry glucose into mitochondria", "They add sugars to proteins", "They connect neurons with glial cells", "They make ATP from glucose"],
+      why: "The marked mitochondria are then broken down by autophagy." },
+    { q: "A damaged mitochondrion is neither repaired nor removed. What can happen?",
+      options: ["*It releases factors that lead to cell death", "It turns into a lysosome", "It leaves the cell and becomes a new cell", "It moves into the nucleus", "It starts to make myelin"],
+      why: "These factors start apoptosis. This is one reason why neurons die in some diseases." }
+  ] },
+{ topic: "Peroxisomes and lysosomes", slides: "43–48",
+  learn: `<p>Both organelles have a <strong>single membrane</strong>, and both break things down.</p>
+<div class="scroll"><table><tr><th></th><th>Peroxisomes</th><th>Lysosomes</th></tr>
+<tr><td>Break down</td><td>Fatty acids, toxic substances, reactive oxygen species</td><td>Old cell parts, clumped proteins, material from outside the cell</td></tr>
+<tr><td>Enzymes</td><td>Oxidases and catalase</td><td>Acid hydrolases, which work at pH 5</td></tr>
+<tr><td>Diseases</td><td>Zellweger syndrome: peroxisomes are not built correctly</td><td>Lysosomal storage diseases: waste piles up</td></tr></table></div>
+<p>In a <strong>lysosomal storage disease</strong>, one enzyme does not work. Its substrate is not broken down and collects in the lysosomes. Examples:</p>
+<ul><li>Niemann-Pick disease (type A): sphingomyelin collects</li><li>Batten disease: lipofuscin collects</li><li>Gaucher disease and Fabry disease</li></ul>`,
+  questions: [
+    { q: "What is the pH inside a lysosome?",
+      options: ["*About 5", "About 2", "About 7", "About 8", "About 10"],
+      why: "Lysosomes are acidic. Their enzymes, the acid hydrolases, work best at this pH." },
+    { q: "Which statements about peroxisomes are correct?",
+      options: ["*They contain catalase", "*They break down fatty acids", "*They have a single membrane", "They contain the DNA of the cell", "They are the place where proteins are made"],
+      why: "The DNA is in the nucleus, and proteins are made by ribosomes." },
+    { q: "What is the cause of a lysosomal storage disease?",
+      options: ["*An enzyme does not work, so waste piles up", "The cell has too many ribosomes", "The cell makes too much ATP", "The myelin sheath grows too thick", "The nucleus has no pores"],
+      why: "Without the enzyme, its substrate cannot be broken down. In Niemann-Pick disease this substrate is sphingomyelin." }
+  ] },
+{ topic: "How to study cells", slides: "49–55",
+  learn: `<p><strong>Resolution</strong> is the smallest distance at which you can still see two points as separate.</p>
+<div class="scroll"><table><tr><th>Microscope</th><th>Resolution</th></tr><tr><td>Normal light microscope</td><td>About 200 nm</td></tr><tr><td>Advanced light microscope (for example STED)</td><td>20–50 nm</td></tr><tr><td>Electron microscope</td><td>About 1 nm</td></tr></table></div>
+<ul><li><strong>Brightfield microscopy:</strong> most cells are colourless, so they have to be stained. They are usually fixed and cut first, so you see dead cells.</li>
+<li><strong>Fluorescence microscopy:</strong> dyes glow on a dark background. You can show several molecules at once in different colours. It also works with living cells.</li></ul>
+<p><strong>Subcellular fractionation</strong> separates the parts of cells. First the cells are broken open (<strong>lysis</strong>), for example with ultrasound. Then the parts are separated in a <strong>centrifuge</strong>. From brain tissue you can get <strong>synaptosomes</strong>, which are isolated synaptic endings.</p>`,
+  questions: [
+    { q: "A synaptic cleft is about 20 nm wide. Which microscope shows it clearly?",
+      options: ["*An electron microscope", "A brightfield microscope", "A normal fluorescence microscope", "Any light microscope with a strong lamp", "No microscope can show it"],
+      why: "A normal light microscope only separates points that are about 200 nm apart. An electron microscope reaches about 1 nm." },
+    { q: "Which statements about fluorescence microscopy are correct?",
+      options: ["*It can show several molecules in different colours", "*It works with living cells", "*The dyes glow on a dark background", "It has a better resolution than electron microscopy", "It works only without any dye"],
+      why: "Electron microscopy has a much better resolution, but it does not work with living cells." },
+    { q: "Which steps belong to subcellular fractionation?",
+      options: ["*Breaking the cells open", "*Separating the parts in a centrifuge", "Copying the DNA many times", "Growing new neurons in a dish", "Measuring the current through a channel"],
+      why: "First the cells are lysed, then centrifugation separates the parts." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6. Carbohydrates and extracellular matrix: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>6. Carbohydrates and extracellular matrix</h1>
+<p>24 questions in 8 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "Sugar as fuel for the brain", slides: "3–6",
+  learn: `<p>The brain makes up only about <strong>2% of the body weight</strong>. But it uses about <strong>20% of the calories</strong> we eat each day. This is about 105 g of glucose per day.</p>
+<p>The use of glucose depends on the region and on activity:</p>
+<ul><li>The cortex uses more than the white matter.</li><li>An active region uses more than a resting one.</li><li>In a coma, the use of glucose falls strongly.</li></ul>
+<p>Carbohydrates do more than provide energy. In the brain they are</p>
+<ul><li>nutrients (glucose)</li><li>tags that help cells recognize each other</li><li>signals on proteins (glycoproteins)</li><li>a part of the extracellular matrix</li></ul>`,
+  questions: [
+    { q: "How much of our daily calories does the brain use?",
+      options: ["*About 20%", "About 2%", "About 5%", "About 50%", "About 80%"],
+      why: "The brain makes up only 2% of the body weight, but it uses about 20% of the calories." },
+    { q: "Which statements about glucose use in the brain are correct?",
+      options: ["*The cortex uses more than the white matter", "*Active regions use more than resting ones", "*It falls in a coma", "It is the same in all regions", "The brain uses glucose only during sleep"],
+      why: "Glucose use depends on the region and on its activity." },
+    { q: "Which jobs do carbohydrates have in the brain?",
+      options: ["*They provide energy", "*They help cells to recognize each other", "*They are attached to proteins as signals", "*They are part of the extracellular matrix", "They form the double layer of the cell membrane"],
+      why: "The double layer of the membrane is made of lipids." }
+  ] },
+{ topic: "Making brain activity visible", slides: "7–8",
+  learn: `<p>Active brain regions take up more glucose. <strong>PET</strong> (positron emission tomography) uses this.</p>
+<ol><li>The person receives <strong>FDG</strong>, a radioactive form of <strong>deoxyglucose</strong>.</li><li>Cells take it up in the same way as glucose.</li><li>The first enzyme of glycolysis adds a <strong>phosphate</strong>.</li><li>The next step of glycolysis does not work with deoxyglucose. So it stays <strong>trapped</strong> in the cell.</li></ol>
+<p>The more active a region is, the more FDG collects there and the stronger the signal is. If you look at a flickering light, for example, your visual system lights up.</p>`,
+  questions: [
+    { q: "Why does deoxyglucose collect in active cells?",
+      options: ["*It gets a phosphate but cannot be broken down further", "It cannot enter the cells", "It is turned into DNA", "It binds to the outer side of the membrane", "It is quickly turned into water and CO<sub>2</sub>"],
+      why: "Normal glucose goes through all steps of glycolysis. Deoxyglucose gets stuck after the first step." },
+    { q: "What does a bright area in an FDG-PET image show?",
+      options: ["*A region that uses a lot of glucose", "A region with a lot of myelin", "A region without blood vessels", "A region with many cell divisions in the skull", "A region with little activity"],
+      why: "Active regions take up more glucose, so more of the radioactive tracer collects there." }
+  ] },
+{ topic: "Glucose uptake and glycogen", slides: "9–12, 48",
+  learn: `<p>Cells take up glucose with <strong>GLUT</strong> transporters:</p>
+<div class="scroll"><table><tr><th>Cell</th><th>Transporter</th><th>K<sub>m</sub></th></tr><tr><td>Neurons</td><td><strong>GLUT3</strong></td><td>1.4 mM</td></tr><tr><td>Astrocytes</td><td><strong>GLUT1</strong></td><td>6.9 mM</td></tr></table></div>
+<p>The K<sub>m</sub> is the concentration at which the transporter works at half of its maximum speed. A <strong>low K<sub>m</sub> means high affinity</strong>. So neurons can take up glucose well even when there is only little of it.</p>
+<p><strong>Glycogen</strong> is a branched chain of glucose units. Its synthesis starts at a protein called <strong>glycogenin</strong>. In the brain, glycogen is stored in <strong>astrocytes</strong>.</p>
+<p>When neurons need energy, astrocytes can break glycogen down to <strong>lactate</strong> and pass it on to the neurons. This is called the lactate shuttle.</p>`,
+  questions: [
+    { q: "Which glucose transporter is typical of neurons?",
+      options: ["*GLUT3", "GLUT1", "GLUT2", "GLUT4", "Aquaporin 4"],
+      why: "GLUT1 is found in astrocytes, GLUT2 for example in the gut, and GLUT4 in muscle and fat cells." },
+    { q: "GLUT3 has a lower K<sub>m</sub> than GLUT1. What does this mean?",
+      options: ["*GLUT3 has a higher affinity for glucose", "GLUT3 has a lower affinity for glucose", "GLUT3 needs ATP", "GLUT3 does not transport glucose", "GLUT3 works only at very high glucose levels"],
+      why: "GLUT3 reaches half of its maximum speed at a low glucose concentration, so it works well even when glucose is low." },
+    { q: "Which statements about glycogen in the brain are correct?",
+      options: ["*It is stored in astrocytes", "*It is a branched chain of glucose units", "*Its synthesis starts at the protein glycogenin", "It is stored mainly in neurons", "It is a kind of fat"],
+      why: "In the brain, astrocytes are the main place for glycogen. Neurons store hardly any." },
+    { q: "What do astrocytes pass on to neurons as a source of energy?",
+      options: ["*Lactate", "Glycogen", "Cholesterol", "Hyaluronan", "Myelin"],
+      why: "Astrocytes break down glycogen and glucose to lactate. Neurons can use lactate to make ATP." }
+  ] },
+{ topic: "Sugars on proteins", slides: "13–16",
+  learn: `<p>A <strong>glycoprotein</strong> is a protein with sugar chains that are covalently bound to it. There are two main types:</p>
+<div class="scroll"><table><tr><th>Type</th><th>Bound to</th></tr><tr><td><strong>N-linked</strong></td><td>The nitrogen (N) of <strong>asparagine</strong></td></tr><tr><td><strong>O-linked</strong></td><td>The oxygen (O) of <strong>serine</strong> or <strong>threonine</strong></td></tr></table></div>
+<p>The enzymes that add sugars are called <strong>glycosyltransferases</strong>. Each of them adds one certain sugar with one certain bond.</p>
+<p>The brain has a very large variety of these sugar chains. More than 250 different N-linked structures are known.</p>`,
+  questions: [
+    { q: "To which amino acid are N-linked sugar chains bound?",
+      options: ["*Asparagine", "Serine", "Threonine", "Alanine", "Cysteine"],
+      why: "The N stands for the nitrogen in the side chain of asparagine." },
+    { q: "Which amino acids can carry O-linked sugar chains?",
+      options: ["*Serine", "*Threonine", "Asparagine", "Alanine", "Valine"],
+      why: "Serine and threonine have an –OH group. The sugar is bound to its oxygen." },
+    { q: "Which enzymes add sugars to proteins?",
+      options: ["*Glycosyltransferases", "Protein kinases", "Phospholipases", "Proteases", "DNA polymerases"],
+      why: "Kinases add phosphate groups, phospholipases cut lipids, and proteases cut proteins." }
+  ] },
+{ topic: "Three sugar tags in the brain", slides: "17–26, 49",
+  learn: `<p>Some sugars on cell adhesion proteins work like tags. Three examples:</p>
+<div class="scroll"><table><tr><th>Tag</th><th>What to know</th></tr>
+<tr><td><strong>Fucose</strong></td><td>The “memory sugar”. After learning, more fucose is added to proteins. If this is blocked, LTP and memory get worse</td></tr>
+<tr><td><strong>Polysialic acid (PSA)</strong></td><td>A long chain on the adhesion protein <strong>NCAM</strong>. It increases the space between cells, so they stick together less. This helps growing axons to find their way</td></tr>
+<tr><td><strong>HNK-1</strong></td><td>A small sugar with a sulfate group. It is important for synapses and spatial learning</td></tr></table></div>
+<p><strong>LTP</strong> (long-term potentiation) means that a synapse becomes stronger for a long time. It is a basis of learning.</p>`,
+  questions: [
+    { q: "What does polysialic acid (PSA) do on the adhesion protein NCAM?",
+      options: ["*It increases the space between cells", "It glues cells tightly together", "It opens ion channels", "It provides ATP", "It destroys the axon"],
+      why: "With PSA, cells stick together less. Axons can then separate and grow to their targets." },
+    { q: "The addition of fucose to proteins is blocked. What happens?",
+      options: ["*LTP and memory get worse", "LTP and memory get better", "Neurons store more glycogen", "The brain needs no glucose any more", "The myelin gets thicker"],
+      why: "After learning, more fucose is added to proteins. Without this step, the synapses do not get stronger as they should." },
+    { q: "Which sugar structures work as tags on proteins in the brain?",
+      options: ["*Fucose", "*Polysialic acid", "*HNK-1", "Starch", "Cellulose"],
+      why: "Starch and cellulose are plant polysaccharides." }
+  ] },
+{ topic: "The extracellular matrix", slides: "27–28, 32–37",
+  learn: `<p>The <strong>extracellular matrix (ECM)</strong> fills the space between the cells. It takes up 20–25% of the brain volume.</p>
+<ul><li><strong>Hyaluronan</strong> (hyaluronic acid): a very long sugar chain. It is the <strong>backbone</strong> of the brain matrix.</li>
+<li><strong>Proteoglycans:</strong> a protein with long sugar chains, often <strong>chondroitin sulfate</strong>. The most important ones in the brain are the <strong>lecticans</strong>: aggrecan, brevican, neurocan and versican.</li>
+<li><strong>Link proteins:</strong> hold the proteoglycans on the hyaluronan.</li>
+<li><strong>Tenascins:</strong> glycoproteins that connect the proteoglycans with each other.</li></ul>
+<p>The matrix is made of sugars and proteins, so it holds a lot of water.</p>`,
+  questions: [
+    { q: "Which molecule is the backbone of the brain matrix?",
+      options: ["*Hyaluronan", "Glycogen", "Cholesterol", "Tubulin", "Glucose"],
+      why: "Hyaluronan is a very long sugar chain. The proteoglycans are attached to it." },
+    { q: "What is a proteoglycan?",
+      options: ["*A protein with long sugar chains", "An enzyme that breaks down sugar", "A sugar without any protein", "A lipid with a phosphate group", "A chain of nucleotides"],
+      why: "In the brain matrix, the sugar chains are often chondroitin sulfate." },
+    { q: "Which of these are parts of the brain matrix?",
+      options: ["*Hyaluronan", "*Proteoglycans", "*Tenascins", "*Link proteins", "Ribosomes"],
+      why: "Ribosomes are found inside cells. The matrix lies outside." }
+  ] },
+{ topic: "Perineuronal nets", slides: "28–31, 35–37",
+  learn: `<p>A <strong>perineuronal net</strong> is a dense form of the extracellular matrix. It wraps around some neurons like a net. The synapses sit in the holes of the net.</p>
+<ul><li>The nets are found mostly around <strong>interneurons with parvalbumin</strong>. These neurons inhibit other neurons.</li>
+<li>They can be stained with <strong>WFA</strong>, a plant protein that binds to sugars. Such proteins are called lectins.</li>
+<li>They develop <strong>after birth</strong>.</li>
+<li>Golgi already described them in 1898.</li></ul>
+<p>In patients with schizophrenia, the nets are disturbed.</p>`,
+  questions: [
+    { q: "Around which cells are perineuronal nets mostly found?",
+      options: ["*Interneurons with parvalbumin", "Microglia", "Oligodendrocytes", "Endothelial cells", "Ependymal cells"],
+      why: "“Perineuronal” means “around a neuron”. Mostly, these neurons are inhibitory interneurons that contain parvalbumin." },
+    { q: "Which statements about perineuronal nets are correct?",
+      options: ["*They are a dense form of the matrix", "*They develop after birth", "*They can be stained with WFA", "They lie inside the neuron", "They are made of blood vessels"],
+      why: "WFA is a plant protein that binds to the sugars of the net. The net lies outside the neuron." },
+    { q: "What sits in the holes of a perineuronal net?",
+      options: ["*Synapses", "Nuclei", "Mitochondria", "Blood vessels", "Ribosomes"],
+      why: "The net leaves space for the contacts with other neurons." }
+  ] },
+{ topic: "What the matrix does for learning", slides: "38–49",
+  learn: `<p>The matrix has several functions in the brain:</p>
+<ul><li>It determines how stiff and how thick (viscous) the tissue is.</li><li>It binds growth factors and presents them to cells.</li><li>It keeps neurotransmitters close to the synapse.</li><li>It limits how far receptors can move in the membrane.</li></ul>
+<p>So the matrix keeps synapses <strong>stable</strong>. But this also means that the adult brain is less flexible.</p>
+<p>Enzymes can remove the matrix. <strong>Hyaluronidase</strong> cuts hyaluronan. <strong>Chondroitinase ABC</strong> cuts chondroitin sulfate. What happens then?</p>
+<ul><li>AMPA receptors move more freely in the membrane.</li><li>There is more <strong>plasticity</strong>, so <strong>relearning</strong> gets easier.</li></ul>`,
+  questions: [
+    { q: "What does the enzyme hyaluronidase do?",
+      options: ["*It breaks down hyaluronan", "It makes hyaluronan", "It adds fucose to proteins", "It breaks down glycogen", "It cuts DNA"],
+      why: "Hyaluronan is the backbone, so the matrix becomes looser when it is cut." },
+    { q: "What happens when enzymes remove the matrix around neurons?",
+      options: ["*Receptors move more freely in the membrane", "*Relearning gets easier", "All synapses disappear at once", "The neurons can no longer use glucose", "The cell membrane dissolves"],
+      why: "The matrix limits movement and keeps synapses stable. Without it, the network is more flexible." },
+    { q: "Which of these are functions of the brain matrix?",
+      options: ["*It binds growth factors", "*It keeps neurotransmitters close to the synapse", "*It influences how stiff the tissue is", "It makes ATP", "It produces action potentials"],
+      why: "ATP is made inside cells. Action potentials are produced by neurons." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

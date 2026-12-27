@@ -3,8 +3,9 @@
 const root = document.getElementById("questions"), L = "ABCDE";
 let n = 0;
 const topics = LECTURE.map(t => ({ ...t, items: t.questions.map(item => {
-  // Fixed shuffle, so the letters stay the same on every visit.
-  let seed = ++n * 7919;
+  n++;
+  // The shuffle depends only on the question text, so the letters stay the same on every visit.
+  let seed = [...item.q].reduce((h, c) => (h * 31 + c.codePointAt(0)) % 2147483647, 7);
   const next = () => (seed = (seed * 48271) % 2147483647) / 2147483647;
   for (let i = 0; i < 5; i++) next();
   const opts = item.options.map(o => ({ ok: o[0] === "*", t: o.replace(/^\*/, "") }));
@@ -18,7 +19,7 @@ ${x.multi ? '<p class="hint">Several answers are correct</p>' : ""}
 ${x.opts.map((o, i) => `<label class="opt"><input type="${x.multi ? "checkbox" : "radio"}" name="a${x.n}"><span>${L[i]}) ${o.t}</span></label>`).join("")}
 <div class="buttons"><button type="button" class="check">Check answer</button><button type="button" class="second toggle" aria-expanded="false" aria-controls="info${k}">Learn this topic</button></div>
 <div class="why" role="status"></div></fieldset>`).join("")}
-<div class="learn" id="info${k}" hidden>${t.learn}<p class="muted">Lecture slides: ${t.slides}</p></div></section>`).join("");
+<div class="learn" id="info${k}" hidden>${t.learn}<p class="muted">${t.slides ? `Lecture slides: ${t.slides}` : "Based on the course schedule and textbook knowledge, not on slides."}</p></div></section>`).join("");
 
 topics.forEach((t, k) => {
   // The one info box of the topic moves to the question where it was opened.

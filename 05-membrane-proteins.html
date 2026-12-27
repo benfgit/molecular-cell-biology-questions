@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5. Membrane proteins: study questions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<a href="index.html">All lectures</a>
+<h1>5. Membrane proteins</h1>
+<p>27 questions in 9 topics. Not sure about a question? Open <strong>Learn this topic</strong> first, then answer. Questions in the same topic share the same info.</p>
+<p><strong>Check answer</strong> also shows the solution if you have not picked anything.</p>
+<div id="questions"></div>
+<p class="end"><a href="index.html">All lectures</a><a href="06-carbohydrates-and-extracellular-matrix.html">Next: 6. Carbohydrates and extracellular matrix</a></p>
+</main>
+<script>
+const LECTURE = [
+{ topic: "What membrane proteins do", slides: "2–5",
+  learn: `<p>Membranes separate compartments. <strong>Membrane proteins connect them.</strong> Their main jobs are:</p>
+<ul><li>transporting ions and nutrients</li><li>receiving signals (receptors)</li><li>holding on to neighbouring cells and to the matrix (adhesion)</li><li>helping membranes to fuse and cells to divide</li></ul>
+<p><strong>SNARE proteins</strong> make membranes fuse:</p>
+<ul><li>The <strong>v-SNARE</strong> sits on the <strong>v</strong>esicle.</li><li>The <strong>t-SNARE</strong> sits on the <strong>t</strong>arget membrane.</li></ul>
+<p>Both wind around each other. This pulls the two membranes together until they fuse. An important example is the synapse: a synaptic vesicle fuses with the cell membrane and releases its neurotransmitter.</p>`,
+  questions: [
+    { q: "Which of these are jobs of membrane proteins?",
+      options: ["*Transporting ions", "*Receiving signals", "*Connecting neighbouring cells", "*Helping membranes to fuse", "Storing the genetic information"],
+      why: "Genetic information is stored in DNA, not in proteins." },
+    { q: "What do SNARE proteins do?",
+      options: ["*They make two membranes fuse", "They pump ions out of the cell", "They break down proteins", "They copy DNA", "They carry water across the membrane"],
+      why: "SNAREs of the vesicle and of the target membrane wind around each other and pull the membranes together." },
+    { q: "Where is the v-SNARE found?",
+      options: ["*On the vesicle", "On the target membrane", "In the synaptic cleft", "In the nucleus", "On the ribosome"],
+      why: "The v stands for vesicle and the t for target." }
+  ] },
+{ topic: "Three types of membrane proteins", slides: "6–8, 13",
+  learn: `<div class="scroll"><table><tr><th>Type</th><th>How it is held</th><th>How to remove it</th></tr>
+<tr><td><strong>Peripheral</strong></td><td>Lies on the membrane, held by weak interactions</td><td>Change the pH or the salt concentration, or remove Ca<sup>2+</sup> with EDTA</td></tr>
+<tr><td><strong>Lipid-anchored</strong></td><td>Covalently bound to a lipid in the membrane</td><td>Cut it off with an enzyme, for example phospholipase C</td></tr>
+<tr><td><strong>Integral</strong> (transmembrane)</td><td>Crosses the membrane</td><td>Dissolve the membrane with a detergent, for example Triton X-100</td></tr></table></div>
+<p>The part that crosses the membrane consists mostly of <strong>hydrophobic amino acids</strong>. They fit to the hydrophobic tails of the lipids.</p>
+<p>Examples of peripheral proteins are annexins and synapsins (on synaptic vesicles). Examples of integral proteins are ion channels and transporters.</p>`,
+  questions: [
+    { q: "What do you need to remove an integral membrane protein from the membrane?",
+      options: ["*A detergent", "A small change in pH", "More salt", "EDTA", "Phospholipase C"],
+      why: "An integral protein crosses the membrane. It comes out only when a detergent such as Triton X-100 dissolves the membrane." },
+    { q: "How can you remove a peripheral protein from the membrane?",
+      options: ["*By changing the pH", "*By changing the salt concentration", "*By removing Ca<sup>2+</sup> with EDTA", "Only by dissolving the membrane", "By adding cholesterol"],
+      why: "Peripheral proteins are held only by weak interactions, so mild conditions are enough." },
+    { q: "Which amino acids are mostly found in the part of a protein that crosses the membrane?",
+      options: ["*Hydrophobic amino acids", "Positively charged amino acids", "Negatively charged amino acids", "Polar amino acids", "Only cysteine"],
+      why: "The inside of the membrane is hydrophobic, so hydrophobic side chains fit best." },
+    { q: "Which of these are integral membrane proteins?",
+      options: ["*Voltage-gated Na<sup>+</sup> channel", "*Glucose transporter", "*Aquaporin", "Annexin V", "Synapsin"],
+      why: "Channels and transporters have to cross the membrane. Annexin V and synapsin only lie on its surface." }
+  ] },
+{ topic: "Annexin V finds dying cells", slides: "8–11",
+  learn: `<p>In a healthy cell, the lipid <strong>phosphatidylserine</strong> is found only on the inner side of the cell membrane.</p>
+<p>When programmed cell death (<strong>apoptosis</strong>) begins, the enzyme <strong>scramblase</strong> brings it to the outer side.</p>
+<p><strong>Annexin V</strong> is a peripheral membrane protein that binds to phosphatidylserine. It needs <strong>Ca<sup>2+</sup></strong> to do this. If you label annexin V with a dye, only the dying cells light up.</p>
+<p>This also works in patients. Labelled annexin V can show the damaged area of the brain after a stroke.</p>`,
+  questions: [
+    { q: "What does annexin V bind to?",
+      options: ["*Phosphatidylserine", "Cholesterol", "Sphingomyelin", "DNA", "Glucose"],
+      why: "It can bind only when phosphatidylserine is on the outer side of the cell membrane. This happens in dying cells." },
+    { q: "Which statements about annexin V are correct?",
+      options: ["*It is used to find dying cells", "*It needs Ca<sup>2+</sup> to bind", "It crosses the membrane several times", "It moves phosphatidylserine to the outer side", "It marks only healthy cells"],
+      why: "Annexin V is a peripheral protein, so it does not cross the membrane. The enzyme scramblase moves phosphatidylserine." }
+  ] },
+{ topic: "Lipid anchors", slides: "12",
+  learn: `<p>Some proteins are held in the membrane by a lipid that is covalently bound to them.</p>
+<div class="scroll"><table><tr><th>Anchor</th><th>Bound to</th><th>Remember</th></tr>
+<tr><td><strong>Palmitoyl</strong></td><td>Cysteine (or serine) inside the chain</td><td><strong>Reversible</strong>: the cell can add and remove it. Example: PSD-95</td></tr>
+<tr><td><strong>Myristoyl</strong></td><td>Glycine at the N-terminus</td><td>Permanent</td></tr>
+<tr><td><strong>Farnesyl</strong></td><td>Cysteine at the C-terminus</td><td>Permanent, often in small GTPases</td></tr>
+<tr><td><strong>GPI anchor</strong></td><td>C-terminus</td><td>Permanent. Holds proteins on the <strong>outer</strong> side of the cell. Added in the ER. Example: prion protein</td></tr></table></div>
+<p>The first three anchors hold proteins on the inner side of the cell membrane.</p>`,
+  questions: [
+    { q: "Which lipid anchor can be added and removed again?",
+      options: ["*Palmitoyl", "Myristoyl", "Farnesyl", "GPI anchor", "None of them"],
+      why: "Palmitoylation is reversible. The cell can use it to move a protein, for example PSD-95, to the membrane and away from it." },
+    { q: "Which statements about GPI anchors are correct?",
+      options: ["*They hold proteins on the outer side of the cell", "*They are added in the ER", "*The prion protein has one", "They are bound to the N-terminus", "They cross the membrane as an α-helix"],
+      why: "The GPI anchor is a lipid with sugars. It is bound to the C-terminus of the protein." }
+  ] },
+{ topic: "How proteins get into the membrane", slides: "14–16",
+  learn: `<p>Most membrane proteins are put into the membrane of the <strong>ER</strong> while they are being made. This is called <strong>co-translational</strong> insertion.</p>
+<ol><li>A ribosome starts to make the protein. The first part contains a <strong>signal sequence</strong>.</li><li>The <strong>signal recognition particle (SRP)</strong> binds to the signal sequence. Translation <strong>pauses</strong>.</li><li>SRP brings the ribosome to the <strong>SRP receptor</strong> on the ER.</li><li>The ribosome is handed over to <strong>Sec61</strong>, a channel in the ER membrane. Translation continues.</li><li>Hydrophobic parts leave the channel sideways and stay in the membrane. Hydrophilic parts end up on either side of it.</li></ol>
+<p>Günter Blobel found out that proteins carry signals for their destination. He received the Nobel Prize in 1999.</p>`,
+  questions: [
+    { q: "What does the signal recognition particle (SRP) bind to?",
+      options: ["*The signal sequence of a new protein", "The stop codon of the mRNA", "A sugar chain in the Golgi complex", "The DNA in the nucleus", "A damaged mitochondrion"],
+      why: "The signal sequence tells the cell that this protein belongs to the ER." },
+    { q: "What happens to translation when SRP binds?",
+      options: ["*It pauses", "It becomes twice as fast", "It starts again from the beginning", "It moves into the nucleus", "It ends and the protein is destroyed"],
+      why: "Translation continues when the ribosome has reached the channel in the ER membrane." },
+    { q: "Which statements about the insertion of membrane proteins are correct?",
+      options: ["*Sec61 is a channel in the ER membrane", "*The protein is inserted while it is being made", "*Hydrophobic parts stay in the membrane", "Insertion takes place in the nucleus", "Only finished and folded proteins are inserted"],
+      why: "Insertion happens during translation, before the protein is finished and folded." }
+  ] },
+{ topic: "Transporters and ATPases", slides: "19–20, 23–24",
+  learn: `<p>Transporters carry substances across the membrane. They differ in the direction of transport:</p>
+<ul><li><strong>Uniporter:</strong> carries one substance</li><li><strong>Symporter:</strong> carries two substances in the <strong>same</strong> direction</li><li><strong>Antiporter:</strong> carries two substances in <strong>opposite</strong> directions</li></ul>
+<p>Transport against a gradient needs energy:</p>
+<ul><li><strong>Primary active:</strong> uses ATP directly</li><li><strong>Secondary active:</strong> uses the gradient of another substance, often Na<sup>+</sup></li></ul>
+<p><strong>ATPases</strong> are proteins that split ATP and use the energy:</p>
+<div class="scroll"><table><tr><th>Type</th><th>Example</th></tr><tr><td>P-type</td><td>Na<sup>+</sup>/K<sup>+</sup> pump</td></tr><tr><td>V-type</td><td>H<sup>+</sup> pump that makes lysosomes and vesicles acidic</td></tr><tr><td>F-type</td><td>ATP synthase in mitochondria. It works the other way round and <strong>makes</strong> ATP</td></tr></table></div>`,
+  questions: [
+    { q: "What does an antiporter do?",
+      options: ["*It carries two substances in opposite directions", "It carries two substances in the same direction", "It carries only one substance", "It carries only water", "It blocks all transport"],
+      why: "A symporter carries two substances in the same direction. A uniporter carries only one substance." },
+    { q: "Which statements about secondary active transport are correct?",
+      options: ["*It uses the gradient of another substance", "*It can move a substance against its gradient", "It splits ATP itself", "It needs no energy", "It works without a protein"],
+      why: "The energy comes from a gradient, for example of Na<sup>+</sup>. A pump had to use ATP earlier to build this gradient." },
+    { q: "Which pairs of ATPase type and job are correct?",
+      options: ["*P-type – pumps Na<sup>+</sup> and K<sup>+</sup>", "*V-type – pumps H<sup>+</sup> into lysosomes", "*F-type – makes ATP in mitochondria", "P-type – lets water through the membrane", "V-type – opens when the voltage changes"],
+      why: "Water passes through aquaporins. Voltage-gated ion channels open when the voltage changes." }
+  ] },
+{ topic: "The Na<sup>+</sup>/K<sup>+</sup> pump", slides: "25",
+  learn: `<p>The <strong>Na<sup>+</sup>/K<sup>+</sup>-ATPase</strong> uses one ATP to pump <strong>3 Na<sup>+</sup> out</strong> of the cell and <strong>2 K<sup>+</sup> in</strong>.</p>
+<div class="scroll"><table><tr><th>Ion</th><th>Inside the cell</th><th>Outside the cell</th></tr><tr><td>K<sup>+</sup></td><td>140 mM</td><td>4 mM</td></tr><tr><td>Na<sup>+</sup></td><td>12 mM</td><td>145 mM</td></tr></table></div>
+<p>This is expensive. The pump uses about <strong>25% of all the energy</strong> of the body at rest.</p>
+<p>The gradients are needed for electrical signals and for secondary active transport.</p>`,
+  questions: [
+    { q: "What does the Na<sup>+</sup>/K<sup>+</sup>-ATPase do with one ATP?",
+      options: ["*3 Na<sup>+</sup> out, 2 K<sup>+</sup> in", "2 Na<sup>+</sup> out, 3 K<sup>+</sup> in", "3 Na<sup>+</sup> in, 2 K<sup>+</sup> out", "2 Na<sup>+</sup> in, 3 K<sup>+</sup> out", "1 Na<sup>+</sup> out, 1 K<sup>+</sup> in"],
+      why: "It moves both ions against their gradients. More positive charge leaves the cell than enters it." },
+    { q: "Which statements about ions in a resting animal cell are correct?",
+      options: ["*There is more K<sup>+</sup> inside than outside", "*There is more Na<sup>+</sup> outside than inside", "There is more Na<sup>+</sup> inside than outside", "There is more K<sup>+</sup> outside than inside", "Both ions are equal on both sides"],
+      why: "The Na<sup>+</sup>/K<sup>+</sup> pump builds these gradients: K<sup>+</sup> 140 mM inside and 4 mM outside, Na<sup>+</sup> 12 mM inside and 145 mM outside." }
+  ] },
+{ topic: "Transport of glucose and water", slides: "21–22, 26–27",
+  learn: `<p><strong>Glucose in the gut:</strong> a <strong>Na<sup>+</sup>-glucose symporter</strong> brings glucose into the cells of the gut wall, together with Na<sup>+</sup>. On the other side of the cell, the uniporter <strong>GLUT2</strong> lets glucose flow into the blood.</p>
+<p><strong>GLUT4</strong> is found in muscle and fat cells. It depends on <strong>insulin</strong>. Without insulin, GLUT4 waits in vesicles inside the cell. Insulin makes the vesicles fuse with the cell membrane. Now the cell can take up more glucose.</p>
+<p><strong>Aquaporins</strong> are channels for water. <strong>AQP4</strong> is found in the astrocytes of the brain. It is part of the <strong>glymphatic system</strong>. This system washes waste such as β-amyloid out of the brain. It is most active during <strong>sleep</strong>.</p>`,
+  questions: [
+    { q: "How does insulin increase the glucose uptake of muscle cells?",
+      options: ["*It brings GLUT4 to the cell membrane", "It splits glucose in the blood", "It opens aquaporins", "It turns GLUT4 into a pump that uses ATP", "It makes holes in the lipid bilayer"],
+      why: "GLUT4 waits in vesicles. When insulin arrives, the vesicles fuse with the cell membrane." },
+    { q: "How does glucose enter the cells of the gut wall?",
+      options: ["*Together with Na<sup>+</sup> through a symporter", "Alone through the lipid bilayer", "Through an aquaporin", "In exchange for K<sup>+</sup> through the Na<sup>+</sup>/K<sup>+</sup> pump", "Through a voltage-gated channel"],
+      why: "Na<sup>+</sup> flows down its gradient and takes glucose along. This is secondary active transport." },
+    { q: "Which statements about the glymphatic system are correct?",
+      options: ["*It removes waste from the brain", "*It is most active during sleep", "*It needs aquaporins in astrocytes", "It makes new neurons", "It brings insulin to the muscles"],
+      why: "Fluid flows along the blood vessels of the brain and carries away waste such as β-amyloid." }
+  ] },
+{ topic: "Ion channels", slides: "28–39",
+  learn: `<p>Ion channels are pores in the membrane. Ions flow through them <strong>down their gradient</strong>. This is very fast and needs no ATP.</p>
+<p>Parts of a channel: the <strong>pore</strong>, the <strong>selectivity filter</strong> (lets only certain ions pass), the <strong>gate</strong> (opens and closes) and often an <strong>inactivation</strong> mechanism (blocks the channel shortly after it has opened).</p>
+<div class="scroll"><table><tr><th>Type</th><th>What opens it</th><th>Example</th></tr><tr><td>Voltage-gated</td><td>A change in membrane voltage</td><td>Na<sup>+</sup> channel, opens when the membrane is depolarized</td></tr><tr><td>Ligand-gated</td><td>A molecule that binds to it</td><td>Nicotinic acetylcholine receptor: 5 subunits, opens when 2 acetylcholine have bound</td></tr><tr><td>G protein-gated</td><td>A G protein, switched on by a receptor</td><td>K<sup>+</sup> channel after activation of the dopamine D2 receptor</td></tr></table></div>
+<p>With the <strong>patch clamp technique</strong> you can measure the current through a single channel. Neher and Sakmann received the Nobel Prize for it in 1991.</p>`,
+  questions: [
+    { q: "Which statements about ion channels are correct?",
+      options: ["*Ions flow down their gradient", "*They can open and close", "*Many of them let only certain ions pass", "They need one ATP for each ion", "They carry ions against their gradient"],
+      why: "Channels only allow passive flow. Pumps move ions against their gradient and need energy." },
+    { q: "What opens the nicotinic acetylcholine receptor?",
+      options: ["*Binding of acetylcholine", "Splitting of ATP", "Binding of insulin", "Light", "A drop in temperature"],
+      why: "It is a ligand-gated channel. It opens when two acetylcholine molecules have bound." },
+    { q: "What opens a voltage-gated Na<sup>+</sup> channel?",
+      options: ["*Depolarization of the membrane", "Binding of acetylcholine", "Binding of glucose", "Splitting of ATP", "Removal of the cell nucleus"],
+      why: "It reacts to the membrane voltage. After opening, it is quickly inactivated." },
+    { q: "What does the selectivity filter of a channel do?",
+      options: ["*It lets only certain ions pass", "It opens the channel", "It holds the channel in the membrane", "It measures the voltage", "It splits ATP"],
+      why: "This is why there are channels that let through mainly K<sup>+</sup> or mainly Na<sup>+</sup>." },
+    { q: "What can you measure with the patch clamp technique?",
+      options: ["*The current through a single ion channel", "The sequence of a protein", "The weight of a cell", "The number of genes in a cell", "The sugar content of the blood"],
+      why: "A fine glass pipette is pressed onto the membrane. It records only the channels under its tip." }
+  ] }
+];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

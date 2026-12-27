@@ -30,4 +30,8 @@ button.second { background:transparent; color:var(--accent); }
 table { border-collapse:collapse; margin:0 0 10px; font-size:17px; }
 td, th { text-align:left; padding:5px 18px 5px 0; border-bottom:1px solid var(--line); vertical-align:top; }
 sub, sup { line-height:0; }
+h3 { margin:24px 0 0; font-size:18px; }
+h3 + ol { margin-top:6px; }
+.note { border:1px solid var(--line); border-radius:10px; background:var(--soft); padding:14px 16px; }
+.end { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 20px; margin-top:32px; }
 [hidden] { display:none !important; }
